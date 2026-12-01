@@ -217,6 +217,19 @@ export function peak(rs) {
   return best < 0 ? null : best;
 }
 
+/* A bin still being counted: the web's last five-year period, which ends today (or on the
+ * build day) rather than on its 31 December. Its total is a fraction of a full period's and
+ * still growing, so a word that peaks there has peaked only so far. The print archive's last
+ * bin is partial too, but closed: the scans stop in 2014 and will not grow. */
+export const isOpen = (b) => !!b && isWeb(b) && b.end < `${b.y0 - (b.y0 % 5) + 4}-12-31`;
+
+// The legend's note for one word: "· never", "· peak 1995–99", or "· peak 2025–26 so far".
+export function peakNote(rs, bins) {
+  const p = peak(rs);
+  if (p == null) return '· never';
+  return `· peak ${binLabel(bins[p])}${isOpen(bins[p]) ? ' so far' : ''}`;
+}
+
 /* Whether a chart has anything to draw: some series has a rate above zero. A never-said
  * word, or only words the index ignores, would draw a bare 0-1.00 axis, so the page shows
  * the legend and the message without one. */

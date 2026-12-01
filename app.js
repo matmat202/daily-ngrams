@@ -1,7 +1,7 @@
 import {
-  BINS, binLabel, parseTerms, countUrl, archiveUrl, rates, peak, niceTicks,
+  BINS, parseTerms, countUrl, archiveUrl, rates, niceTicks,
   fmtRate, encodeState, decodeState, decodeDropped, mapLimit, yearBins, yearRates,
-  isWeb, scaled, webCounts, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
+  isWeb, scaled, webCounts, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
   ignoredByIndex, plotted, relative, PEAK_TICKS, decodeScale,
 } from './ngram-logic.js';
 
@@ -266,12 +266,11 @@ function draw() {
     // label out at 2026 would claim a value there. The legend still names it.
     const last = s.rates.length - 1;
     if (vals.get(s)[last] != null) labels.push({ s, y: y(vals.get(s)[last]) });
-    const p = peak(s.rates);
     const li = document.createElement('li');
     li.innerHTML = `<span class="sw" style="background:${c}"></span><span></span>` +
       `<span class="peak"></span>`;
     li.children[1].textContent = s.term;
-    li.children[2].textContent = p == null ? '· never' : `· peak ${binLabel(bins[p])}`;
+    li.children[2].textContent = peakNote(s.rates, bins);
     legend.append(li);
   }
   // Direct labels at the right end, pushed apart so two lines ending close don't overprint.

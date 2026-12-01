@@ -461,5 +461,26 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
      JSON.stringify(L.BINS.map((b) => b.y0)));
 }
 
+// The open period. The web's last bin runs to today, not to its 31 December, so a word
+// whose highest period is that one has peaked only so far: on 2026-12-01 the default preset's
+// legend said "computer · peak 2025-26" on 3,296 articles against 9,519 in 2020-24.
+{
+  const B = L.BINS;
+  eq('only the last shipped bin is open', B.map(L.isOpen).map((o, i) => (o ? i : -1)).filter((i) => i >= 0), [B.length - 1]);
+  const print = B.filter((b) => !L.isWeb(b));
+  eq('print bins are closed, even the partial 2010-14 and 1892-94', [L.isOpen(print[0]), L.isOpen(print.at(-1)), print.at(-1).end], [false, false, L.LAST]);
+  const full = { y0: 2025, y1: 2029, start: '2025-01-01', end: '2029-12-31', src: 'web' };
+  const lastDay = { ...full, end: '2029-12-30' };
+  eq('a web bin run to its 31 December is closed; one day short is open', [L.isOpen(full), L.isOpen(lastDay)], [false, true]);
+  const plan = L.tailPlan(B, '2027-03-04');
+  eq('the live tail keeps the last bin open', plan && L.isOpen(plan.bin), true);
+  eq('no bin is not open', [L.isOpen(undefined), L.isOpen(null)], [false, false]);
+  const three = [B[0], B.at(-2), B.at(-1)];
+  eq('peakNote: closed peak, open peak, never', [
+    L.peakNote([1, 5, 3], three), L.peakNote([1, 3, 5], three), L.peakNote([0, null, 0], three), L.peakNote([5, 5, 5], three)],
+  [`· peak ${L.binLabel(B.at(-2))}`, `· peak ${L.binLabel(B.at(-1))} so far`, '· never', `· peak ${L.binLabel(B[0])}`]);
+  eq('peakNote names the 2025- bin the way the page does', L.peakNote([0, 0, 9], three).startsWith('· peak 2025–'), true);
+}
+
 console.log(`${fail ? 'FAILED' : 'ok'}: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
