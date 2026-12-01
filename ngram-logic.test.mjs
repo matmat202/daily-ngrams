@@ -472,6 +472,15 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   const full = { y0: 2025, y1: 2029, start: '2025-01-01', end: '2029-12-31', src: 'web' };
   const lastDay = { ...full, end: '2029-12-30' };
   eq('a web bin run to its 31 December is closed; one day short is open', [L.isOpen(full), L.isOpen(lastDay)], [false, true]);
+  // An off-cycle web bin -- one whose first year is not a multiple of five, as WEB_FIRST's
+  // bin would be if the web corpus ever began other than on a period boundary -- is closed by
+  // ITS period's 31 December, not by five years from its own first year. Every shipped web
+  // bin has y0 % 5 === 0 (the assertion above allows WEB_FIRST's not to), so nothing else
+  // here can tell `y0 - y0 % 5 + 4` from `y0 + y0 % 5 + 4`: both read 2029 when y0 is 2025.
+  const off = { y0: 2026, y1: 2028, start: '2026-01-01', end: '2030-06-01', src: 'web' };
+  eq('an off-cycle web bin is closed by its period end, not five years from its own start',
+    [L.isOpen(off), L.isOpen({ ...off, end: '2029-12-30' }), L.isOpen({ ...off, end: '2029-12-31' })],
+    [false, true, false]);
   const plan = L.tailPlan(B, '2027-03-04');
   eq('the live tail keeps the last bin open', plan && L.isOpen(plan.bin), true);
   eq('no bin is not open', [L.isOpen(undefined), L.isOpen(null)], [false, false]);
