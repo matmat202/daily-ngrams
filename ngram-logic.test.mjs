@@ -529,6 +529,11 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   eq('state: a window is encoded', L.encodeState(['covid', 'zoom'], 'rate', 1990), '?q=covid,zoom&from=1990');
   eq('state: window beside peak', L.encodeState(['axe'], 'peak', 1960), '?q=axe&scale=peak&from=1960');
   eq('state: a window not offered is dropped', L.encodeState(['axe'], 'rate', 1975), '?q=axe');
+  // decodeFrom ends `?? null`, and `|| null` is indistinguishable from it ONLY because no
+  // window FROMS offers is falsy (bin/mutwatch, 2026-12-02 — measured equivalent). Adding 0 as
+  // a window would make the two differ and ?? the only correct one, so the fact is asserted
+  // here rather than left in a comment: this reds the day someone adds a falsy window.
+  eq('no offered window is falsy but present', L.FROMS.filter((f) => f != null && !f), []);
   eq('from decodes', [L.decodeFrom('?q=axe&from=1990'), L.decodeFrom('?from=1960&q=axe')], [1990, 1960]);
   eq('from: absent, unknown, junk', [L.decodeFrom('?q=axe'), L.decodeFrom('?from=1975'), L.decodeFrom('?from=abc'), L.decodeFrom('?from='), L.decodeFrom('')], [null, null, null, null, null]);
   eq('from: round-trips with the scale and words',
