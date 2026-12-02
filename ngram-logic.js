@@ -246,6 +246,32 @@ export function relative(rs) {
 }
 export const PEAK_TICKS = [0, 25, 50, 75, 100];
 
+/* The year window. On the full 1892-to-today axis a word of the 2020s (covid, zoom) lives
+ * in its last three points, about 20 px on a phone; "Since 1990" gives those points the
+ * whole width and the y-axis their own maximum. FROMS are the windows the page offers
+ * (null = every year). windowStart is the first bin index drawn: the first bin starting
+ * at or after `from`, or 0 when that would leave fewer than two points to draw a line. */
+export const FROMS = [null, 1960, 1990];
+export function windowStart(bins, from) {
+  if (from == null || !bins?.length) return 0;
+  const i = bins.findIndex((b) => b.y0 >= from);
+  return i < 0 || i > bins.length - 2 ? 0 : i;
+}
+
+/* How often to label the x-axis, in years, for a window of `years` (first bin's start to
+ * last bin's end): every 20 on the full run (40 on a phone), finer as the window shrinks,
+ * so a short window does not show one lonely label. */
+export function yearStep(years, narrow) {
+  if (years > 80) return narrow ? 40 : 20;
+  if (years > 40) return narrow ? 20 : 10;
+  return narrow ? 10 : 5;
+}
+
+/* The largest value drawn from index i0 on, for the y-axis: a word's 1940s peak must not
+ * keep the axis tall once the window starts at 1990. */
+export const windowMax = (series, i0) =>
+  Math.max(0, ...series.flatMap((v) => v.slice(i0).filter((r) => r != null)));
+
 /* Axis ticks: 0 and round steps (1/2/5 x 10^n) to at least max, 3-6 ticks. */
 export function niceTicks(max) {
   if (!(max > 0)) return [0, 1];
@@ -270,11 +296,17 @@ export function fmtRate(r) {
 // URL state: ?q=computer,big+game. Read with parseTerms so a hand-edited URL is cleaned
 // the same way the input box is.
 // &scale=peak rides along only when it is not the default, so old links stay what they were.
-export const encodeState = (terms, scale = 'rate') => {
+// &from=1990 likewise, and only for a window the page offers (FROMS).
+export const encodeState = (terms, scale = 'rate', from = null) => {
   const parts = [];
   if (terms.length) parts.push(`q=${terms.map(encodeURIComponent).join(',')}`);
   if (scale === 'peak') parts.push('scale=peak');
+  if (FROMS.includes(from) && from != null) parts.push(`from=${from}`);
   return parts.length ? `?${parts.join('&')}` : '';
+};
+export const decodeFrom = (search) => {
+  const v = new URLSearchParams(search || '').get('from');
+  return FROMS.find((f) => f != null && String(f) === v) ?? null;
 };
 export const decodeScale = (search) => (new URLSearchParams(search || '').get('scale') === 'peak' ? 'peak' : 'rate');
 export function decodeState(search) {

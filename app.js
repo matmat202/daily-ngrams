@@ -3,6 +3,7 @@ import {
   fmtRate, encodeState, decodeState, decodeDropped, mapLimit, yearBins, yearRates,
   isWeb, scaled, webCounts, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
   ignoredByIndex, plotted, relative, PEAK_TICKS, decodeScale,
+  decodeFrom, windowStart, yearStep, windowMax,
 } from './ngram-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -32,6 +33,7 @@ let shownDropped = [];     // and the words that ask left out past four
 let current = [];          // [{term, counts, rates}]
 let runId = 0;
 let scale = 'rate';       // 'rate' (per 10,000) or 'peak' (each line as % of its own peak)
+let from = null;          // the year window's start (FROMS), null = every year
 let unpin = () => {}; // set by draw(); Escape closes a pinned tooltip
 
 const el = (tag, attrs = {}, text) => {
@@ -169,7 +171,7 @@ async function show(terms, { push = true, quiet = false, dropped = [] } = {}) {
   for (const b of document.querySelectorAll('#presets button')) {
     b.setAttribute('aria-pressed', String(b.dataset.terms === terms.join(',')));
   }
-  if (push) history.replaceState(null, '', location.pathname + encodeState(terms, scale));
+  if (push) history.replaceState(null, '', location.pathname + encodeState(terms, scale, from));
   if (!terms.length) { current = []; draw(); setStatus('Type a word to chart it.'); return; }
   const missing = terms.filter((t) => !cache.has(t));
   if (missing.length && !quiet) setStatus(`Asking the archive about ${missing.map((t) => `“${t}”`).join(', ')}…`);
@@ -214,14 +216,15 @@ function draw() {
   const fit = fitLabels(labelled.map((s) => s.term), measureLabel, { max: narrow ? Math.round(W / 3) : 150 });
   M.r = fit.margin;
   const iw = W - M.l - M.r, ih = H - M.t - M.b;
-  const max = Math.max(0, ...current.flatMap((s) => vals.get(s).filter((r) => r != null)));
+  const i0 = windowStart(bins, from);
+  const max = windowMax(current.map((s) => vals.get(s)), i0);
   const ticks = peakMode ? PEAK_TICKS : niceTicks(max);
   const top = ticks[ticks.length - 1];
-  const x = (i) => M.l + (iw * i) / (bins.length - 1);
+  const x = (i) => M.l + (iw * (i - i0)) / (bins.length - 1 - i0);
   const y = (r) => M.t + ih - (ih * r) / top;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img',
     'aria-label': current.length
-      ? `Line chart, ${peakMode ? "each word as a percent of its own peak in articles" : 'articles'} per 10,000 mentioning ${current.map((s) => s.term).join(', ')}, ${bins[0].y0} to ${bins.at(-1).y1}`
+      ? `Line chart, ${peakMode ? "each word as a percent of its own peak in articles" : 'articles'} per 10,000 mentioning ${current.map((s) => s.term).join(', ')}, ${bins[i0].y0} to ${bins.at(-1).y1}`
       : 'Empty chart' });
 
   const ax = el('g', { class: 'ax' });
@@ -229,13 +232,14 @@ function draw() {
     ax.append(el('line', { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), class: t === 0 ? 'base' : '' }));
     ax.append(el('text', { x: M.l - 6, y: y(t) + 4, 'text-anchor': 'end' }, peakMode ? `${t}%` : fmtRate(t)));
   }
+  const every = yearStep(bins.at(-1).y1 - bins[i0].y0, narrow);
   bins.forEach((b, i) => {
-    if (b.y0 % (narrow ? 40 : 20) !== 0 && i !== 0) return;
+    if (i < i0 || (b.y0 % every !== 0 && i !== i0)) return;
     ax.append(el('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, String(b.y0)));
   });
   // The seam: scans to the left, the paper's web site to the right.
   const seam = bins.findIndex(isWeb);
-  if (seam > 0) {
+  if (seam > i0) {
     const sx = (x(seam - 1) + x(seam)) / 2;
     ax.append(el('line', { x1: sx, x2: sx, y1: M.t, y2: M.t + ih, class: 'seam' }));
     // Above the plot area: inside it, the label sat on the very spot every line peaks at 100%.
@@ -248,10 +252,10 @@ function draw() {
     const c = COLORS[s.slot];
     // Two paths: solid over the scans, dashed from the last scanned period on, so the
     // change of source shows in the line itself and not only in a footnote.
-    const path = (from, to) => {
+    const path = (lo, to) => {
       let d = '', pen = false;
       const v = vals.get(s);
-      for (let i = from; i <= to; i++) {
+      for (let i = Math.max(lo, i0); i <= to; i++) {
         const r = v[i];
         if (r == null) { pen = false; continue; }
         d += `${pen ? 'L' : 'M'}${x(i).toFixed(1)},${y(r).toFixed(1)}`;
@@ -287,8 +291,9 @@ function draw() {
   const dots = el('g');
   svg.append(dots);
   const hit = el('g', { fill: 'transparent' });
-  const step = iw / (bins.length - 1);
+  const step = iw / (bins.length - 1 - i0);
   bins.forEach((b, i) => {
+    if (i < i0) return;
     const r = el('rect', { x: x(i) - step / 2, y: M.t, width: step, height: ih + M.b, 'data-i': i });
     hit.append(r);
   });
@@ -404,7 +409,21 @@ async function main() {
   for (const b of document.querySelectorAll('#scaleBtns button')) {
     b.addEventListener('click', () => {
       setScale(b.dataset.scale);
-      history.replaceState(null, '', location.pathname + encodeState(shown, scale));
+      history.replaceState(null, '', location.pathname + encodeState(shown, scale, from));
+      unpin(); draw();
+    });
+  }
+  // The year window, set the same way as the scale.
+  from = decodeFrom(location.search);
+  const setFrom = (v) => {
+    from = v;
+    for (const b of document.querySelectorAll('#fromBtns button')) b.setAttribute('aria-pressed', String(b.dataset.from === String(from ?? '')));
+  };
+  setFrom(from);
+  for (const b of document.querySelectorAll('#fromBtns button')) {
+    b.addEventListener('click', () => {
+      setFrom(b.dataset.from ? +b.dataset.from : null);
+      history.replaceState(null, '', location.pathname + encodeState(shown, scale, from));
       unpin(); draw();
     });
   }

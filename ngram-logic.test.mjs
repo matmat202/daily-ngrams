@@ -491,5 +491,50 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   eq('peakNote names the 2025- bin the way the page does', L.peakNote([0, 0, 9], three).startsWith('· peak 2025–'), true);
 }
 
+// --- the year window ("Since 1990") ----------------------------------------------------
+{
+  const B = L.BINS;
+  const at = (y) => B.findIndex((b) => b.y0 === y);
+  eq('window: all years starts at the first bin', L.windowStart(B, null), 0);
+  eq('window: since 1990 starts at the 1990-94 bin', [L.windowStart(B, 1990), B[L.windowStart(B, 1990)].y0], [at(1990), 1990]);
+  eq('window: since 1960 starts at 1960-64', B[L.windowStart(B, 1960)].y0, 1960);
+  // 1892-94 is a partial bin; a window between boundaries starts at the next one, never before
+  eq('window: an off-boundary start rounds up, not down', B[L.windowStart(B, 1991)].y0, 1995);
+  eq('window: every offered window leaves 2+ points', L.FROMS.every((f) => B.length - L.windowStart(B, f) >= 2), true);
+  // too late to leave a line: fall back to everything, not a one-point chart
+  eq('window: one point left falls back to all', L.windowStart(B, B.at(-1).y0), 0);
+  eq('window: two points left is allowed', L.windowStart(B, B.at(-2).y0), B.length - 2);
+  eq('window: past the end falls back to all', L.windowStart(B, 3000), 0);
+  eq('window: no bins', [L.windowStart([], 1990), L.windowStart(undefined, 1990)], [0, 0]);
+  // a three-bin run, misordered values, so min/max/first cannot pass by accident
+  const s3 = [[90, null, 4, 7], [3, 50, null, 2]];
+  eq('windowMax: the whole run', L.windowMax(s3, 0), 90);
+  eq('windowMax: a 1940s peak does not hold the axis up', L.windowMax(s3, 1), 50);
+  eq('windowMax: from index 2 on', L.windowMax(s3, 2), 7);
+  eq('windowMax: nothing drawn is 0', [L.windowMax([], 0), L.windowMax([[null, null]], 0)], [0, 0]);
+  // the x-axis labels: the full run keeps today's 20/40, shorter windows label more often
+  const span = (f) => B.at(-1).y1 - B[L.windowStart(B, f)].y0;
+  eq('yearStep: all years 20, phone 40', [L.yearStep(span(null), false), L.yearStep(span(null), true)], [20, 40]);
+  eq('yearStep: since 1960 10, phone 20', [L.yearStep(span(1960), false), L.yearStep(span(1960), true)], [10, 20]);
+  eq('yearStep: since 1990 5, phone 10', [L.yearStep(span(1990), false), L.yearStep(span(1990), true)], [5, 10]);
+  eq('yearStep: the boundaries', [L.yearStep(80, false), L.yearStep(81, false), L.yearStep(40, true), L.yearStep(41, true)], [10, 20, 10, 20]);
+  // every window shows at least three labelled years on a phone
+  for (const f of L.FROMS) {
+    const i0 = L.windowStart(B, f), every = L.yearStep(span(f), true);
+    const n = B.filter((b, i) => i >= i0 && (b.y0 % every === 0 || i === i0)).length;
+    ok(`window ${f}: 3+ year labels on a phone`, n >= 3, `got ${n}`);
+  }
+  // URL: the default leaves old links byte-identical; offered windows round-trip
+  eq('state: no window adds nothing', L.encodeState(['axe'], 'rate', null), '?q=axe');
+  eq('state: a window is encoded', L.encodeState(['covid', 'zoom'], 'rate', 1990), '?q=covid,zoom&from=1990');
+  eq('state: window beside peak', L.encodeState(['axe'], 'peak', 1960), '?q=axe&scale=peak&from=1960');
+  eq('state: a window not offered is dropped', L.encodeState(['axe'], 'rate', 1975), '?q=axe');
+  eq('from decodes', [L.decodeFrom('?q=axe&from=1990'), L.decodeFrom('?from=1960&q=axe')], [1990, 1960]);
+  eq('from: absent, unknown, junk', [L.decodeFrom('?q=axe'), L.decodeFrom('?from=1975'), L.decodeFrom('?from=abc'), L.decodeFrom('?from='), L.decodeFrom('')], [null, null, null, null, null]);
+  eq('from: round-trips with the scale and words',
+    [L.decodeFrom(L.encodeState(['a b'], 'peak', 1990)), L.decodeScale(L.encodeState(['a b'], 'peak', 1990)), L.decodeState(L.encodeState(['a b'], 'peak', 1990))],
+    [1990, 'peak', ['a b']]);
+}
+
 console.log(`${fail ? 'FAILED' : 'ok'}: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

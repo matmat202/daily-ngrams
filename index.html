@@ -113,6 +113,10 @@ input,select,textarea{font-size:16px!important}
     <div class="scale" id="scaleBtns" role="group" aria-label="Scale">Scale:
       <button type="button" data-scale="rate" aria-pressed="true">Per 10,000</button>
       <button type="button" data-scale="peak" aria-pressed="false">Each at its peak</button></div>
+    <div class="scale" id="fromBtns" role="group" aria-label="Years">Years:
+      <button type="button" data-from="" aria-pressed="true">All</button>
+      <button type="button" data-from="1960" aria-pressed="false">Since 1960</button>
+      <button type="button" data-from="1990" aria-pressed="false">Since 1990</button></div>
     <ul class="legend" id="legend"></ul>
     <p class="status" id="status" role="status" aria-live="polite"></p>
     <div id="chart"></div>
@@ -121,7 +125,7 @@ input,select,textarea{font-size:16px!important}
       scans, so early counts are lower bounds. <b>From 2015 the line is dashed</b>: the scans stop and the count
       comes from stanforddaily.com’s own search, divided by <span id="scale">1.2</span>, the factor its posts run above the scans
       for the same words in 2010–13, when both exist. A phrase stops at 2014 (that search can only match its words), and
-      very common words such as <em>the</em> are not drawn: both searches skip them. <b>Each at its peak</b> draws every word as a percent of its own highest period, so a rare word's shape shows beside a common one's. Hover or tap a period to read those articles; click one to see it year by year.</p>
+      very common words such as <em>the</em> are not drawn: both searches skip them. <b>Each at its peak</b> draws every word as a percent of its own highest period, so a rare word's shape shows beside a common one's. <b>Since 1990</b> gives the web years the whole width, for a word of the 2020s. Hover or tap a period to read those articles; click one to see it year by year.</p>
   </section>
 
   <details id="tableBox">
