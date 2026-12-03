@@ -1,7 +1,7 @@
 import {
   bins, binLabel, shortDept, parseTerms, parseRows, totals, counts, rates, examples, peak, niceTicks,
   fmtRate, encodeState, decodeState, VIEW, fitLabels, relative, PEAK_TICKS,
-  windowStart, yearStep, windowMax,
+  windowStart, yearStep, windowMax, peakNote,
 } from './thesis-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -110,13 +110,11 @@ function draw() {
     svg.append(el('path', { d, class: 'ln', stroke: c }));
     const last = s.rates.length - 1;
     if (v[last] != null) labels.push({ s, y: y(v[last]) });
-    const p = peak(s.rates);
     const li = document.createElement('li');
     li.innerHTML = '<span class="sw"></span><span></span><span class="peak"></span>';
     li.children[0].style.background = c;
     li.children[1].textContent = s.term;
-    const n = s.counts.reduce((a, b) => a + b, 0);
-    li.children[2].textContent = p == null ? '· never' : `· peak ${binLabel(BINS[p])} · ${n.toLocaleString('en-US')} titles`;
+    li.children[2].textContent = peakNote(s.rates, s.counts, BINS);
     legend.append(li);
   }
   labels.sort((a, b) => a.y - b.y);

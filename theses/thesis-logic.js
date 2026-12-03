@@ -3,6 +3,7 @@
  * (thesis-logic.test.mjs). The chart helpers shared with the Daily page (ticks, rate
  * formatting, peak) are imported from ../ngram-logic.js rather than copied. */
 export { niceTicks, fmtRate, peak, fitLabels, relative, PEAK_TICKS } from '../ngram-logic.js';
+import { peak } from '../ngram-logic.js';
 // The year window too: on the 1910-to-today axis 'internet' and 'software' live in the last
 // few points, and "Since 1990" gives them the width and the y-axis their own maximum.
 export { FROMS, windowStart, yearStep, windowMax } from '../ngram-logic.js';
@@ -86,6 +87,18 @@ export const shortDept = (d) => String(d).replace(/^(Department of|Dept\. of) /,
 
 export const binOf = (bs, year) => bs.findIndex((b) => year >= b.y0 && year <= b.y1);
 export const binLabel = (b) => (b.y0 === b.y1 ? String(b.y0) : `${b.y0}–${String(b.y1).slice(2)}`);
+// The last bin is still filling when it stops short of its five years (2025–26, fetched in
+// 2026): a word peaking there has peaked "so far", as on the Daily page. Only the last bin
+// can stop short: a clipped first bin (1893–94) still ends where its five years do.
+export const isOpenBin = (bs, i) => !!bs[i] && bs[i].y1 < bs[i].y0 - (bs[i].y0 % STEP) + STEP - 1;
+// The legend's note for one word: "· never", or "· peak 1970–74 · 458 titles", with
+// " so far" after an open last bin.
+export function peakNote(rs, cs, bs) {
+  const p = peak(rs);
+  if (p == null) return '· never';
+  const n = cs.reduce((a, b) => a + b, 0);
+  return `· peak ${binLabel(bs[p])}${isOpenBin(bs, p) ? ' so far' : ''} · ${n.toLocaleString('en-US')} titles`;
+}
 
 /* data/theses.tsv, one thesis a line: year, department index (-1: none), SearchWorks id,
  * title. The build writes it sorted by year. Lines that do not parse are dropped and

@@ -50,6 +50,18 @@ eq('a term with nothing searchable has no matcher', L.matcher('***'), null);
   eq('binOf finds a middle year', L.bins(1893, 2026)[L.binOf(bs, 1952)].y0, 1950);
   eq('binOf outside the span is -1', [L.binOf(bs, 1892), L.binOf(bs, 2027)], [-1, -1]);
   // the edge a `y < last` slip drops: a last year that starts a bin of its own
+  // an open last bin: clipped short of its five years by the fetch year
+  {
+    const b = L.bins(2000, 2026);
+    ok('a last bin cut short is open', L.isOpenBin(b, b.length - 1));
+    ok('a full bin before it is not', !L.isOpenBin(b, b.length - 2));
+    ok('a clipped FIRST bin is not open', !L.isOpenBin(L.bins(1893, 1910), 0));
+    const full = L.bins(2000, 2024);
+    ok('a last bin that runs its five years is not open', !L.isOpenBin(full, full.length - 1));
+    eq('a peak in the open bin reads so far', L.peakNote([1, 2, 5], [3, 4, 9], b.slice(-3)), '· peak 2025–26 so far · 16 titles');
+    eq('a peak in a closed bin does not', L.peakNote([1, 5, 2], [3, 9, 4], b.slice(-3)), '· peak 2020–24 · 16 titles');
+    eq('a word never used is never', L.peakNote([0, 0, null], [0, 0, 0], b.slice(-3)), '· never');
+  }
   eq('a last year on a bin boundary gets its own bin', L.bins(1950, 1955).map(L.binLabel), ['1950–54', '1955']);
   eq('a one-year bin is labelled by its year', L.binLabel({ y0: 2026, y1: 2026 }), '2026');
 }
@@ -189,6 +201,11 @@ if (existsSync(dir + 'theses.tsv')) {
     ok(`"${pre.label}" since 1990 has its own, lower y-axis`, since > 0 && since < 0.6 * all, `${since} vs ${all}`);
     ok('the window max is the max of the window', since === Math.max(...series.flatMap((v) => v.slice(L.windowStart(bs, 1990)).filter((x) => x != null))));
   }
+  // The open last bin on the shipped data: "climate" peaks in the still-filling 2025-26
+  // and must say "so far"; computer*'s 1970s peak must not.
+  ok('the shipped last bin is open (fetched mid-period)', L.isOpenBin(bs, bs.length - 1), L.binLabel(bs.at(-1)));
+  ok('"climate" peaks so far, in the open bin', / so far /.test(L.peakNote(r('climate'), L.counts(rows, bs, 'climate'), bs)), L.peakNote(r('climate'), L.counts(rows, bs, 'climate'), bs));
+  ok('"computer*" peaks in a closed bin', !/so far/.test(L.peakNote(r('computer*'), L.counts(rows, bs, 'computer*'), bs)));
   for (const p of meta.presets) {
     ok(`preset "${p.label}" terms are already clean`, p.terms.every((t) => L.cleanTerm(t) === t), JSON.stringify(p.terms));
     ok(`preset "${p.label}" is found`, p.terms.every((t) => L.counts(rows, bs, t).some((c) => c > 0)));
