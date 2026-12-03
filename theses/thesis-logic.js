@@ -3,6 +3,10 @@
  * (thesis-logic.test.mjs). The chart helpers shared with the Daily page (ticks, rate
  * formatting, peak) are imported from ../ngram-logic.js rather than copied. */
 export { niceTicks, fmtRate, peak, fitLabels, relative, PEAK_TICKS } from '../ngram-logic.js';
+// The year window too: on the 1910-to-today axis 'internet' and 'software' live in the last
+// few points, and "Since 1990" gives them the width and the y-axis their own maximum.
+export { FROMS, windowStart, yearStep, windowMax } from '../ngram-logic.js';
+import { FROMS } from '../ngram-logic.js';
 
 export const MAX_TERMS = 4;
 export const PER = 1000; // rates are "titles per 1,000"
@@ -147,12 +151,14 @@ export function examples(rows, bs, i, term, dept = -1, n = 5) {
 // URL state: ?q=neural,deep+learning&d=Department+of+Physics&scale=peak (scale is
 // 'rate', titles per 1,000, unless the link asks for 'each at its peak'). Read with parseTerms so a
 // hand-edited URL is cleaned the same way the input box is; an unknown department is
-// dropped rather than charting an empty filter.
-export function encodeState(terms, deptName, scale = 'rate') {
+// dropped rather than charting an empty filter. &from=1990 is the year window, kept only
+// for a window the page offers (FROMS), as on the Daily page.
+export function encodeState(terms, deptName, scale = 'rate', from = null) {
   const p = new URLSearchParams();
   if (terms.length) p.set('q', terms.join(','));
   if (deptName) p.set('d', deptName);
   if (scale === 'peak') p.set('scale', 'peak');
+  if (from != null && FROMS.includes(from)) p.set('from', String(from));
   const s = p.toString();
   return s ? `?${s}` : '';
 }
@@ -160,5 +166,6 @@ export function decodeState(search, depts = []) {
   const p = new URLSearchParams(search || '');
   const q = p.get('q');
   const d = depts.indexOf(p.get('d'));
-  return { terms: q == null ? null : parseTerms(q), dept: d, scale: p.get('scale') === 'peak' ? 'peak' : 'rate' };
+  const from = FROMS.find((f) => f != null && String(f) === p.get('from')) ?? null;
+  return { terms: q == null ? null : parseTerms(q), dept: d, scale: p.get('scale') === 'peak' ? 'peak' : 'rate', from };
 }

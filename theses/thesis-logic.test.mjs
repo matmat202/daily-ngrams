@@ -85,10 +85,20 @@ eq('shortDept keeps other names', L.shortDept('School of Education'), 'School of
 {
   const depts = ['Department of Physics', 'School of Education'];
   const s = L.encodeState(['neural', 'deep learning'], 'School of Education');
-  eq('state round-trips terms and department', L.decodeState(s, depts), { terms: ['neural', 'deep learning'], dept: 1, scale: 'rate' });
+  eq('state round-trips terms and department', L.decodeState(s, depts), { terms: ['neural', 'deep learning'], dept: 1, scale: 'rate', from: null });
   // "Each at its peak" rides in the link, so a shared chart opens on the scale it was sent in.
   const sp = L.encodeState(['neural'], 'Department of Physics', 'peak');
-  eq('a peak-scale link round-trips', L.decodeState(sp, depts), { terms: ['neural'], dept: 0, scale: 'peak' });
+  eq('a peak-scale link round-trips', L.decodeState(sp, depts), { terms: ['neural'], dept: 0, scale: 'peak', from: null });
+  // The year window rides in the link too, and only a window the page offers.
+  const sf = L.encodeState(['internet'], '', 'rate', 1990);
+  eq('a year-window link says from=1990', sf, '?q=internet&from=1990');
+  eq('a year-window link round-trips', L.decodeState(sf, depts), { terms: ['internet'], dept: -1, scale: 'rate', from: 1990 });
+  eq('all of it, peak and window, round-trips', L.decodeState(L.encodeState(['x'], 'School of Education', 'peak', 1960), depts),
+    { terms: ['x'], dept: 1, scale: 'peak', from: 1960 });
+  eq('every year stays out of the link', L.encodeState(['x'], '', 'rate', null), '?q=x');
+  eq('a window the page does not offer is not written', L.encodeState(['x'], '', 'rate', 1975), '?q=x');
+  eq('a window the page does not offer reads as every year', L.decodeState('?q=x&from=1975', depts).from, null);
+  eq('an empty from reads as every year', L.decodeState('?q=x&from=', depts).from, null);
   eq('the default scale stays out of the link', L.encodeState(['neural'], '', 'rate'), '?q=neural');
   eq('a peak link without words still says so', L.encodeState([], '', 'peak'), '?scale=peak');
   eq('an unknown scale reads as the rate', L.decodeState('?q=x&scale=log', depts).scale, 'rate');
@@ -163,6 +173,21 @@ if (existsSync(dir + 'theses.tsv')) {
     const [c, i] = [r('computer*'), r('internet')];
     const cm = Math.max(...c.filter((v) => v != null)), im = Math.max(...i.filter((v) => v != null));
     ok('"internet" is under half of computer*\'s height on the rate scale (else the peak scale is moot)', im < cm / 2, `${im} vs ${cm}`);
+  }
+  // The year window on the shipped bins: "Since 1990" starts at the 1990-94 bin, and it is
+  // why the window exists here -- computer*'s 1970s peak no longer sets the y-axis, so
+  // the axis tops out near 11 instead of 20 and "internet" and "software" nearly double.
+  for (const f of L.FROMS.filter((v) => v != null)) {
+    const i0 = L.windowStart(bs, f);
+    eq(`"Since ${f}" starts at the ${f} bin`, bs[i0].y0, f);
+    ok(`"Since ${f}" leaves several points to draw`, bs.length - i0 >= 3, `${bs.length - i0}`);
+  }
+  {
+    const pre = meta.presets.find((p) => p.terms.includes('internet'));
+    const series = pre.terms.map(r);
+    const all = L.windowMax(series, 0), since = L.windowMax(series, L.windowStart(bs, 1990));
+    ok(`"${pre.label}" since 1990 has its own, lower y-axis`, since > 0 && since < 0.6 * all, `${since} vs ${all}`);
+    ok('the window max is the max of the window', since === Math.max(...series.flatMap((v) => v.slice(L.windowStart(bs, 1990)).filter((x) => x != null))));
   }
   for (const p of meta.presets) {
     ok(`preset "${p.label}" terms are already clean`, p.terms.every((t) => L.cleanTerm(t) === t), JSON.stringify(p.terms));

@@ -115,6 +115,10 @@ input,select,textarea{font-size:16px!important}
     <div class="scale" id="scaleBtns" role="group" aria-label="Scale">Scale:
       <button type="button" data-scale="rate" aria-pressed="true">Per 1,000</button>
       <button type="button" data-scale="peak" aria-pressed="false">Each at its peak</button></div>
+    <div class="scale" id="fromBtns" role="group" aria-label="Years">Years:
+      <button type="button" data-from="" aria-pressed="true">All</button>
+      <button type="button" data-from="1960" aria-pressed="false">Since 1960</button>
+      <button type="button" data-from="1990" aria-pressed="false">Since 1990</button></div>
     <ul class="legend" id="legend"></ul>
     <p class="status" id="status" role="status" aria-live="polite">Loading the titles…</p>
     <div id="chart"></div>
@@ -122,7 +126,7 @@ input,select,textarea{font-size:16px!important}
       (<span id="count">about 62,000</span> in all, from SearchWorks). A word also counts its plural, so <em>network</em> finds
       <em>networks</em>; <em>neur*</em> finds any word starting <em>neur</em>; a phrase matches as typed. Only titles are
       searched, not abstracts. Early periods hold few theses, so a single title moves their line a lot: the tooltip gives the count. <span id="early"></span>
-      <strong>Each at its peak</strong> draws every word as a percent of its own highest period, so a rare word’s rise shows beside a common one’s.
+      <strong>Each at its peak</strong> draws every word as a percent of its own highest period, so a rare word’s rise shows beside a common one’s. <strong>Since 1990</strong> gives the internet years the whole width and their own scale.
       Hover or tap a period to read the titles.</p>
   </section>
 

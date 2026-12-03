@@ -1,6 +1,7 @@
 import {
   bins, binLabel, shortDept, parseTerms, parseRows, totals, counts, rates, examples, peak, niceTicks,
   fmtRate, encodeState, decodeState, VIEW, fitLabels, relative, PEAK_TICKS,
+  windowStart, yearStep, windowMax,
 } from './thesis-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -22,6 +23,7 @@ let dept = -1;            // index into META.depts, -1 for every department
 let TOT = [];             // titles per bin for the current department
 let current = [];         // [{term, slot, counts, rates}]
 let scale = 'rate';       // 'rate' (titles per 1,000) or 'peak' (each line as % of its own peak)
+let from = null;          // the year window's start (FROMS), null = every year
 let unpin = () => {};
 
 const el = (tag, attrs = {}, text) => {
@@ -42,7 +44,7 @@ function show(terms, { push = true } = {}) {
   for (const b of document.querySelectorAll('#presets button')) {
     b.setAttribute('aria-pressed', String(b.dataset.terms === terms.join(',')));
   }
-  if (push) history.replaceState(null, '', location.pathname + encodeState(terms, dept >= 0 ? META.depts[dept] : '', scale));
+  if (push) history.replaceState(null, '', location.pathname + encodeState(terms, dept >= 0 ? META.depts[dept] : '', scale, from));
   TOT = totals(ROWS, BINS, dept);
   current = terms.map((term, slot) => {
     const cs = counts(ROWS, BINS, term, dept);
@@ -70,14 +72,15 @@ function draw() {
   const fit = fitLabels(labelled.map((s) => s.term), measureLabel, { max: narrow ? Math.round(W / 3) : 150 });
   M.r = fit.margin;
   const iw = W - M.l - M.r, ih = H - M.t - M.b;
-  const max = Math.max(0, ...current.flatMap((s) => vals.get(s).filter((r) => r != null)));
+  const i0 = windowStart(BINS, from);
+  const max = windowMax(current.map((s) => vals.get(s)), i0);
   const ticks = peakMode ? PEAK_TICKS : niceTicks(max);
   const top = ticks[ticks.length - 1];
-  const x = (i) => M.l + (iw * i) / (BINS.length - 1);
+  const x = (i) => M.l + (iw * (i - i0)) / (BINS.length - 1 - i0);
   const y = (r) => M.t + ih - (ih * r) / top;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img',
     'aria-label': current.length
-      ? `Line chart, ${peakMode ? 'each word as a percent of its own peak in ' : ''}thesis titles per 1,000 containing ${current.map((s) => s.term).join(', ')}, ${BINS[0].y0} to ${BINS.at(-1).y1}`
+      ? `Line chart, ${peakMode ? 'each word as a percent of its own peak in ' : ''}thesis titles per 1,000 containing ${current.map((s) => s.term).join(', ')}, ${BINS[i0].y0} to ${BINS.at(-1).y1}`
       : 'Empty chart' });
 
   const ax = el('g', { class: 'ax' });
@@ -85,9 +88,10 @@ function draw() {
     ax.append(el('line', { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), class: t === 0 ? 'base' : '' }));
     ax.append(el('text', { x: M.l - 6, y: y(t) + 4, 'text-anchor': 'end' }, peakMode ? `${t}%` : fmtRate(t)));
   }
+  const every = yearStep(BINS.at(-1).y1 - BINS[i0].y0, narrow);
   BINS.forEach((b, i) => {
     const round = b.y0 - (b.y0 % 5);
-    if (round % (narrow ? 40 : 20) !== 0) return;
+    if (i < i0 || (round % every !== 0 && i !== i0)) return;
     ax.append(el('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, String(round)));
   });
   svg.append(ax);
@@ -98,6 +102,7 @@ function draw() {
     const v = vals.get(s);
     let d = '', pen = false;
     v.forEach((r, i) => {
+      if (i < i0) return;
       if (r == null) { pen = false; return; }
       d += `${pen ? 'L' : 'M'}${x(i).toFixed(1)},${y(r).toFixed(1)}`;
       pen = true;
@@ -127,8 +132,8 @@ function draw() {
   const dots = el('g');
   svg.append(dots);
   const hit = el('g', { fill: 'transparent' });
-  const step = iw / (BINS.length - 1);
-  BINS.forEach((b, i) => hit.append(el('rect', { x: x(i) - step / 2, y: M.t, width: step, height: ih + M.b, 'data-i': i })));
+  const step = iw / (BINS.length - 1 - i0);
+  BINS.forEach((b, i) => i >= i0 && hit.append(el('rect', { x: x(i) - step / 2, y: M.t, width: step, height: ih + M.b, 'data-i': i })));
   svg.append(hit);
   box.append(svg);
 
@@ -270,7 +275,20 @@ async function main() {
   for (const b of document.querySelectorAll('#scaleBtns button')) {
     b.addEventListener('click', () => {
       setScale(b.dataset.scale);
-      history.replaceState(null, '', location.pathname + encodeState(terms(), dept >= 0 ? META.depts[dept] : '', scale));
+      history.replaceState(null, '', location.pathname + encodeState(terms(), dept >= 0 ? META.depts[dept] : '', scale, from));
+      unpin(); draw();
+    });
+  }
+  // The year window, set the same way as the scale.
+  const setFrom = (v) => {
+    from = v;
+    for (const b of document.querySelectorAll('#fromBtns button')) b.setAttribute('aria-pressed', String(b.dataset.from === String(from ?? '')));
+  };
+  setFrom(st.from);
+  for (const b of document.querySelectorAll('#fromBtns button')) {
+    b.addEventListener('click', () => {
+      setFrom(b.dataset.from ? +b.dataset.from : null);
+      history.replaceState(null, '', location.pathname + encodeState(terms(), dept >= 0 ? META.depts[dept] : '', scale, from));
       unpin(); draw();
     });
   }
