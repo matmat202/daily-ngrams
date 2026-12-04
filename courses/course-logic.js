@@ -147,3 +147,43 @@ export function menu(groups) {
   }
   return out;
 }
+
+/* "Where it is taught": data/w/<shard>.tsv, built by projects/course-ngrams/where.py, holds
+ * per term the departments using it most -- `term<TAB>now|all<TAB>CS:17,MS&E:8`. The shard
+ * is the key's first character; where.py shard() makes the same choice, and the test
+ * checks every shipped line sits in the shard this names. */
+export function shardOf(key) {
+  const c = String(key ?? '').slice(0, 1);
+  if (c >= 'a' && c <= 'z') return c;
+  if (c >= '0' && c <= '9') return '0';
+  return '_';
+}
+
+/* -> Map term -> {span: 'now'|'all', depts: [{id, n}]}. A malformed line is dropped and
+ * counted, as parseTable does, never half-read. */
+export function parseWhere(tsv) {
+  const map = new Map();
+  let bad = 0;
+  for (const line of String(tsv).split('\n')) {
+    if (!line) continue;
+    const [term, span, list, extra] = line.split('\t');
+    const depts = (list ?? '').split(',').map((p) => {
+      const at = p.lastIndexOf(':');
+      return { id: p.slice(0, at), n: Number(p.slice(at + 1)) };
+    });
+    if (!term || extra != null || (span !== 'now' && span !== 'all')
+      || !depts.length || !depts.every((d) => d.id && Number.isInteger(d.n) && d.n > 0)) { bad++; continue; }
+    map.set(term, { span, depts });
+  }
+  return { map, bad };
+}
+
+/* The departments to name for a term under the current group: all of them for all of
+ * Stanford, only the school's own for a school, none for a department (it is the chart). */
+export function whereFor(entry, groups, group) {
+  if (!entry || group?.kind === 'dept') return [];
+  const byId = new Map((groups || []).filter((g) => g.kind === 'dept').map((g) => [g.id, g]));
+  return entry.depts
+    .map((d) => ({ ...d, g: byId.get(d.id) }))
+    .filter((d) => d.g && (!group || d.g.school === group.label));
+}

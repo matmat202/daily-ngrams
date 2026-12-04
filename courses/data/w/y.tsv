@@ -1,0 +1,276 @@
+y	now	ILAC:5,MED:5,LAW:1
+y docencia	all	LAW:24
+y2e2	now	CEE:2
+yacine	all	FRENCH:21
+yacine albert	all	FRENCH:21
+yalta	now	HISTORY:2,JEWISHST:2
+yalta 1945	now	HISTORY:2,JEWISHST:2
+yang	now	PHYSICS:2
+yang mills	now	PHYSICS:2
+yard	all	PE:31
+ye	now	COMPLIT:6,LAW:2
+year	now	LAW:112,PHIL:68,HISTORY:48,CHINLANG:38,EDUC:36
+year 16	now	EDUC:3
+year adjustment	now	EDUC:2
+year albanian	all	SPECLANG:30
+year all	now	OSPPARIS:4
+year amharic	all	AMELANG:57
+year and	now	LAW:11,CEE:3,MUSIC:3,INDE:1
+year arabic	now	ARABLANG:13
+year are	now	LAW:3
+year autumn	now	GEOPHYS:4
+year bengali	all	SPECLANG:36
+year business	all	SPANLANG:20
+year but	now	BIO:2
+year cherokee	all	SPECLANG:39
+year chinese	now	CHINLANG:17
+year classics	now	CLASSICS:7
+year collaboration	all	HISTORY:21
+year course	all	SPECLANG:28
+year curriculum	now	INDE:1
+year czech	all	SPECLANG:79
+year deals	now	LAW:2
+year dutch	all	SPECLANG:38
+year each	now	EDUC:3
+year education	now	EDUC:4
+year filipino	all	SPECLANG:51
+year finnish	all	SPECLANG:22
+year first	all	SPECLANG:90
+year french	now	FRENLANG:8,OSPPARIS:2
+year german	now	GERLANG:8,OSPBER:5
+year grad	all	TAPS:20
+year graduate	now	BIO:2,ENGLISH:2,MI:2,LINGUIST:1
+year hawaiian	all	SPECLANG:36
+year health	now	HRP:3
+year hebrew	now	JEWISHST:6
+year here	now	HISTORY:2
+year hindi	all	SPECLANG:108
+year history	now	HISTORY:2
+year hungarian	all	SPECLANG:114
+year icme	now	CME:2
+year if	all	ATHLETIC:99
+year igbo	all	AMELANG:62
+year in	now	ANTHRO:1,EDUC:1,LAW:1
+year indonesian	all	SPECLANG:27
+year instructor	now	FILMEDIA:3
+year italian	now	OSPFLOR:7
+year japanese	now	JAPANLNG:13,JAPAN:2
+year jd	now	LAW:11
+year jpd	all	ARTSTUDI:22
+year k'iche	all	SPECLANG:25
+year kazakh	all	SPECLANG:80
+year khmer	all	SPECLANG:27
+year lakota	all	SPECLANG:62
+year language	now	OSPPARIS:2,FRENLANG:1
+year law	now	LAW:7
+year long	now	OSPPARIS:4,EDUC:3,GENE:3,SOC:2
+year may	now	URBANST:1
+year mba	now	OIT:2
+year medical	now	INDE:4,SURG:4
+year mla	now	MLA:4
+year modern	now	CHINLANG:28
+year nahuatl	all	SPECLANG:76
+year navajo	all	SPECLANG:50
+year of	now	CHINLANG:6,INDE:3,CHEM:2,CLASSICS:2,ENGLISH:2
+year old	now	RELIGST:3,CLASSICS:2
+year on	now	ENGLISH:2
+year only	now	PHIL:3
+year or	now	HUMBIO:3
+year paper	now	SOC:3
+year persian	all	AMELANG:52
+year ph	now	ANTHRO:5,CHEM:4,ENGLISH:2,PSYCH:1
+year phd	now	BIO:3,STATS:2,ANTHRO:1,ECON:1
+year philosophy	now	PHIL:3
+year physics	now	PHYSICS:1
+year polish	all	SPECLANG:101
+year prerequisites	all	MUSIC:24
+year quechua	all	SPECLANG:84
+year romanian	all	SPECLANG:82
+year russian	now	SLAVIC:2
+year sanskrit	all	SPECLANG:45
+year second	all	SPECLANG:83
+year seminar	now	ECON:2
+year sequence	now	ARABLANG:13,JAPANLNG:4,GERLANG:2,SPANLANG:2
+year sequences	now	ECON:1
+year serbo	all	SPECLANG:24
+year sign	all	SPECLANG:72
+year sociology	now	SOC:13
+year spanish	now	SPANLANG:18,OSPSANTG:6,OSPMADRD:2
+year spring	now	GEOPHYS:1
+year students	now	LAW:6,ETHICSOC:3,MED:3,MUSIC:2,CHEM:1
+year swahili	all	AMELANG:141
+year tagalog	all	SPECLANG:48
+year thai	all	SPECLANG:26
+year the	now	LAW:5,EDUC:1
+year third	all	SPECLANG:64
+year this	now	GSBGEN:1
+year to	now	LAW:1
+year topic	now	PHIL:2
+year turkish	all	AMELANG:103
+year twi	all	AMELANG:59
+year ukrainian	all	SPECLANG:66
+year urdu	all	SPECLANG:21
+year uzbek	all	SPECLANG:20
+year vietnamese	all	SPECLANG:108
+year was	all	MI:20
+year we	now	ENGLISH:2
+year winter	now	GEOPHYS:2
+year writing	now	PWR:3
+year xhosa	all	AMELANG:29
+year yiddish	now	JEWISHST:3
+year yoruba	all	AMELANG:80
+year zulu	all	AMELANG:41
+yearly	now	MS&E:2
+yearly recommended	now	MS&E:2
+years	now	LAW:47,HISTORY:28,POLISCI:21,ENGLISH:18,CLASSICS:15
+years after	now	POLISCI:3,RELIGST:2
+years ago	now	HISTORY:6,LAW:5,CLASSICS:3,POLISCI:2
+years and	now	LAW:5,HISTORY:2
+years has	now	ANTHRO:2,CHINA:2
+years have	now	LAW:4,AA:2
+years in	now	JAPAN:2,LAW:1
+years later	now	POLISCI:2
+years of	now	LAW:8,HISTORY:6,ARTHIST:4,AMSTUD:3,ILAC:3
+years or	now	PUBLPOL:2
+years the	now	LAW:4,FRENCH:3,PSYCH:1
+years this	now	LAW:2
+yeast	now	BIO:1
+yellow	all	FINANCE:27
+yellow term	all	FINANCE:27
+yellowstone	all	EARTHSYS:20
+yersinia	all	BIO:24
+yersinia diverse	all	BIO:22
+yes	now	LAW:2
+yet	now	HISTORY:29,LAW:28,ARTHIST:12,RELIGST:12,CSRE:10
+yet are	all	LAW:33
+yet it	all	POLISCI:20
+yet keep	now	POLISCI:2
+yet often	now	BIO:2
+yet pertinent	now	HISTORY:2
+yet the	now	AFRICAAM:1
+yet there	all	FEMGEN:21
+yet to	now	ARTHIST:2,LAW:1
+yiddish	now	JEWISHST:11,SLAVIC:8
+yiddish and	now	JEWISHST:4,SLAVIC:4
+yiddish first	now	JEWISHST:2
+yiddish second	now	JEWISHST:2
+yiddish third	all	AMELANG:28
+yield	now	HISTORY:3,BIO:2,EE:2,LAW:2,MS&E:2
+yield duration	now	MS&E:2
+yielding	now	LAW:33
+yielding activities	now	LAW:30
+yielding activity	now	LAW:3
+yjl	now	TAPS:4
+yjl stanford	now	TAPS:4
+yoga	now	RELIGST:1
+yoga poses	all	PE:21
+yoga will	all	PE:22
+york	now	ENGLISH:3,LAW:3,GSBGEN:2,HISTORY:2,TAPS:2
+york times	now	GSBGEN:2,MGTECON:1
+yoruba	all	AMELANG:89
+yoruba first	all	AMELANG:29
+yoruba language	all	AMELANG:22
+yoruba second	all	AMELANG:27
+yoruba third	all	AMELANG:28
+yoshimoto	now	JAPAN:2
+yoshimoto banana	now	JAPAN:2
+you	now	LAW:77,ENGLISH:54,MUSIC:54,MATH:40,HISTORY:35
+you a	now	LAW:2,PUBLPOL:1
+you are	now	MUSIC:43,MATH:37,LAW:13,EDUC:6,OB:5
+you build	now	ENGR:2
+you can	now	LAW:7,TAPS:6,MED:5,CS:3,EDUC:3
+you come	now	OB:2
+you cultivate	now	OB:1
+you develop	now	ACCT:2
+you do	now	LAW:4,PHIL:2
+you enroll	now	GENE:10,LAW:4
+you ever	now	TAPS:2
+you gain	now	BIOS:2
+you have	now	LAW:10,POLISCI:6,CS:4,PHIL:4,CSRE:3
+you in	now	LAW:2,PWR:1
+you know	now	HISTORY:3,CSRE:1
+you learn	now	PSYCH:2
+you make	now	MKTG:2,GSBGEN:1,OB:1
+you may	now	LAW:9,CSRE:2
+you must	now	LAW:5,RELIGST:4,COMPLIT:2,MATH:2
+you need	now	LAW:2,OB:2
+you of	now	LAW:2
+you on	now	BIO:7,CS:2
+you really	all	PHIL:27
+you should	now	LINGUIST:1,PHIL:1
+you sign	now	BIO:7
+you the	now	LAW:3,EDUC:2
+you think	now	OB:1
+you through	now	TAPS:2
+you to	now	HISTORY:11,LAW:10,OB:9,SOC:6,ECON:5
+you understand	now	STRAMGT:1
+you want	now	LAW:5,TAPS:2
+you will	now	LAW:21,PWR:16,ENGLISH:14,GSBGEN:13,SOC:12
+you wish	now	LAW:2
+you with	now	LAW:7,MKTG:2
+you would	now	MATSCI:9,LAW:3,MKTG:2
+you'll	now	MATH:30,PWR:8,CS:6,EDUC:4,ENGLISH:4
+you'll be	now	MATH:30
+you're	now	LAW:5
+you've	now	MKTG:2
+you've done	now	MKTG:2
+young	now	EDUC:10,TAPS:5,COMPLIT:4,FEMGEN:4,HUMBIO:4
+young adults	now	PEDS:2
+young children	now	EDUC:3,PSYCH:3
+young jean	now	TAPS:4
+young people	now	EDUC:3
+young professionals	now	SOC:2
+young stem	all	ME:21,EDUC:20
+your	now	MUSIC:56,LAW:48,MATH:38,ENGLISH:30,CS:24
+your ability	now	OB:3
+your academic	now	MKTG:2
+your career	now	GSBGEN:2
+your chip	now	EE:1
+your choice	now	LAW:4,PWR:3
+your classmates	now	OB:2
+your clients	now	LAW:2
+your communication	all	GSBGEN:33
+your community	now	CSRE:3
+your consent	now	LAW:2
+your creative	now	ENGLISH:4
+your delivery	now	GSBGEN:1
+your experience	now	OB:1
+your grade	now	OB:1
+your growth	now	ENGLISH:4
+your image	now	MUSIC:40
+your instructor	now	LAW:2
+your instructors	all	BIOMEDIN:28
+your life	now	ENGR:3,FEMGEN:1,PHIL:1,TAPS:1
+your major	now	TAPS:4
+your name	now	GERMAN:4
+your negotiation	now	OB:1
+your own	now	ENGLISH:11,LAW:8,HISTORY:7,PSYCH:6,SOC:6
+your personal	now	GSBGEN:2
+your place	now	MUSIC:3
+your process	now	TAPS:2
+your quantitative	all	OIT:23
+your repertoire	now	OB:1
+your request	now	MATH:37
+your research	now	CS:7,URBANST:2
+your response	now	GERMAN:4
+your rights	now	LAW:3
+your skills	now	OB:1
+your sociological	now	SOC:4
+your stories	now	FEMGEN:1,TAPS:1
+your story	now	PWR:2
+your understanding	now	ENGLISH:4
+yourself	now	PWR:4,DLCL:3,ENGLISH:3,ENGR:3,CHEMENG:2
+youth	now	EDUC:20,LAW:12,CSRE:5,EARTHSYS:5,AFRICAAM:3
+youth a	now	CSRE:2,EDUC:2
+youth and	now	LAW:6,EDUC:5,CSRE:2
+youth correctional	all	LAW:36
+youth culture	now	FRENCH:3
+youth development	now	EDUC:4
+youth to	now	CSRE:2,EDUC:2
+yu	now	CHINLANG:2
+yu hua	now	CHINLANG:2
+yugoslav	all	FILMSTUD:40,REES:22
+yugoslav contexts	all	FILMSTUD:40
+yugoslav film	all	FILMSTUD:40
+yugoslavia	now	HISTORY:4,ANTHRO:2,LAW:1,REES:1
+yugoslavia the	now	HISTORY:2

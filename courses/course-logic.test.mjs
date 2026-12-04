@@ -1,6 +1,6 @@
 // node site/courses/course-logic.test.mjs — every pure function the courses page depends
 // on, plus the shipped data checked against the logic that reads it. Exit 1 on any failure.
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import * as L from './course-logic.js';
 
@@ -96,6 +96,25 @@ eq('fmtChange none', L.fmtChange(null), '');
   const u = new URL(L.searchUrl('ai', '2025-26', 'CS'));
   eq('a department link filters ExploreCourses', u.searchParams.get('filter-departmentcode-CS'), 'on');
   ok('no department, no filter', ![...new URL(L.searchUrl('ai', '2025-26')).searchParams.keys()].some((k) => k.startsWith('filter-')));
+}
+
+// --- where it is taught: shard names and the line format -------------------------------
+eq('shardOf: a letter', L.shardOf('climate'), 'c');
+eq('shardOf: a digit', L.shardOf('3d printing'), '0');
+eq('shardOf: anything else', L.shardOf('ωmega'), '_');
+eq('shardOf: z and a are letters', [L.shardOf('zoom'), L.shardOf('art')], ['z', 'a']);
+{
+  const { map, bad } = L.parseWhere('climate\tnow\tCEE:60,MS&E:5\nfax\tall\tEE:9\nx\tsoon\tCS:1\ny\tnow\tCS:0\nz\tnow\t\nw\tnow\tCS:1\tmore\n');
+  eq('parseWhere reads span and departments, & in an id', map.get('climate'), { span: 'now', depts: [{ id: 'CEE', n: 60 }, { id: 'MS&E', n: 5 }] });
+  eq('parseWhere keeps an all-years line', map.get('fax').span, 'all');
+  eq('parseWhere drops bad span, zero, empty list, extra field', [bad, map.size], [4, 2]);
+  const gs = [{ id: 'CEE', kind: 'dept', school: 'Engineering' }, { id: 'MS&E', kind: 'dept', school: 'Engineering' },
+    { id: 'POLISCI', kind: 'dept', school: 'Humanities & Sciences' }, { id: 'engineering', kind: 'school', label: 'Engineering' }];
+  const e = { span: 'now', depts: [{ id: 'POLISCI', n: 9 }, { id: 'CEE', n: 6 }, { id: 'GONE', n: 5 }, { id: 'MS&E', n: 2 }] };
+  eq('whereFor all of Stanford: every listed department, in order', L.whereFor(e, gs, null).map((d) => d.id), ['POLISCI', 'CEE', 'MS&E']);
+  eq('whereFor a school: only its own', L.whereFor(e, gs, gs[3]).map((d) => d.id), ['CEE', 'MS&E']);
+  eq('whereFor a department: nothing', L.whereFor(e, gs, gs[0]), []);
+  eq('whereFor no entry: nothing', L.whereFor(null, gs, null), []);
 }
 
 // --- the shipped data, read the way the page reads it ---------------------------------
@@ -202,6 +221,39 @@ if (existsSync(dir + 'terms.tsv')) {
   const avg = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
   ok('CS uses "machine learning" 10x more than Stanford does', avg(rate('CS', 'machine learning')) > 10 * avg(L.rates(L.lookup(table, 'machine learning'), meta.totals)));
   ok('Doerr uses "climate" 3x more than Stanford does', avg(rate('sustainability-doerr', 'climate')) > 3 * avg(L.rates(L.lookup(table, 'climate'), meta.totals)));
+  // "Where it is taught" (data/w/): recomputed here from the department tables above, a
+  // second implementation of where.py's ranking, and every line in the shard shardOf names.
+  {
+    const lastI = n - 1, depts = groups.filter((g) => g.kind === 'dept');
+    const want = new Map();
+    for (const g of depts) for (const [k, cs] of T.get(g.id)) (want.get(k) ?? want.set(k, []).get(k)).push([g.id, cs]);
+    const rank = (rows, i) => rows.map(([id, cs]) => [id, i == null ? cs.reduce((a, b) => a + b, 0) : cs[i]])
+      .filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)).slice(0, 5)
+      .map(([id, v]) => `${id}:${v}`).join(',');
+    const files = existsSync(dir + 'w') ? readdirSync(dir + 'w') : [];
+    let lines = 0, wbad = 0, misplaced = 0, wrong = 0, firstWrong = '';
+    const seen = new Set();
+    for (const f of files) {
+      const { map, bad: b } = L.parseWhere(readFileSync(dir + 'w/' + f, 'utf8'));
+      wbad += b;
+      for (const [term, e] of map) {
+        lines++; seen.add(term);
+        if (`${L.shardOf(term)}.tsv` !== f) misplaced++;
+        const rows = want.get(term) ?? [];
+        const now = rank(rows, lastI);
+        const exp = now ? `now\t${now}` : `all\t${rank(rows)}`;
+        const got = `${e.span}\t${e.depts.map((d) => `${d.id}:${d.n}`).join(',')}`;
+        if (got !== exp) { wrong++; firstWrong ||= `${term}: ${got} want ${exp}`; }
+      }
+    }
+    ok('where: shards ship', files.length >= 20, `${files.length} files`);
+    eq('where: every line parses', wbad, 0);
+    eq('where: every line is in its shard', misplaced, 0);
+    eq('where: every term a department uses has a line', [...want.keys()].filter((k) => !seen.has(k)).length, 0);
+    ok('where: every line matches a recount of the department tables', lines > 50000 && wrong === 0, `${wrong} of ${lines}: ${firstWrong}`);
+    const ml = L.parseWhere(readFileSync(dir + 'w/m.tsv', 'utf8')).map.get('machine learning');
+    ok('where: CS teaches "machine learning" most', ml?.span === 'now' && ml.depts[0].id === 'CS', JSON.stringify(ml));
+  }
   for (const p of meta.presets) {
     ok(`preset "${p.label}" terms are already keys`, p.terms.every((t) => key(t) === t), JSON.stringify(p.terms));
     ok(`preset "${p.label}" is in the table`, p.terms.every((t) => table.has(t)), JSON.stringify(p.terms.filter((t) => !table.has(t))));

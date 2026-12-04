@@ -89,6 +89,14 @@ footer{font-size:12px;color:var(--ink-2);line-height:1.5;margin:18px 2px 8px}
 .tip .ex{font-size:11px;color:var(--ink-3);margin-top:6px}
 .nav{font-size:13px;margin:0 0 6px}
 .refused{font-size:12px;color:var(--accent);margin:-4px 2px 8px;min-height:0}
+.where{margin:8px 4px 0;font-size:13px}
+.where h3{font-size:13px;margin:0 0 4px;color:var(--ink-2);font-weight:600}
+.where p{margin:4px 0;line-height:1.9}
+.where .sw{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.where button{font:inherit;font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--ink);cursor:pointer;font-variant-numeric:tabular-nums}
+.where button:hover{border-color:var(--accent)}
+.where .wnote{font-size:11px;color:var(--ink-3);line-height:1.4}
 .legend .chg{color:var(--ink-2);font-variant-numeric:tabular-nums}
 /* iOS Safari zooms the page into any field under 16px when it is tapped (input-zoom) */
 input,select,textarea{font-size:16px!important}
@@ -114,6 +122,7 @@ input,select,textarea{font-size:16px!important}
     <ul class="legend" id="legend"></ul>
     <p class="status" id="status" role="status" aria-live="polite">Loading the counts…</p>
     <div id="chart"></div>
+    <div class="where" id="whereBox" aria-live="polite"></div>
     <p class="note">Courses per 1,000 whose title or description uses the word, out of every course in that year’s
       ExploreCourses bulletin (<span id="range"></span>). A course listed under several subjects counts once. A word also
       counts its plural, so <em>network</em> finds <em>networks</em>; a phrase matches as two adjacent words. <strong>Descriptions

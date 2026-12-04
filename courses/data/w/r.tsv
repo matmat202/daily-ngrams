@@ -1,0 +1,3004 @@
+r	now	LAW:112,MED:12,STATS:12,BIOS:8,ECON:8
+r and	now	POLISCI:2
+r b	now	MUSIC:3
+r content	now	SPANLANG:1
+r credit	now	LAW:47
+r d	now	CS:2
+r f	now	LAW:16
+r in	now	STATS:3
+r paper	now	LAW:15
+r prerequisite	now	STATS:1
+r requirement	now	LAW:78,HISTORY:1
+r research	all	LAW:31
+r the	all	BIO:21
+r through	all	STATS:21
+r tools	now	STATS:2
+r watson	now	CEE:1
+ra	now	EDUC:1
+ra role	now	EDUC:1
+rabbinic	now	RELIGST:1
+rabelai	now	FRENCH:3
+rabelais	now	FRENCH:3
+rabelais poetry	now	FRENCH:2
+rac	now	AFRICAAM:1,AMSTUD:1,CSRE:1
+race	now	CSRE:103,HISTORY:85,FEMGEN:53,LAW:47,ENGLISH:45
+race and	now	CSRE:51,HISTORY:37,SOC:20,AFRICAAM:19,AMSTUD:15
+race are	now	HISTORY:2
+race as	now	AFRICAAM:1,ANTHRO:1
+race class	now	FEMGEN:6,HISTORY:6,SOC:5,LAW:3,CSRE:2
+race contributed	now	HISTORY:2,RELIGST:2
+race crime	all	PSYCH:26
+race difference	all	ANTHRO:20
+race ethnicity	now	CSRE:20,FEMGEN:10,HISTORY:10,AMSTUD:8,EDUC:8
+race from	now	CSRE:2
+race gender	now	ENGLISH:14,CSRE:12,FEMGEN:10,AMSTUD:9,HISTORY:8
+race have	now	CSRE:2
+race in	now	CSRE:5,HISTORY:3,ARTHIST:2,SOC:1
+race is	now	ANTHRO:1,CSRE:1,SOC:1
+race politics	now	AFRICAAM:2,AMSTUD:2,CSRE:2
+race relations	now	CSRE:3,LAW:2,ENGLISH:1,SOC:1
+race religion	now	RELIGST:1
+race shaped	now	HISTORY:2,RELIGST:2,CSRE:1
+race the	now	AMSTUD:4,HISTORY:3,CSRE:1,EDUC:1
+race theory	now	LAW:5,EDUC:4,CSRE:3
+races	now	AFRICAAM:1,AMSTUD:1,CSRE:1
+races what	now	AFRICAAM:1,AMSTUD:1
+rachel	now	ENGLISH:6
+rachilde	now	COMPLIT:1
+racial	now	CSRE:61,HISTORY:46,LAW:40,AFRICAAM:29,ENGLISH:23
+racial and	now	CSRE:13,AFRICAAM:6,ENGLISH:6,SOC:5,EDUC:4
+racial attitudes	now	HISTORY:2,RELIGST:2,CSRE:1
+racial boundary	now	SOC:2
+racial capitalism	now	HISTORY:10
+racial climate	all	EDUC:29
+racial conflict	all	SOC:28
+racial discrimination	now	LAW:2
+racial disparities	now	LAW:2
+racial equality	now	LAW:3
+racial ethnic	now	CSRE:9,EDUC:7,HISTORY:5,AFRICAAM:4,LINGUIST:4
+racial groups	all	CSRE:24
+racial identity	now	CSRE:4,PUBLPOL:3,HISTORY:2,POLISCI:1
+racial ideologies	all	HISTORY:29
+racial inequality	now	CSRE:1,LAW:1,PSYCH:1,SOC:1
+racial justice	now	CSRE:13,LAW:11,FEMGEN:5,HISTORY:5,AFRICAAM:3
+racial politics	now	HISTORY:4
+racial prejudice	now	HISTORY:2
+racial profiling	now	LAW:1
+racial protest	now	SOC:2
+racial representation	now	ENGLISH:2
+racial slavery	now	HISTORY:1
+racial stereotyping	now	PSYCH:1
+racial subordination	now	LAW:1
+racial understandings	now	ANTHRO:1
+racialization	now	AMSTUD:5,ASNAMST:5,CSRE:5,HISTORY:4,EDUC:3
+racialization and	now	AMSTUD:3
+racialization of	now	HISTORY:3
+racialized	now	CSRE:10,AFRICAAM:7,SOC:6,AMSTUD:5,FEMGEN:5
+racialized and	now	CSRE:1
+racially	now	CSRE:3,COMPLIT:2,LAW:2
+racine	now	FRENCH:3
+racism	now	CSRE:27,AFRICAAM:16,HISTORY:14,LAW:11,AMSTUD:9
+racism and	now	CSRE:11,LAW:8,ENGLISH:5,AFRICAAM:4,FEMGEN:4
+racism in	now	SOC:4,ASNAMST:3,CSRE:3
+racism sexism	now	AFRICAAM:3,CSRE:2
+racism the	now	HISTORY:1
+racist	now	CSRE:8,LAW:4,AFRICAAM:2
+radar	now	EE:10,GEOPHYS:5
+radar and	now	EE:2,GEOPHYS:2
+radar remote	now	EE:2,GEOPHYS:2
+radcliffe	now	COMPLIT:2,ENGLISH:2
+radclyffe	now	FEMGEN:1
+radclyffe hall	now	FEMGEN:1
+radiation	now	PHYSICS:7,APPPHYS:6,RAD:5,AA:4,CEE:3
+radiation and	now	PHYSICS:2,ME:1
+radiation free	now	APPPHYS:1
+radiation from	now	AA:3
+radiation lightsource	now	APPPHYS:2
+radiation studied	all	EE:22
+radiative	now	PHYSICS:3,ME:2
+radiative exchange	now	ME:1
+radical	now	HISTORY:12,FEMGEN:5,PWR:5,ARTHIST:4,COMPLIT:4
+radical experiments	all	TAPS:22
+radical naturalism	all	ARTHIST:22
+radically	now	ENGLISH:8,COMPLIT:5,HISTORY:5,AMSTUD:4,FRENCH:3
+radically fresh	now	FRENCH:3
+radicals	now	HISTORY:3
+radicals believed	now	HISTORY:2
+radio	now	EE:7,CHINLANG:3,MUSIC:3,COMM:2,ECON:2
+radio and	now	CHINLANG:3,EE:2
+radio frequency	now	EE:3
+radio spectrum	now	ECON:2
+radioactivity	now	PHYSICS:2
+radiofrequency	now	RAD:1
+radiogenic	all	GES:25
+radiogenic isotopes	all	GES:25
+radiograph	now	SURG:3
+radiographs	now	SURG:3
+radiographs ct	now	SURG:3
+radiography	now	RAD:3
+radiology	now	RAD:14,MED:3
+radiology and	now	RAD:5
+radiology clerkship	now	RAD:3
+radiometric	now	EARTHSYS:2,ESS:2
+radiometric data	now	EARTHSYS:2,ESS:2
+rafael	now	PSYC:2
+rafael pelayo	now	PSYC:2
+rag	all	EDUC:37
+rage	now	LAW:1
+raging	now	HISTORY:2,JEWISHST:2
+raging in	now	HISTORY:2,JEWISHST:2
+ragtime	now	MUSIC:1
+rahner	all	RELIGST:20
+railroad	now	HISTORY:1
+railroads	now	HISTORY:1
+rain	now	CEE:2
+rain stratospheric	now	CEE:2
+rainfall	now	CEE:4,EARTHSYS:2,GEOPHYS:2
+rainfall local	now	CEE:2
+rainfall to	now	EARTHSYS:2,GEOPHYS:2
+rais	now	LAW:5,HISTORY:4,PHIL:2
+raise	now	LAW:13,PHIL:6,ENGLISH:5,HISTORY:5,CLASSICS:3
+raise and	now	STRAMGT:1
+raised	now	LAW:16,ENGLISH:6,PHIL:6,HISTORY:4,EARTHSYS:3
+raised by	now	LAW:5,PHIL:5,HISTORY:2,COMPLIT:1,MED:1
+raised in	now	LAW:7
+raises	now	LAW:5,HISTORY:4,PHIL:2
+raises complex	now	LAW:1
+raising	now	LINGUIST:3,STRAMGT:3,LAW:2,MS&E:2,FINANCE:1
+raising critical	all	FEMGEN:20
+raising money	now	STRAMGT:1
+ralph	now	ENGLISH:2
+raman	now	EE:3
+ramification	now	RELIGST:2
+ramifications	now	RELIGST:2
+ramifications in	all	HISTORY:24
+ramjet	now	AA:2
+ramjets	now	AA:2
+ramo	now	ILAC:2
+ramon	all	ILAC:38
+ramos	now	ILAC:2
+ramp	now	CEE:6,ENERGY:6
+ramps	now	CEE:6,ENERGY:6
+ramps to	now	CEE:6,ENERGY:6
+ramsey	now	MED:2,MATH:1
+ranching	all	EARTHSYS:21
+random	now	STATS:29,MS&E:11,MATH:10,EE:8,CS:6
+random drift	now	BIO:2
+random effects	now	STATS:4
+random forests	now	STATS:5
+random genetic	now	BIO:2
+random numbers	now	MS&E:1
+random processes	now	CS:2,EE:1
+random signals	now	EE:2
+random variables	now	MS&E:5,STATS:4,CEE:3,ECON:3,MATH:3
+random walk	now	MATH:4,STATS:4
+random walks	now	STATS:5,CME:3,MATH:3,CS:1
+randomization	now	STATS:6,CS:2
+randomization anova	now	STATS:2
+randomized	now	STATS:4,ECON:2,EDUC:2,MGTECON:2,SOC:2
+randomized algorithms	now	CME:1,CS:1
+randomized experiment	now	SOC:2
+randomized experiments	now	MGTECON:2,ECON:1
+randomness	now	CS:5
+rang	now	EE:2
+range	now	LAW:71,HISTORY:45,ENGLISH:35,ANTHRO:33,ARTHIST:33
+range and	all	PWR:30
+range doppler	now	EE:2,GEOPHYS:2
+range from	now	ARTHIST:7,COMPLIT:7,ENGLISH:6,LAW:5,SLAVIC:5
+range of	now	LAW:62,HISTORY:41,ANTHRO:29,RELIGST:28,ARTHIST:26
+range province	now	GEOPHYS:2
+ranges	now	EE:2
+ranging	now	ENGLISH:14,LAW:14,HISTORY:12,CS:10,RELIGST:8
+ranging from	now	ENGLISH:11,HISTORY:11,LAW:11,CS:10,RELIGST:8
+ranging interests	now	CEE:6,ENERGY:6
+rank	now	STATS:2
+ranking	now	COMM:3,LAW:1
+ranking form	all	LAW:77
+rape	now	FEMGEN:4,LAW:4,FRENCH:2
+rape culture	now	FEMGEN:3,FRENCH:2
+rape domestic	now	LAW:2
+rape orgasm	now	FEMGEN:2,FRENCH:2
+raphael	now	ARTHIST:3
+rapid	now	CEE:14,HISTORY:9,ME:9,CS:6,ENERGY:6
+rapid demographic	all	EDUC:28
+rapid energy	now	CEE:6
+rapid evaluation	now	CEE:2
+rapid generation	now	CEE:2
+rapid modernization	now	GERMAN:2
+rapid prototype	now	ME:2
+rapid prototyping	now	ME:5,CS:2
+rapid social	now	HISTORY:2
+rapid urbanization	all	ARTHIST:22
+rapidly	now	LAW:16,CS:6,CEE:5,HISTORY:5,EDUC:4
+rapidly changing	now	LAW:7,OB:1
+rapidly developing	all	AMELANG:39
+rapidly evolving	now	LAW:4
+rapidly growing	now	CEE:3
+rapper	now	MUSIC:3
+rappers	now	MUSIC:3
+rappers writers	now	MUSIC:1
+rare	now	HISTORY:11,LAW:7,CLASSICS:5
+rare books	now	HISTORY:7
+rare cases	now	LAW:5
+rarefied	now	ME:2
+rarely	now	LAW:3,INTNLREL:2
+rasberry	now	CS:2
+rasberry pi	now	CS:2
+raspberry	now	CS:3
+raspberry pi	now	CS:3
+rasterization	now	CS:3
+rat	now	LAW:9,ECON:6,FINANCE:4,SOC:4,CEE:3
+rate	now	LAW:11,ECON:9,CEE:7,GEOPHYS:7,FINANCE:6
+rate and	now	MATSCI:2,STATS:1
+rate determination	now	ECON:1
+rate distortion	all	EE:24
+rate of	now	MS&E:2
+rate processes	now	MATSCI:1
+rate state	now	GEOPHYS:2
+rate systems	now	EE:2
+rates	now	LAW:9,ECON:6,FINANCE:4,SOC:4,CEE:3
+rates and	now	LAW:1,MGTECON:1
+rates cross	now	PHYSICS:2
+rates evaluating	now	MS&E:2
+rates measuring	now	MS&E:2
+rates of	now	BIO:2,MATH:1
+rather	now	LAW:27,HISTORY:20,ARTHIST:14,ENGLISH:12,FEMGEN:11
+rather it	now	HISTORY:3
+rather than	now	LAW:22,HISTORY:17,ARTHIST:14,ENGLISH:9,FEMGEN:8
+rather this	now	RELIGST:2
+rather to	now	ACCT:2
+ratification	now	HISTORY:4,LAW:4
+ratification of	now	LAW:4
+rating	now	PSYCH:2,CEE:1
+ratio	now	STATS:5,ACCT:2,EE:2
+ratio analysis	now	ACCT:2
+ratio and	now	STATS:2
+rational	now	LAW:10,PHIL:7,COMPLIT:6,CS:3,ECON:3
+rational self	all	PHIL:21
+rationale	now	LAW:10,ECON:5,EDUC:5,PUBLPOL:3,ACCT:2
+rationale for	now	ECON:3,ACCT:2,PUBLPOL:1
+rationales	now	LAW:9,EDUC:2,PUBLPOL:2
+rationales for	now	LAW:6,PUBLPOL:2
+rationalist	now	LAW:2
+rationalist expected	now	LAW:1
+rationalists	all	PHIL:30
+rationality	now	PHIL:9,HISTORY:3,POLISCI:3,SOC:2,SYMSYS:2
+rationality and	now	PHIL:2,SOC:2,SYMSYS:2,LAW:1
+rationality what	all	PHIL:24
+ratios	now	STATS:3
+ravenswood	all	EDUC:21
+ravenswood reads	all	EDUC:20
+raw	now	CHEMENG:4
+raw materials	now	CHEMENG:4
+rawl	now	POLISCI:8,COMM:3,ETHICSOC:3,PHIL:3,PUBLPOL:1
+rawls	now	POLISCI:8,COMM:3,ETHICSOC:3,PHIL:3,PUBLPOL:1
+rawls and	now	POLISCI:4,COMM:3
+ray	now	MATSCI:11,APPPHYS:7,PHYSICS:6,EE:5,BIOE:4
+ray ct	now	BIOE:2
+ray diffraction	now	MATSCI:5
+ray fels	now	APPPHYS:2
+ray lasers	now	APPPHYS:1
+ray matter	now	APPPHYS:2
+ray photoelectron	now	MATSCI:2
+ray scattering	now	APPPHYS:2
+ray stars	now	PHYSICS:2
+ray theory	now	GEOPHYS:1
+ray tracing	now	CS:2
+ray vibrational	now	MATSCI:2
+rayleigh	now	ME:2
+rays	now	PHYSICS:2
+raz	all	PHIL:21
+rc	all	EMED:20
+rc cpr	all	EMED:20
+rd	now	PSYC:7
+rd rm	now	PSYC:7
+re	now	CSRE:16,AFRICAAM:8,CLASSICS:8,COMPLIT:8,EDUC:8
+re emergence	now	EARTHSYS:2
+re enrollment	now	MUSIC:3
+re entry	now	JAPAN:2
+re imagine	now	CSRE:4
+re performance	now	SLAVIC:2
+re print	now	ARTSTUDI:1
+re risking	now	OIT:2,BIOE:1,ME:1,MED:1
+reach	now	LAW:9,HISTORY:7,ARTHIST:6,MED:5,AMSTUD:4
+reach its	now	MUSIC:2
+reach of	now	LAW:3
+reach out	all	BIOMEDIN:28
+reach their	now	JAPANLNG:3
+reached	now	LAW:4
+reaching	now	HISTORY:4,LAW:4,FEMGEN:2
+reacting	now	ME:3
+reacting flows	now	ME:1
+reaction	now	CHEM:16,CHEMENG:12,LAW:11,ME:6,CEE:5
+reaction diffusion	now	ME:2,BIOE:1
+reaction mechanisms	now	CHEM:3
+reaction papers	now	LAW:7
+reactions	now	CHEMENG:9,CHEM:8,CEE:5,PSYC:4,EARTHSYS:3
+reactions electronic	all	CHEMENG:20
+reactions energetics	now	CHEMENG:2
+reactions non	all	MATSCI:24
+reactions of	now	CHEM:1
+reactions that	now	CHEMENG:2
+reactions the	now	CEE:2
+reactions to	now	LAW:1
+reactivate	all	ARABLANG:51
+reactivate and	all	ARABLANG:51
+reactive	now	CHEM:3
+reactive intermediates	now	CHEM:3
+reactivity	now	CHEM:8,EARTHSYS:3,ESS:3,CHEMENG:1
+reactivity and	now	CHEM:2
+reactivity catalyst	all	CHEMENG:20
+reactivity of	now	CHEM:3
+reactivity sediment	now	EARTHSYS:2,ESS:2
+reactivity surface	all	CHEMENG:20
+reactivity transformation	now	EARTHSYS:1
+reactor	now	CHEMENG:3,PHYSICS:2
+reactor design	now	CHEMENG:2
+reactors	now	CHEMENG:2
+read	now	ENGLISH:100,COMPLIT:62,HISTORY:45,LAW:40,CLASSICS:34
+read a	now	ENGLISH:12,FEMGEN:6,LAW:6,CLASSICS:5,RELIGST:4
+read and	now	LAW:12,SOC:10,CS:7,ENGLISH:7,HISTORY:7
+read as	now	ENGLISH:2
+read chinese	now	MUSIC:1
+read discuss	now	ENGLISH:2
+read essays	now	JAPANLNG:4
+read four	now	ENGLISH:3
+read german	now	GERMAN:2
+read hebrew	now	JEWISHST:2,SLAVIC:2
+read his	now	SLAVIC:4
+read history	all	PSYC:36
+read in	now	CLASSICS:4,SLAVIC:2
+read long	now	COMM:2
+read medieval	now	CLASSICS:1
+read music	now	MUSIC:4
+read primary	now	RELIGST:4
+read some	now	PHIL:2
+read texts	now	POLISCI:4
+read the	now	ENGLISH:9,CLASSICS:6,COMPLIT:6,LAW:6,HISTORY:5
+read widely	now	ENGLISH:4
+read works	now	RELIGST:2
+readable	all	LAW:24
+reader	now	ENGLISH:32,COMPLIT:7,MLA:5,SLAVIC:5,AMSTUD:4
+readers	now	ENGLISH:24,COMPLIT:6,MLA:5,PWR:4,LAW:3
+readers and	now	ENGLISH:3,PWR:2,LAW:1
+readers in	all	EDUC:20
+readers of	now	ENGLISH:6
+readers the	now	JAPAN:2
+reading	now	LAW:161,ENGLISH:127,HISTORY:107,COMPLIT:105,CLASSICS:66
+reading a	now	ENGLISH:4
+reading ability	now	HISTORY:3,MUSIC:2
+reading and	now	ENGLISH:31,CHINLANG:19,COMPLIT:17,MUSIC:14,POLISCI:14
+reading assignments	now	LAW:4
+reading canonical	now	CHINA:4
+reading competence	now	COMPLIT:2,RELIGST:2
+reading comprehension	now	JAPAN:4,COMPLIT:1
+reading course	now	ESS:2,OSPSANTG:2
+reading cross	now	HISTORY:2
+reading efficient	now	LAW:3
+reading etc	now	MATH:14
+reading exam	now	GERLANG:1
+reading experience	now	CLASSICS:2
+reading for	now	ENGLISH:1
+reading french	now	FRENLANG:1
+reading greek	now	CLASSICS:5
+reading group	now	LAW:4,ANTHRO:1
+reading in	now	POLISCI:11,CLASSICS:4,ANTHRO:3,HISTORY:3,BIO:2
+reading it	now	COMPLIT:2
+reading knowledge	now	CHINA:11,JEWISHST:3,GERMAN:2,RELIGST:2,SLAVIC:2
+reading lecture	now	PSYCH:2
+reading list	now	OB:1
+reading listening	now	MUSIC:4
+reading materials	now	SLAVIC:2
+reading may	now	OSPMADRD:2
+reading minds	now	LAW:2
+reading of	now	LAW:52,ITALIAN:12,ENGLISH:9,COMPLIT:8,SLAVIC:8
+reading on	now	OSPMADRD:2
+reading original	now	CHINLANG:2,RELIGST:1
+reading petition	now	POLISCI:5
+reading proposal	now	OSPMADRD:2
+reading seminar	now	ANTHRO:1
+reading skills	now	CLASSICS:2,COMPLIT:2,MUSIC:2
+reading some	now	ENGLISH:4
+reading technique	now	OSPSANTG:1
+reading techniques	now	CHINLANG:6
+reading the	now	CLASSICS:4,COMPLIT:3,ENGLISH:3,ILAC:3,MED:2
+reading turkish	now	COMPLIT:4
+reading under	now	ENGR:2
+reading watching	now	COMM:2
+reading will	now	ENGLISH:3,LAW:1
+reading writing	now	CHINLANG:15,JEWISHST:3,ANTHRO:1,ARABLANG:1
+readings	now	LAW:79,HISTORY:74,COMPLIT:70,ENGLISH:55,RELIGST:41
+readings also	all	LAW:24
+readings and	now	LAW:14,SOC:14,EARTHSYS:11,AMSTUD:10,CSRE:10
+readings are	now	FRENCH:4,HISTORY:3,CHINA:2,LAW:2,RELIGST:2
+readings by	now	GERMAN:3,ILAC:2
+readings deal	now	HISTORY:2
+readings discuss	all	MUSIC:26
+readings draw	now	ANTHRO:1
+readings films	now	CSRE:1
+readings focus	now	ARTSTUDI:2
+readings for	all	LAW:36
+readings from	now	ENGLISH:8,PHIL:8,FRENCH:7,POLISCI:6,LAW:5
+readings in	now	RELIGST:16,SLAVIC:9,COMPLIT:7,HISTORY:7,CLASSICS:6
+readings include	now	COMPLIT:12,HISTORY:12,GERMAN:6,CLASSICS:5,FRENCH:5
+readings intensive	now	ARTHIST:3
+readings lectures	now	POLISCI:2
+readings listening	now	MUSIC:2
+readings of	now	COMPLIT:13,ENGLISH:8,JEWISHST:5,POLISCI:4,SLAVIC:4
+readings on	now	EDUC:3,POLISCI:3,ANTHRO:2,COMPLIT:2,LAW:2
+readings range	all	FEMGEN:22
+readings research	now	PWR:4
+readings screenings	all	TAPS:20
+readings short	now	CSRE:3,ENGR:2,FEMGEN:2
+readings simulations	now	LAW:2
+readings that	now	ANTHRO:1
+readings the	now	LAW:1
+readings treat	now	HISTORY:3
+readings video	now	ARTSTUDI:2
+readings videos	all	TAPS:35
+readings visiting	all	STRAMGT:24
+readings will	now	LAW:23,COMPLIT:16,ENGLISH:15,HISTORY:15,RELIGST:14
+readout	now	EE:2
+readout circuits	now	EE:2
+reads	all	EDUC:20
+reads tutors	all	EDUC:20
+ready	now	CS:5,EDUC:4,LAW:4,GSBGEN:3,JAPANLNG:3
+ready to	now	CS:3,GSBGEN:3,JAPANLNG:3,OB:2,STRAMGT:2
+real	now	LAW:62,CS:51,CEE:33,MS&E:25,EDUC:21
+real analysis	now	MATH:4
+real and	now	FRENCH:2,HISTORY:2
+real business	now	ECON:4
+real client	all	CEE:23
+real clients	now	LAW:3
+real companies	now	STRAMGT:1
+real data	now	MS&E:3
+real economy	now	MS&E:3
+real estate	now	LAW:7,CEE:4,GSBGEN:2,URBANST:1
+real human	now	SURG:3
+real impact	now	ME:2
+real infrastructure	now	CEE:2
+real life	now	LAW:4,GSBGEN:2,MS&E:2,PWR:2,CEE:1
+real one	now	OB:1
+real problems	now	CS:3
+real property	now	LAW:3
+real site	all	CEE:27
+real time	now	LAW:8,CS:5,EE:4,MUSIC:3,ACCT:2
+real urban	all	CEE:28,GEOPHYS:24
+real world	now	CS:34,LAW:30,CEE:20,BIOS:14,EDUC:13
+realism	now	ENGLISH:9,SLAVIC:9,FRENCH:7,ILAC:6,COMPLIT:5
+realism and	now	ILAC:2
+realism as	all	ARTHIST:20
+realism formalism	all	FILMSTUD:24
+realism of	all	MUSIC:26
+realist	now	ENGLISH:4,FILMEDIA:4,AMSTUD:2,LAW:2,PHIL:2
+realistic	now	LAW:10,CS:6,CLASSICS:3,POLISCI:3,TAPS:2
+realistic cinema	all	MUSIC:26
+realistic legal	now	LAW:2
+realistic possibility	now	POLISCI:2
+realists	now	LAW:1
+realists critical	now	LAW:1
+realiti	now	HISTORY:7,LAW:7,ENGLISH:4,ANTHRO:3,COMPLIT:3
+realitie	now	HISTORY:7,LAW:7,ENGLISH:4,ANTHRO:3,COMPLIT:3
+realities	now	HISTORY:7,LAW:7,ENGLISH:4,ANTHRO:3,COMPLIT:3
+realities comprised	now	HISTORY:2
+realities of	now	HISTORY:6,LAW:4
+reality	now	PHIL:19,ENGLISH:13,HISTORY:9,POLISCI:6,PWR:6
+reality and	now	TAPS:2,PHIL:1
+reality combines	all	MUSIC:26
+reality of	now	HISTORY:4,PHIL:1
+reality we	now	PHIL:2
+realizable	now	CEE:1
+realizable analysis	all	CEE:20
+realization	now	ME:10,MUSIC:3
+realization lab	now	ME:7
+realize	now	BIOE:1
+realize value	all	PSYC:44
+realized	now	COMM:2,POLISCI:2
+realizing	all	CEE:20
+realizing sustainable	all	CEE:20
+really	now	PHIL:20,POLISCI:6,CSRE:5,GERMAN:5,HISTORY:5
+really are	now	PHIL:2
+really as	all	SOC:28,FEMGEN:20
+realm	now	RELIGST:6,ENGLISH:5,ARTSTUDI:3,EARTHSYS:3,SOC:3
+realm of	now	HISTORY:2,COMPLIT:1
+realms	now	ENGLISH:4,EARTHSYS:3
+realms and	now	EARTHSYS:2
+reason	now	PHIL:23,LAW:11,CS:10,HISTORY:9,POLISCI:8
+reason about	now	CS:7
+reason and	now	ANTHRO:3,PHIL:2
+reason for	now	CEE:3
+reason in	all	PHIL:34
+reason mirrored	now	HISTORY:3
+reason to	now	PHIL:4
+reasonable	now	PHIL:6,CS:4,LAW:1
+reasoning	now	CS:20,PHIL:16,EDUC:11,LAW:10,POLISCI:7
+reasoning about	now	CS:3
+reasoning and	now	PHIL:2,PSYCH:2,EDUC:1
+reasoning clinical	now	INDE:4
+reasoning in	now	PHIL:4,EDUC:2
+reasoning linking	now	EDUC:4
+reasoning the	now	PHIL:1
+reasoning we	now	POLISCI:2
+reasons	now	PHIL:7,LAW:6,INTNLREL:5,ENGLISH:3,GSBGEN:3
+reasons and	now	PHIL:3
+reasons for	now	INTNLREL:2,LAW:2,POLISCI:2,EDUC:1,HISTORY:1
+reasons that	now	HISTORY:2
+reasons to	now	PHIL:3
+reasons why	now	JAPAN:2
+rebecca	now	AMSTUD:4,ENGLISH:4
+rebellion	now	HISTORY:13,AFRICAAM:3,CHINA:3,FEMGEN:2
+rebellion and	now	HISTORY:1
+rebellion black	now	HISTORY:2
+rebellion ethnic	now	FEMGEN:2,HISTORY:2
+rebellion in	now	HISTORY:2
+rebellions	now	HISTORY:5
+rebellions and	now	HISTORY:3
+rebellions in	now	HISTORY:2
+rebirth	now	RELIGST:4
+rebirth on	now	RELIGST:2
+rebound	now	GEOPHYS:2
+rebound and	now	GEOPHYS:2
+reburial	all	ANTHRO:22
+reburial all	all	ANTHRO:22
+receive	now	LAW:50,ARCHLGY:10,MUSIC:9,OSPMADRD:8,BIO:7
+receive 2	now	LAW:4
+receive 3	now	LAW:2
+receive a	now	MUSIC:5,HUMBIO:3,LAW:3,MS&E:2
+receive additional	now	LAW:2
+receive an	now	OSPMADRD:8,BIO:7,LAW:1
+receive between	now	LAW:9
+receive credit	now	STATS:4,TAPS:2,ATHLETIC:1,LAW:1
+receive detailed	now	LAW:1
+receive feedback	now	GSBGEN:1
+receive filter	all	BIOHOPK:28
+receive more	now	LAW:9
+receive no	all	LAW:33
+receive prior	all	RAD:34
+receive r	now	LAW:5
+receive research	now	LAW:1
+receive the	now	LAW:3
+receive training	now	ARCHLGY:10,LAW:1
+receive two	now	STATS:3
+received	now	LAW:15,ARTHIST:6,EE:4,AMSTUD:3,ENGLISH:3
+received a	now	EE:2
+received after	now	LAW:11
+receiver	now	EE:7
+receiver circuitry	now	EE:1
+receiver design	now	EE:1
+receiver performance	now	EE:2
+receivers	now	EE:2
+receiving	now	PEDS:3,MED:1
+receiving feedback	all	MED:20
+recent	now	LAW:64,HISTORY:41,CS:29,POLISCI:27,ENGLISH:22
+recent advances	now	CS:7,MED:3,PSYCH:1
+recent and	now	LAW:2
+recent applications	all	MS&E:22
+recent articles	all	BIOMEDIN:21
+recent changes	all	SOC:28,FEMGEN:20
+recent crises	now	POLISCI:2
+recent debates	now	ANTHRO:1
+recent decades	now	LAW:6,ANTHRO:3,AFRICAAM:2,CSRE:1
+recent development	all	BIO:20
+recent developments	now	LAW:5,ECON:3,ANTHRO:2,CME:2,CS:2
+recent discoveries	now	MI:1
+recent economic	all	CHINLANG:28
+recent election	now	COMM:2
+recent empirical	now	PSYCH:3
+recent english	all	RELIGST:30
+recent ethnographies	now	ANTHRO:2
+recent literature	now	BIO:2,PSYCH:2
+recent memory	now	POLISCI:2,LAW:1
+recent normative	now	COMM:3,POLISCI:2
+recent papers	now	OIT:1
+recent past	now	HISTORY:3,ARTSTUDI:2
+recent philosophical	now	PHIL:2
+recent placement	now	FRENLANG:8
+recent policy	now	LAW:2
+recent publications	now	SOC:2
+recent rapid	all	ARTHIST:22
+recent research	now	CS:6,ECON:3,HISTORY:3,PSYCH:3,MGTECON:2
+recent scholarship	now	HISTORY:6,RELIGST:4,CHINA:2,ARTHIST:1,EDUC:1
+recent social	now	SOC:5
+recent studies	all	ANTHRO:24
+recent terms	now	LAW:3
+recent topics	all	CS:23
+recent work	now	HISTORY:3,ARTHIST:2,PHIL:1,PSYCH:1
+recent works	now	PSYCH:2
+recent years	now	LAW:14,ANTHRO:4,GERMAN:4,EDUC:3,CHINA:2
+recently	now	LAW:9,HISTORY:5,ANTHRO:4,CEE:4,PHIL:4
+recently emerged	now	COMM:2
+reception	now	CLASSICS:7,ENGLISH:5,COMPLIT:3,HISTORY:3,ITALIAN:3
+reception and	all	ARTHIST:20
+reception in	now	CLASSICS:4,RELIGST:2
+reception of	now	HISTORY:3,ARTHIST:2,PHIL:1
+receptor	all	BIOHOPK:28
+receptor mechanisms	all	BIOHOPK:28
+recidivism	now	LAW:1
+recip	now	MUSIC:2
+recipe	now	EMED:2,MUSIC:2
+recipe for	now	EMED:2
+recipes	now	MUSIC:2
+recipient	now	LAW:1
+recipients	now	LAW:1
+reciprocal	now	MATSCI:6,LAW:1
+reciprocal lattice	now	MATSCI:2
+reciprocal measures	now	LAW:1
+reciprocal space	now	MATSCI:4
+reciprocity	now	EE:1,MATH:1
+recital	now	MUSIC:7
+recitation	now	ARTHIST:4,CME:3,CLASSICS:2
+recitation prerequisite	all	CHEM:28
+recitation sessions	now	CME:3
+recitative	now	MUSIC:1
+reckoning	now	AA:2
+recognition	now	CS:15,LAW:9,ENGLISH:7,POLISCI:6,ANTHRO:5
+recognition and	now	CS:4,LAW:2,FEMGEN:1
+recognition inclusive	now	HISTORY:3
+recognition of	now	ANTHRO:4,LAW:4
+recognition tasks	now	CS:2
+recognizable	now	CS:2,ILAC:1
+recognizable auteur	now	ILAC:1
+recognize	now	LAW:5,EDUC:3,INDE:3,ANTHRO:2,GSBGEN:2
+recognize taphonomic	all	ANTHRO:24
+recognize the	now	LAW:2
+recognized	now	LAW:7,CSRE:5,ENGLISH:3,ARCHLGY:2,COMPLIT:2
+recognized relationships	now	LAW:1
+recognizing	now	ENGLISH:2,MED:2
+recognizing solutions	all	MS&E:22
+recombinant	now	BIOE:4,CHEMENG:3
+recombinant dna	now	BIOE:4,CHEMENG:3
+recombination	now	EE:1
+recombination and	all	BIO:22
+recombination gene	all	BIO:22
+recommend	now	CS:3,OB:1
+recommendation	now	LAW:20,GSBGEN:6,PUBLPOL:5,MED:4,OIT:4
+recommendation systems	now	MS&E:1
+recommendations	now	LAW:19,GSBGEN:6,PUBLPOL:5,CHPR:3,EDUC:3
+recommendations and	now	LAW:3,CHPR:2,GSBGEN:1
+recommendations as	now	GSBGEN:2
+recommendations for	now	LAW:8
+recommendations to	now	LAW:6
+recommended	now	CS:37,CEE:18,MS&E:16,LAW:12,ME:11
+recommended 1	all	PSYCH:26,COMM:24
+recommended 101b	now	CEE:2
+recommended 113	now	MATH:1
+recommended 171	all	CHEMENG:26
+recommended 193	now	MATSCI:1
+recommended 211	all	MS&E:21
+recommended 214a	all	EE:43
+recommended 4	all	FILMSTUD:24
+recommended 60	now	PSYCH:2
+recommended a	now	CS:2
+recommended and	now	CS:2
+recommended apply	now	CEE:2
+recommended basic	now	CS:1
+recommended but	now	AA:2,BIOS:2,CS:2,ME:2,MUSIC:2
+recommended corequisite	all	PHYSICS:29
+recommended course	now	MS&E:2
+recommended declaration	now	HUMBIO:6
+recommended econ	all	ECON:32
+recommended for	now	CME:3,JAPANLNG:3,LAW:3,CEE:2,MATH:2
+recommended introductory	now	EARTHSYS:3,ESS:3
+recommended or	now	CS:2,MATSCI:2,ME:1,STATS:1
+recommended plant	all	BIO:28
+recommended pre	all	PHYSICS:23
+recommended prerequisite	now	MUSIC:4
+recommended prerequisites	now	CS:5,GEOPHYS:3
+recommended soil	now	EARTHSYS:1
+recommended some	now	CS:2
+recommended statistics	all	BIO:37
+recommended taken	now	JAPANLNG:3
+recommender	now	CS:3,LINGUIST:2
+recommender systems	now	CS:3,LINGUIST:2
+reconcile	now	PHIL:2
+reconciliation	now	LAW:3
+reconstruct	now	HISTORY:6,ARCHLGY:3,CLASSICS:3,AFRICAAM:2,OSPFLOR:2
+reconstruct individual	all	ANTHRO:22
+reconstruct the	now	HISTORY:3,OSPFLOR:2
+reconstructing	now	BIOE:3
+reconstructing biological	now	BIOE:2
+reconstructing post	all	ANTHRO:26
+reconstruction	now	HISTORY:18,LAW:9,AMSTUD:7,ARCHLGY:6,AFRICAAM:4
+reconstruction amendments	now	LAW:3
+reconstruction and	now	HISTORY:4,AFRICAAM:3,AMSTUD:3,LAW:3,CSRE:2
+reconstruction efforts	now	HISTORY:2
+reconstruction era	now	HISTORY:3
+reconstruction from	now	CS:1
+reconstruction of	now	HISTORY:2
+reconstruction proto	all	ANTHRO:20
+reconstructions	now	CLASSICS:2
+reconstructive	now	SURG:8
+reconstructive surgery	now	SURG:5
+record	now	HISTORY:18,ARCHLGY:11,ENGLISH:8,AFRICAAM:7,ANTHRO:7
+record causes	now	CEE:2
+record concerning	all	ANTHRO:20
+record expungement	all	LAW:39
+record from	all	ANTHRO:20
+record hef	all	ANTHRO:20
+record knowledge	now	ARCHLGY:2
+recorded	now	MUSIC:6,FEMGEN:3,HISTORY:3,CSRE:2,LAW:2
+recorded sound	now	MUSIC:3
+recorder	all	MUSIC:42
+recorder early	all	MUSIC:23
+recording	now	MUSIC:67,ENGLISH:7,ARTSTUDI:6,LINGUIST:6,HISTORY:5
+recording and	now	MUSIC:41,TAPS:3
+recording enrollment	now	MUSIC:4
+recording geometry	all	GEOPHYS:25
+recording prerequisite	all	MUSIC:23
+recording sessions	now	MUSIC:1
+recording technology	now	MUSIC:2
+recordings	now	MUSIC:8,LINGUIST:3
+recordings assignments	now	MUSIC:3
+recordings from	all	MUSIC:23
+recordings of	now	MUSIC:1
+records	now	HISTORY:13,COMM:3,CS:3,LAW:3,RELIGST:3
+records administrative	now	EDUC:2,SOC:2
+records and	now	HISTORY:3
+records develop	now	LAW:3
+records from	now	HISTORY:2
+recourse	now	LAW:1
+recover	now	CSRE:5
+recovered	now	ARCHLGY:2
+recovered archaeologically	now	ARCHLGY:2
+recovery	now	ENERGY:5,CEE:4,LAW:4,CS:3,CSRE:3
+recovery and	now	CS:2,EE:2,LAW:2
+recovery of	all	ARCHLGY:24
+recovery predictions	now	ENERGY:2
+rectangular	now	EE:2
+recurrence	now	MATH:5,STATS:2
+recurrence generating	now	MATH:2
+recurrent	now	LAW:2,LINGUIST:2,CS:1
+recurrent neural	now	CS:1
+recurrent themes	now	LINGUIST:2
+recurring	now	LAW:3,GEOPHYS:2
+recurring issues	now	GEOPHYS:1,LAW:1
+recursion	now	PHIL:4,CS:2
+recursion theory	now	PHIL:2
+recursive	now	CS:1
+recursive data	now	CS:1
+recursive functions	all	PHIL:34
+recycling	now	CEE:5
+recycling of	now	CEE:2
+red	now	HISTORY:7,MUSIC:2
+red vest	now	MUSIC:2
+redefine	now	ANTHRO:1
+redefined	now	HISTORY:5
+redefined paradigms	all	ARTHIST:22
+redefined the	all	HISTORY:22
+redesign	now	LAW:4,ME:2,EDUC:1
+redevelopment	now	CEE:2,URBANST:1
+redevelopment projects	now	CEE:2
+rediscover	now	ARTSTUDI:2,MUSIC:2
+rediscover invent	now	ARTSTUDI:2
+redistribution	now	ECON:3,POLISCI:1
+redistricting	now	LAW:5
+redowa	now	DANCE:2
+redowa and	now	DANCE:2
+redox	now	CEE:2,MATSCI:1
+redox reactions	now	CEE:2
+reduce	now	LAW:14,CEE:5,EE:4,POLISCI:4,HUMBIO:2
+reduce the	now	LAW:4,AA:1
+reduce them	now	LAW:2
+reduced	all	MS&E:23
+reducing	now	LAW:11,CEE:4,SOC:3,PUBLPOL:2,CHPR:1
+reducing the	now	PUBLPOL:2
+reduction	now	CS:7,LAW:6,EE:5,MS&E:4,STATS:4
+reduction and	now	CS:3,EE:2
+reduction musicality	now	DANCE:3
+reduction students	all	PEDS:20
+reduction techniques	now	MS&E:2
+reductionism	now	PHIL:3
+reductions	now	MS&E:1
+ree	now	REES:1
+reee	now	REES:1
+reees	now	REES:1
+reef	now	BIO:3,ESS:2,EARTHSYS:1
+reefs	now	ESS:2,EARTHSYS:1
+reemergence	now	INTNLREL:2
+reentry	all	LAW:35
+refer	now	MUSIC:3,EDUC:2,PHIL:2,LAW:1
+refer to	now	MUSIC:3,LAW:1
+reference	now	LAW:10,COMPLIT:7,HISTORY:6,ILAC:6,PHIL:6
+reference also	now	CLASSICS:2
+reference and	now	PHIL:2
+reference circuits	now	EE:2
+reference frames	now	AA:2
+reference model	now	EE:2
+reference papers	all	BIOHOPK:20
+reference point	all	TAPS:22
+reference to	now	LAW:4,SOC:2,OSPOXFRD:1,POLISCI:1
+reference who	now	LAW:3
+reference working	now	CHEM:2
+referral	now	MED:2
+referrals	now	MED:2
+referrals and	now	MED:2
+referred	now	LAW:2
+referred to	now	LAW:2
+referring	now	ENGLISH:3,CLASSICS:2
+referring to	now	ENGLISH:3,CLASSICS:2
+refers	now	EDUC:1
+refers to	now	EDUC:1
+refine	now	ARTSTUDI:6,EDUC:3,GSBGEN:2,STRAMGT:1
+refine research	all	ANTHRO:25
+refine their	now	ARTSTUDI:3,STRAMGT:1
+refined	now	ME:2
+refinement	now	OSPBER:2,EDUC:1
+refinement and	now	EDUC:1
+refinement of	now	OSPBER:2
+reflect	now	LAW:33,HISTORY:25,ENGLISH:16,COMPLIT:9,FEMGEN:9
+reflect and	now	CSRE:1
+reflect class	now	LAW:4
+reflect current	now	PSYC:2
+reflect interests	now	LAW:2
+reflect on	now	HISTORY:13,LAW:11,ENGLISH:7,OB:5,COMPLIT:4
+reflect the	now	LAW:4
+reflect upon	all	MED:31,LAW:21
+reflected	now	LAW:5,CSRE:3,HISTORY:3,ILAC:2,JEWISHST:2
+reflected in	now	LAW:4,POLISCI:2,CEE:1
+reflected their	now	JEWISHST:2,SLAVIC:2
+reflecting	now	LAW:40,ENGLISH:6,COMPLIT:5,CSRE:4,ARTHIST:3
+reflecting four	now	LAW:33
+reflecting on	now	LAW:6,CSRE:4,PWR:3
+reflecting the	now	OB:2
+reflection	now	LAW:69,CSRE:11,EDUC:11,EARTHSYS:10,RELIGST:9
+reflection about	now	PWR:2
+reflection and	now	LAW:5,GEOPHYS:3,PSYCH:3,ARTHIST:2,ME:2
+reflection data	all	GEOPHYS:40
+reflection essays	all	LAW:23
+reflection inquiry	now	EDUC:4
+reflection on	now	RELIGST:5,CSRE:3,PHIL:3,URBANST:3,EMED:2
+reflection paper	now	LAW:8
+reflection papers	now	LAW:39
+reflection profiling	all	GEOPHYS:27
+reflection risk	all	EDUC:28
+reflection seismology	now	GEOPHYS:2
+reflection self	now	EDUC:1
+reflection with	now	LAW:3
+reflection you	now	GSBGEN:2
+reflections	now	LAW:13,EARTHSYS:6,COMPLIT:5,ENGR:5,HISTORY:5
+reflections and	now	EMED:2
+reflections on	now	LAW:5,EARTHSYS:1,RELIGST:1
+reflective	now	CSRE:4,EDUC:4,LAW:4,ASNAMST:3,ME:3
+reflective and	now	LAW:3
+reflectivity	now	MATSCI:2,GEOPHYS:1
+reflectivity adjoints	now	GEOPHYS:1
+reflectivity and	now	MATSCI:2
+reflectometer	now	EE:1
+reflector	all	GEOPHYS:25
+reflectors	all	GEOPHYS:25
+reflectors migration	all	GEOPHYS:25
+reflects	now	LAW:8,HISTORY:4,ARTHIST:3,COMPLIT:3,RELIGST:3
+reflects his	now	ARTHIST:2
+reflects on	now	GERMAN:2,HISTORY:2,COMPLIT:1
+reflects their	now	LAW:3
+reflexive	now	ANTHRO:3
+reflexive aspects	now	ANTHRO:1
+reflexivity	all	FILMSTUD:25
+reflexivity responsibility	all	FILMSTUD:25
+reform	now	LAW:51,HISTORY:23,EDUC:12,POLISCI:12,PUBLPOL:7
+reform and	now	LAW:8,HISTORY:5,AMSTUD:3,COMM:2,EDUC:2
+reform attempts	now	PUBLPOL:2
+reform educational	now	EDUC:2
+reform efforts	now	LAW:6,EDUC:4
+reform immigration	all	SOC:20
+reform in	now	LAW:3,POLISCI:2
+reform litigation	now	LAW:4,EDUC:3
+reform movement	now	JAPAN:2
+reform movements	now	HISTORY:8
+reform of	now	LAW:4
+reform proposals	now	LAW:3
+reform so	all	POLISCI:23
+reform students	now	LAW:3
+reform the	now	LAW:2
+reform with	all	POLISCI:23
+reform work	now	EDUC:3,LAW:3
+reformation	now	HISTORY:14,ITALIAN:3,RELIGST:3,ARTHIST:2
+reformation and	now	HISTORY:1
+reformation creation	now	HISTORY:2
+reformation french	now	HISTORY:2
+reformation in	now	HISTORY:4,ARTHIST:2
+reformation the	now	HISTORY:2
+reformations	now	HISTORY:2
+reformer	now	HISTORY:3,ARTHIST:2,RELIGST:2
+reformers	now	HISTORY:3,ARTHIST:2,RELIGST:2
+reformers and	now	ARTHIST:2
+reforming	now	LAW:3,EDUC:1
+reforming the	now	LAW:1
+reforms	now	LAW:18,POLISCI:5,CHINA:4,HISTORY:4,INTLPOL:4
+reforms and	now	LAW:5,HISTORY:2
+reforms for	now	PSYCH:2
+reforms how	now	CHINA:2
+reforms in	now	LAW:2,SOC:2
+reforms of	now	LAW:1
+reforms such	now	EDUC:1
+reforms that	now	LAW:3
+reforms to	now	LAW:1
+reformulation	all	ARCHLGY:24,ARTHIST:22
+reformulation of	all	ARTHIST:22
+reformulations	all	ARCHLGY:24
+reformulations of	all	ARCHLGY:24
+refraction	now	EE:2,PHYSICS:1
+refrain	now	POLISCI:2
+refrain from	now	POLISCI:2
+refresher	now	EMED:2
+refresher course	now	EMED:2
+refuge	now	HISTORY:9,LAW:4,MED:3,OSPBER:2,OSPPARIS:1
+refugee	now	HISTORY:11,LAW:5,GERMAN:3,MED:3,OSPBER:3
+refugee and	now	LAW:2
+refugees	now	HISTORY:9,MED:3,OSPBER:2
+refugees and	now	HISTORY:5,MED:3
+regard	now	LAW:4,HISTORY:3,BIO:2,JEWISHST:2,POLISCI:2
+regard as	now	MS&E:1
+regard interrogates	now	HISTORY:2,JEWISHST:2
+regard it	now	PUBLPOL:2
+regard to	now	BIO:2,LAW:2
+regarded	now	CLASSICS:4
+regarded as	now	CLASSICS:3
+regarding	now	LAW:30,EDUC:6,GERMAN:6,FEMGEN:5,HISTORY:5
+regarding client	now	LAW:3
+regarding human	now	RELIGST:2
+regarding issues	now	EDUC:2
+regarding post	now	GERMAN:2
+regarding recent	all	CHINLANG:28
+regarding the	now	LAW:8,POLISCI:4,GERMAN:2,JEWISHST:1,RELIGST:1
+regardless	now	EARTHSYS:4,ENGLISH:4
+regardless of	now	EARTHSYS:4,ENGLISH:4
+regeneration	now	URBANST:1
+regenerative	now	BIOE:3,MATSCI:3,MS&E:3,BIO:2
+regenerative medicine	now	BIOE:3,MATSCI:3,BIO:1
+regim	now	LAW:14,POLISCI:13,HISTORY:12,INTNLREL:6,INTLPOL:4
+regime	now	HISTORY:24,LAW:24,POLISCI:17,INTLPOL:7,INTNLREL:6
+regime and	now	LAW:1
+regime governing	now	LAW:2
+regime the	now	JAPAN:2,SLAVIC:2
+regime transformation	now	HISTORY:2
+regimes	now	LAW:14,POLISCI:13,HISTORY:12,INTNLREL:6,INTLPOL:4
+regimes have	now	POLISCI:2
+regimes in	now	LAW:1
+regimes new	now	ARTHIST:2
+regimes or	now	ARTHIST:2
+regimes the	now	POLISCI:3,HISTORY:2
+region	now	HISTORY:66,ANTHRO:16,EARTHSYS:13,INTNLREL:12,ARTHIST:11
+region and	now	INTNLREL:5
+region comparative	all	ANTHRO:20
+region in	now	REES:6
+region itself	all	HISTORY:23
+region of	now	REES:4,HISTORY:3
+region the	now	HISTORY:5,BIO:2,EARTHSYS:1
+region this	now	ANTHRO:4
+region with	now	SOC:2
+regional	now	HISTORY:13,INTNLREL:9,FILMEDIA:8,LAW:8,CEE:5
+regional and	now	LAW:5,HISTORY:3
+regional committee	all	LAW:39
+regional conflict	now	MED:1
+regional cultural	now	FILMEDIA:4
+regional development	now	URBANST:1
+regional human	now	LAW:1
+regional or	now	ENERGY:2
+regional provincial	now	HISTORY:1
+regional security	all	POLISCI:27
+regional vocabularies	now	SPANLANG:1
+regionalism	now	ILAC:2
+regionalism versus	now	ILAC:2
+regions	now	HISTORY:27,ANTHRO:8,RELIGST:7,EARTHSYS:6,URBANST:6
+regions developed	all	ARTHIST:22
+regions for	now	ANTHRO:2,CHINA:2
+regions in	all	ANTHRO:22
+regions lectures	all	ESS:20
+regions of	now	HISTORY:5,BIO:2
+regions star	now	PHYSICS:2
+regions that	now	HISTORY:4
+register	now	RELIGST:72,LAW:41,COMM:33,MATSCI:26,PHIL:26
+register a	now	CLASSICS:3,ACCT:2,FINANCE:2,GSBGEN:2,MGTECON:2
+register changes	now	LAW:1
+register during	all	CS:37
+register for	now	RELIGST:71,COMM:32,PHIL:24,MATSCI:22,SOC:20
+register in	now	MATSCI:5,ENGLISH:2
+register machines	all	PHIL:40
+register on	now	MUSIC:3
+register these	now	LAW:33
+register to	now	DANCE:5
+register under	now	ME:5,CS:4
+register using	now	CS:3
+registered	now	LAW:3
+registered students	all	STRAMGT:25
+registering	now	MED:2,PEDS:1
+registering for	now	MED:1
+registers	now	ILAC:3,SPANLANG:2
+registers used	now	SPANLANG:2
+registrar	now	LAW:115,GSBGEN:1
+registrar https	now	LAW:66
+registrar law	now	LAW:108
+registrar office	now	LAW:11
+registrar website	now	LAW:30
+registration	now	LAW:18,CS:3,GEOPHYS:3,MUSIC:3,PUBLPOL:3
+registration and	now	LAW:1
+registration by	now	LAW:1
+registration for	now	LAW:7,AA:1,GSBGEN:1
+registration form	now	EARTHSYS:2,MUSIC:1
+registration in	now	GEOPHYS:1
+registration process	now	LAW:2
+registration to	all	LAW:22
+registry	now	EMED:4
+registry emt	now	EMED:2
+regression	now	STATS:19,ECON:18,SOC:9,EDUC:8,POLISCI:8
+regression analysis	now	ECON:3,OIT:3,LAW:1,PUBLPOL:1,SOC:1
+regression and	now	STATS:5,OIT:3,CME:2,EDUC:1,LAW:1
+regression covariance	now	LAW:2
+regression discontinuity	now	ECON:6,POLISCI:4,EDUC:1,SOC:1
+regression emphasis	now	STATS:2
+regression logistic	now	STATS:3
+regression methods	now	STATS:1
+regression model	now	ECON:1
+regression models	now	POLISCI:3,STATS:1
+regression multivariate	now	STATS:1
+regression nearest	now	LAW:1
+regression possible	all	STATS:30
+regression prediction	now	STATS:1
+regression principal	now	ANTHRO:2
+regression probit	now	LAW:1
+regression project	now	OIT:1
+regression sensitivity	now	POLISCI:2
+regression specification	now	LAW:1
+regressions	now	SOC:2
+regressions how	now	SOC:2
+regret	all	PSYCH:24
+regular	now	LAW:53,EDUC:7,ENGLISH:6,MUSIC:5,CS:4
+regular basis	now	LAW:30
+regular case	now	EDUC:3,LAW:3
+regular class	now	LAW:7,SPANLANG:2
+regular courses	now	ENGLISH:1
+regular coursework	now	OSPMADRD:2
+regular expressions	now	CS:2
+regular inclusion	now	EDUC:3
+regular meetings	now	LINGUIST:2
+regular one	now	LAW:3
+regular openings	now	MUSIC:2
+regular seminar	now	LAW:3
+regular supervision	all	LAW:39
+regular talmud	now	JEWISHST:2
+regular written	now	LAW:3
+regularization	now	STATS:5,CME:2,EE:1
+regularization and	now	EE:1
+regularization methods	now	STATS:3
+regularly	now	LAW:10,ECON:4,PEDS:4,CHINLANG:3,POLISCI:3
+regularly as	all	LAW:22
+regularly introduced	now	CHINLANG:3
+regularly noted	all	ANTHRO:26
+regularly there	now	LAW:3
+regularly with	now	LAW:1
+regulat	now	LAW:4
+regulate	now	LAW:18,HISTORY:4,POLISCI:3,BIO:2
+regulate decomposition	now	BIO:2
+regulate immigration	now	LAW:3
+regulate the	now	LAW:1
+regulated	now	LAW:9,BIO:3
+regulates	now	LAW:4
+regulating	now	LAW:7,PUBLPOL:3,BIO:2
+regulating markets	all	POLISCI:26,PUBLPOL:20
+regulating the	now	LAW:2
+regulation	now	LAW:83,BIO:16,ECON:16,CEE:11,COMM:10
+regulation and	now	LAW:9,CEE:4,PSYCH:3,ECON:1,HUMBIO:1
+regulation as	all	LAW:30
+regulation competition	now	ECON:2
+regulation impacting	now	COMM:2
+regulation in	now	LAW:3
+regulation intellectual	all	COMM:20
+regulation monetary	now	ECON:2
+regulation muscle	all	BIOHOPK:28
+regulation of	now	LAW:32,COMM:5,BIO:4,HRP:3,INTLPOL:3
+regulation on	now	LAW:3
+regulation or	now	LAW:1
+regulation osmotic	all	BIOHOPK:28
+regulation prerequisite	all	COMM:33
+regulation reimbursement	now	MED:3,BIOE:2,ME:2
+regulation s	all	LAW:35
+regulation sleep	now	BIO:2
+regulation support	all	PSYC:21
+regulation the	now	LAW:4
+regulation topics	now	PSYCH:2
+regulations	now	LAW:23,ECON:4,CEE:3,CS:2,PUBLPOL:2
+regulations affect	all	ESS:20
+regulations and	now	LAW:8,ECON:3
+regulations in	now	LAW:2
+regulations to	all	LAW:21
+regulator	now	LAW:14,EE:3,ENGR:2
+regulators	now	LAW:14,EE:2
+regulators and	now	LAW:4
+regulators power	now	EE:1
+regulatory	now	LAW:44,CEE:11,BIOS:9,ECON:7,INTLPOL:6
+regulatory and	now	LAW:3,MS&E:2,STRAMGT:1
+regulatory approval	now	MS&E:2
+regulatory approvals	now	LAW:1
+regulatory authorities	now	LAW:2
+regulatory bodies	now	LAW:4
+regulatory challenges	now	LAW:1
+regulatory circuits	now	BIO:2
+regulatory framework	now	LAW:2
+regulatory frameworks	now	LAW:1
+regulatory issues	now	MED:2
+regulatory landscape	now	LAW:3
+regulatory policies	now	ECON:1
+regulatory proceedings	all	LAW:27
+regulatory structures	now	LAW:2
+regulatory system	now	LAW:2
+regulatory technological	now	STRAMGT:1
+rehabilitation	now	LAW:4
+rehabilitation also	all	BIOHOPK:33
+rehabilitative	now	SURG:3
+rehears	now	MUSIC:4
+rehearsal	now	MUSIC:20,TAPS:16,ENGR:2,DANCE:1
+rehearsal and	now	TAPS:3,MUSIC:2
+rehearsal for	now	MUSIC:2
+rehearsal investigation	now	TAPS:3
+rehearsal time	now	TAPS:3
+rehearsals	now	MUSIC:9,TAPS:5,ENGR:2
+rehearsals each	now	TAPS:1
+rehearsals focus	now	MUSIC:2
+rehearsals in	now	ENGR:2
+rehearsals may	now	MUSIC:2
+rehearse	now	MUSIC:6,TAPS:1
+rehearsed	now	ENGR:2
+rehearsed formal	now	ENGR:2
+rehearses	now	MUSIC:4
+rehm	now	TAPS:1
+reich	now	OSPBER:2
+reich the	now	OSPBER:1
+reimagine	now	AFRICAAM:4
+reimbursement	now	BIO:3,BIOE:3,MED:3,MS&E:3,GSBGEN:2
+reimbursement and	now	BIOE:2,GSBGEN:2,ME:2,MED:2
+reimbursement for	now	MS&E:2
+reimbursements	now	BIO:3
+reimbursements for	now	BIO:3
+reinforce	now	CSRE:3,EDUC:1,STRAMGT:1
+reinforced	now	CEE:5,CLASSICS:3,AA:2,ARTHIST:2
+reinforced composites	now	AA:1
+reinforced concrete	now	CEE:4
+reinforcement	now	CS:17,MS&E:8,AA:5,EE:3,PSYCH:3
+reinforcement learning	now	CS:17,MS&E:8,AA:5,EE:3,PSYCH:3
+reinvented	now	FRENCH:1
+reinvented cinema	now	FRENCH:1
+reinvention	now	HISTORY:4,ITALIAN:2
+reinvention as	now	HISTORY:2,ITALIAN:2
+reiteration	all	ARTHIST:22
+reiteration and	all	ARTHIST:22
+reject	now	LAW:4
+rejected	now	CLASSICS:1
+rejection	now	ENGLISH:3,HISTORY:1,PHIL:1
+relat	now	LAW:7,MUSIC:4,TAPS:4,ARTHIST:2,PEDS:2
+relate	now	LAW:12,ARTHIST:9,TAPS:9,EDUC:8,FEMGEN:8
+relate to	now	EDUC:8,CSRE:7,FEMGEN:6,SOC:6,ANTHRO:5
+related	now	LAW:96,EDUC:29,ECON:20,CS:19,PHIL:19
+related actions	now	LAW:2
+related and	all	PE:51
+related areas	now	MATH:6,LAW:2
+related components	all	PE:49
+related content	now	HUMBIO:5
+related developments	all	ARTHIST:22
+related disciplines	now	EARTHSYS:2,ESS:2,ANTHRO:1
+related ensemble	now	MUSIC:2
+related fields	now	ANTHRO:3,MGTECON:2
+related histology	now	INDE:10
+related investment	now	MKTG:2
+related issues	now	EARTHSYS:4,LAW:2,ACCT:1
+related legal	now	LAW:5
+related literature	now	HISTORY:2,ACCT:1
+related media	now	CHINLANG:3
+related physical	all	PE:224
+related problem	all	OIT:24
+related project	all	MED:26
+related questions	now	PHIL:3,LAW:1
+related research	all	PWR:20
+related terms	all	CHINLANG:25
+related to	now	LAW:47,EDUC:24,CS:11,CSRE:10,RELIGST:10
+related topics	now	CHINLANG:3,LAW:2
+related vocabulary	now	CHINLANG:3
+related work	now	LAW:4,ME:1
+related workers	all	LAW:39
+related works	all	ANTHRO:20
+relates	now	LAW:7,MUSIC:4,TAPS:4,ARTHIST:2,PEDS:2
+relates theory	now	OB:1
+relates to	now	LAW:7,MUSIC:4,TAPS:4,ARTHIST:2,PEDS:2
+relating	now	LAW:12,FEMGEN:5,COMPLIT:4,HISTORY:4,PHIL:4
+relating to	now	LAW:12,HISTORY:4,PHIL:3,SOC:3,COMM:2
+relation	now	HISTORY:56,LAW:33,POLISCI:32,INTNLREL:29,ENGLISH:27
+relation between	now	PHIL:7,ARTHIST:3,COMPLIT:3,GERMAN:3,LINGUIST:3
+relation extraction	now	LINGUIST:2
+relation of	now	LAW:1
+relation to	now	ARTHIST:15,HISTORY:14,RELIGST:12,ENGLISH:11,ILAC:11
+relational	now	PHIL:5,ENGLISH:4,ANTHRO:3,CS:3,EDUC:2
+relational databases	now	CS:2
+relational ontologies	now	ANTHRO:2
+relations	now	HISTORY:41,INTNLREL:29,POLISCI:29,LAW:27,CSRE:12
+relations after	now	POLISCI:1
+relations among	now	HISTORY:2,JEWISHST:2
+relations and	now	HISTORY:9,ARTHIST:6,LAW:5,ITALIAN:4,CHINLANG:3
+relations between	now	HISTORY:5,GERMAN:4,POLISCI:4,LAW:3,PHIL:3
+relations civil	now	HISTORY:2
+relations collective	all	FRENCH:21
+relations considerations	now	LAW:3
+relations democratization	now	SOC:2
+relations from	now	HISTORY:1
+relations honors	now	INTNLREL:3
+relations in	now	CSRE:4,LAW:3,SOC:3,HISTORY:2,MS&E:2
+relations majors	now	INTNLREL:6
+relations military	now	HISTORY:2
+relations the	now	POLISCI:4,HISTORY:3,LAW:2
+relations theory	now	POLISCI:4
+relations to	now	PHIL:3,HISTORY:2
+relations with	now	HISTORY:4,CHINA:2,GERMAN:2,POLISCI:2,OSPBER:1
+relationship	now	HISTORY:57,LAW:56,ENGLISH:33,FEMGEN:31,POLISCI:31
+relationship abuse	now	FEMGEN:2,HUMBIO:2
+relationship among	all	FEMGEN:27,HISTORY:24
+relationship between	now	HISTORY:31,LAW:22,POLISCI:19,FEMGEN:15,PHIL:15
+relationship change	now	PSYC:2
+relationship density	now	MATSCI:2
+relationship formation	now	PSYC:2
+relationship in	now	LAW:2
+relationship is	now	STRAMGT:1
+relationship of	now	PUBLPOL:4,ARTHIST:2,EDUC:2,AMSTUD:1,LAW:1
+relationship prerequisite	all	BIO:23
+relationship study	now	MUSIC:2
+relationship the	now	LAW:3
+relationship to	now	LAW:6,ENGLISH:5,HISTORY:5,RELIGST:4,ARTHIST:3
+relationship with	now	HISTORY:3,LAW:3,OSPFLOR:2,SOC:2,MUSIC:1
+relationships	now	EDUC:18,LAW:18,HISTORY:14,FEMGEN:13,ANTHRO:12
+relationships a	now	PSYC:2
+relationships among	now	PUBLPOL:3,STRAMGT:1
+relationships and	now	FEMGEN:4,LINGUIST:4,HISTORY:3,LAW:3,PSYC:3
+relationships are	now	PSYC:2
+relationships between	now	RELIGST:6,MATSCI:5,PHIL:5,ANTHRO:4,CHINA:4
+relationships drawing	now	PSYC:2
+relationships especially	now	LAW:1
+relationships frameworks	now	PSYC:2
+relationships governance	now	CHINA:4
+relationships in	now	EDUC:2
+relationships interactive	all	CEE:26
+relationships it	now	ANTHRO:2
+relationships of	all	SOC:20
+relationships self	all	PSYC:21
+relationships such	all	LAW:33
+relationships to	now	ARTHIST:5,HISTORY:5,CSRE:2,JEWISHST:2
+relationships using	all	ANTHRO:25
+relationships with	now	LAW:6,CLASSICS:5,EARTHSYS:4,HISTORY:3,CSRE:2
+relationships youth	now	EDUC:4
+relative	now	POLISCI:4,AA:3,HISTORY:3,LAW:3,CEE:2
+relative attractiveness	now	ACCT:1
+relative importance	now	HISTORY:2
+relative motion	now	AA:3
+relative permeabilities	now	ENERGY:2
+relative permeability	now	ENERGY:2
+relatively	now	LAW:3,POLISCI:2,STATS:2,RELIGST:1,STRAMGT:1
+relatively advanced	now	STATS:2
+relativism	now	LAW:2,PHIL:1
+relativistic	now	PHYSICS:4
+relativistic mechanics	now	PHYSICS:1
+relativistic quantum	now	PHYSICS:2
+relativity	now	PHYSICS:12,APPPHYS:3
+relativity and	now	PHYSICS:7
+relativity is	now	PHYSICS:1
+relativity quantum	now	PHYSICS:1
+relativity simultaneity	now	PHYSICS:1
+relativity the	now	PHYSICS:1
+relaxation	now	CHEMENG:3,MATSCI:2,CME:1,MS&E:1,RAD:1
+relaxation stress	now	MATSCI:2
+relaxation theory	now	RAD:1
+relaxations	now	MS&E:1
+relaxations of	now	MS&E:1
+relay	all	EE:20
+releas	now	GSBGEN:2
+release	now	LAW:11,GSBGEN:2
+released	now	LAW:4
+releases	now	GSBGEN:2
+releases responses	now	GSBGEN:2
+relevance	now	LAW:10,ANTHRO:6,EARTHSYS:6,FRENCH:6,AFRICAAM:5
+relevance and	now	MS&E:2
+relevance is	now	CHEMENG:2
+relevance of	now	EARTHSYS:6,EDUC:4,FRENCH:4,LAW:4,COMM:2
+relevance students	now	PHIL:2
+relevance to	now	LAW:3,POLISCI:3,MS&E:2,PUBLPOL:1
+relevance unfair	now	LAW:3
+relevance using	all	ANTHRO:20
+relevance value	now	MS&E:1
+relevant	now	LAW:61,EDUC:19,CS:18,MATH:17,HISTORY:15
+relevant across	all	OB:22
+relevant and	all	CSRE:21
+relevant background	now	MATH:14,LAW:1
+relevant case	now	LAW:1
+relevant examples	all	BIOE:23
+relevant for	now	ENERGY:2
+relevant grammar	all	SPECLANG:25
+relevant industrial	now	MATH:2,MS&E:2
+relevant introductory	now	ARTSTUDI:5
+relevant language	now	JEWISHST:2,SLAVIC:2
+relevant law	now	LAW:2
+relevant legal	now	LAW:4
+relevant literature	now	LAW:1
+relevant parts	all	PHIL:20
+relevant policy	now	POLISCI:5
+relevant principles	now	GSBGEN:1
+relevant projects	now	ANTHRO:2
+relevant research	now	INTLPOL:3,POLISCI:2,ECON:1,PUBLPOL:1
+relevant structures	now	SURG:2
+relevant technology	now	EMED:2,PUBLPOL:2
+relevant to	now	EDUC:11,LAW:10,BIO:7,CS:6,EARTHSYS:5
+relevant topic	now	LAW:5
+relevant topics	now	MUSIC:1
+reli	now	LAW:2
+reliability	now	CEE:5,CS:4,MS&E:3,EDUC:2,AA:1
+reliability and	now	MS&E:3,CS:2,EDUC:2
+reliability construction	all	MED:30
+reliable	now	CS:8,ECON:6,LAW:3,SOC:2
+reliable measures	now	SOC:2
+reliable normative	now	ECON:3
+reliable software	now	CS:2
+relic	now	RELIGST:3,ARTHIST:2,HISTORY:2,LAW:1
+relics	now	RELIGST:3,ARTHIST:2,HISTORY:2,LAW:1
+relics and	now	HISTORY:2,RELIGST:2
+relics of	now	LAW:1
+relie	now	LAW:2
+relief	now	LAW:11,ARTSTUDI:4,HISTORY:3,POLISCI:2,CHINA:1
+relief requires	now	POLISCI:2
+relief while	now	LAW:1
+relies	now	LAW:2
+religion	now	RELIGST:95,HISTORY:54,AMSTUD:18,AFRICAAM:17,JEWISHST:16
+religion and	now	RELIGST:32,HISTORY:21,AMSTUD:8,AFRICAAM:7,JEWISHST:6
+religion as	now	RELIGST:6
+religion caste	now	ANTHRO:1
+religion considers	now	HISTORY:2
+religion culture	now	RELIGST:3
+religion from	now	RELIGST:1
+religion how	now	RELIGST:2
+religion in	now	RELIGST:20,AMSTUD:5,CSRE:4,HISTORY:4
+religion is	now	RELIGST:4
+religion it	now	HISTORY:2,RELIGST:2
+religion the	all	RELIGST:39
+religion through	now	RELIGST:1
+religion to	now	RELIGST:2
+religion using	all	ANTHRO:21,CSRE:21
+religions	now	RELIGST:30,HISTORY:12,AMSTUD:4,ARTHIST:3,ITALIAN:2
+religions and	now	HISTORY:7,RELIGST:5,ITALIAN:2
+religions i	now	RELIGST:2
+religions in	now	RELIGST:6,HISTORY:2
+religiosity	now	RELIGST:5
+religiou	now	RELIGST:96,HISTORY:76,JEWISHST:25,AMSTUD:17,ARTHIST:17
+religious	now	RELIGST:96,HISTORY:76,JEWISHST:25,AMSTUD:17,ARTHIST:17
+religious and	now	HISTORY:8,RELIGST:5,FRENCH:4,ARTHIST:3,CSRE:3
+religious belief	now	RELIGST:1
+religious beliefs	now	RELIGST:5,HISTORY:2
+religious change	now	HISTORY:2
+religious commitments	now	RELIGST:1
+religious communities	now	HISTORY:2
+religious community	now	ANTHRO:1
+religious conflict	now	HISTORY:1,RELIGST:1
+religious controversies	all	FRENCH:22
+religious conversion	now	HISTORY:2
+religious culture	now	HISTORY:2
+religious denialism	now	HISTORY:2
+religious ethics	all	RELIGST:24
+religious experience	now	RELIGST:2
+religious freedom	now	LAW:5,CSRE:1
+religious groups	now	HISTORY:4
+religious history	now	HISTORY:9,RELIGST:7
+religious identities	all	HISTORY:22
+religious identity	all	RELIGST:29,ARTHIST:24
+religious imagination	all	RELIGST:23
+religious landscape	now	RELIGST:4
+religious liberty	now	LAW:6
+religious life	now	HISTORY:2,RELIGST:1
+religious minorities	now	HISTORY:2
+religious philosophical	all	FRENCH:22
+religious political	now	HISTORY:3
+religious practices	now	RELIGST:3
+religious sphere	now	HISTORY:2,RELIGST:2
+religious strife	all	ARTHIST:20
+religious studies	now	RELIGST:16
+religious texts	now	RELIGST:2
+religious themes	now	RELIGST:1
+religious thinkers	now	RELIGST:2
+religious thought	now	RELIGST:4
+religious tradition	now	RELIGST:5
+religious traditions	now	RELIGST:17,JEWISHST:5,EDUC:3,AMSTUD:2
+religious world	now	HISTORY:3
+religious worldviews	now	RELIGST:3,HISTORY:2
+rely	now	LAW:10,PHIL:3,ARTHIST:2,MKTG:2,OB:2
+rely on	now	LAW:9,PHIL:3,ARTHIST:2,MKTG:2,STRAMGT:1
+relying	now	ACCT:3
+relying on	now	ACCT:3
+remain	now	LAW:15,ARCHLGY:11,CLASSICS:9,POLISCI:9,RELIGST:7
+remain fascinated	all	ITALIAN:24
+remainder	now	LAW:4
+remainder of	all	MI:20
+remainder will	all	GSBGEN:29
+remaining	now	LAW:8,ECON:6,CSRE:3,POLISCI:2,EARTHSYS:1
+remaining coastal	now	EARTHSYS:1
+remaining communist	now	POLISCI:2
+remaining space	now	ECON:6
+remains	now	ARCHLGY:11,CLASSICS:8,LAW:8,POLISCI:8,ANTHRO:4
+remains allow	all	ARCHLGY:22
+remains ancient	now	ARCHLGY:2,CHINA:2
+remains left	now	ANTHRO:1
+remains plant	now	ARCHLGY:2
+remains pollen	now	ARCHLGY:2
+remains serve	all	ANTHRO:22
+remains starch	now	ARCHLGY:2
+remains unearthed	all	ARCHLGY:22
+remake	now	LAW:1
+remarkable	now	ENGLISH:6,CS:4,LAW:3,JAPAN:2
+remarkable development	all	LAW:39
+remarkable prosperity	now	JAPAN:2
+rembrandt	now	ARTHIST:3,ARTSTUDI:2
+remedi	now	LAW:20,HISTORY:3,SOC:3,CSRE:2,EDUC:2
+remedial	now	LAW:2
+remedial work	all	ENERGY:24
+remediation	now	CEE:4,EDUC:2,ESS:2,EARTHSYS:1
+remediation of	now	EARTHSYS:1
+remediation pathways	now	EDUC:2
+remediation prerequisites	now	CEE:1
+remediation strategies	now	CEE:2
+remedie	now	LAW:20,HISTORY:3,SOC:3,CSRE:2,EDUC:2
+remedies	now	LAW:20,HISTORY:3,SOC:3,CSRE:2,EDUC:2
+remedies for	now	LAW:7,PUBLPOL:1,SOC:1
+remedies in	now	LAW:3
+remedies of	now	EDUC:2,SOC:2
+remedies provides	now	HISTORY:3,CSRE:2,FEMGEN:2,INTNLREL:2
+remedies the	now	LAW:4
+remedies to	now	LAW:2
+remedy	now	LAW:5
+remedying	now	LAW:1
+remember	now	PSYCH:3,ENGLISH:2
+remembered	now	HISTORY:11,JEWISHST:3
+remembered and	now	HISTORY:9
+remembering	now	PSYCH:3
+reminder	all	FRENCH:22
+reminder of	all	FRENCH:22
+remix	all	PWR:21
+remote	now	GEOPHYS:16,ESS:10,EARTHSYS:8,AA:5,EE:5
+remote sensing	now	GEOPHYS:16,ESS:9,EARTHSYS:8,AA:5,EE:4
+remote sensors	now	EARTHSYS:2,ESS:2
+remotely	now	EARTHSYS:2
+removal	now	LAW:7,CEE:6
+removal composting	now	CEE:2
+remove	now	LAW:1
+renaissance	now	HISTORY:30,OSPFLOR:26,ARTHIST:16,ENGLISH:14,ITALIAN:14
+renaissance 1420	all	ARTHIST:22
+renaissance and	now	HISTORY:8,ITALIAN:7,OSPFLOR:7,ARTHIST:3,MUSIC:3
+renaissance art	now	OSPFLOR:3
+renaissance body	all	FRENCH:22
+renaissance collector	now	HISTORY:3
+renaissance europe	now	HISTORY:2
+renaissance florence	now	OSPFLOR:4
+renaissance is	all	FRENCH:22
+renaissance italy	now	HISTORY:5
+renaissance music	now	MUSIC:3
+renaissance principles	now	MUSIC:2
+renaissance to	now	HISTORY:3
+renaissance while	now	HISTORY:2
+renaissance wind	now	MUSIC:1
+renal	now	INDE:3,BIO:1
+renamed	now	PSYC:2
+renamed the	now	PSYC:2
+renaturalization	now	CEE:2
+render	now	SOC:3,POLISCI:1
+render ethnic	now	SOC:2
+rendering	now	TAPS:7,CS:5,CEE:4,EE:2
+rendering 3d	now	EE:2
+rendering and	now	CEE:2,CS:1
+rendering pipeline	now	EE:2
+rendering presence	now	EE:2
+rendering see	all	CS:22
+rendezvou	now	AA:3
+rendezvous	now	AA:3
+renewability	all	ANTHRO:20
+renewability and	all	ANTHRO:20
+renewabl	now	CEE:5
+renewable	now	CEE:22,ENERGY:12,EARTHSYS:7,ECON:7,EE:4
+renewable and	now	CEE:1
+renewable energy	now	CEE:19,ENERGY:11,EARTHSYS:4,ECON:4,EE:3
+renewable resources	now	EARTHSYS:3,CEE:2,ECON:2
+renewables	now	CEE:5
+renewables and	now	CEE:1
+renewal	now	GERMAN:4,STATS:3,HISTORY:2,MS&E:1
+renewal theory	now	STATS:2
+renewed	now	PHIL:2,POLISCI:2
+renormalization	now	PHYSICS:3
+renormalization group	now	PHYSICS:2
+renovation	all	ARTHIST:20
+renowned	all	ARTHIST:20
+rental	all	OIT:30
+rentals	all	OIT:30
+rentals sharing	all	OIT:30
+reorganization	now	LAW:6,SOC:2,HISTORY:1
+reorganization of	now	LAW:2,SOC:2
+reorganizations	now	LAW:2
+reorganizations and	now	LAW:2
+repair	now	BIO:3
+reparation	now	LAW:5,HISTORY:3,POLISCI:3,CSRE:2,ETHICSOC:2
+reparations	now	LAW:5,HISTORY:3,POLISCI:3,CSRE:2,ETHICSOC:2
+repeat	now	CLASSICS:8,EDUC:6,ATHLETIC:4,CEE:4,MUSIC:4
+repeat for	now	CLASSICS:8,EDUC:6,ATHLETIC:4,MUSIC:4,RELIGST:3
+repeatable	now	PHIL:7,CHINLANG:4,EDUC:4,GERMAN:3
+repeatable for	now	EDUC:4,GERMAN:3
+repeatable once	now	CHINLANG:3
+repeated	now	MUSIC:127,OSPOXFRD:30,MATH:28,POLISCI:23,PHIL:17
+repeated cycles	now	HISTORY:2
+repeated for	now	MUSIC:121,OSPOXFRD:30,MATH:27,POLISCI:22,RELIGST:17
+repeated four	now	MUSIC:2
+repeated games	now	ECON:4
+repeated measures	now	STATS:1
+repeated once	now	SPANLANG:3,FRENLANG:2
+repeated twice	now	ME:3
+repeated with	now	MUSIC:2
+repeats	now	CS:1
+repercussion	now	PHIL:2
+repercussions	now	PHIL:2
+repercussions are	all	PHIL:26
+repertoire	now	MUSIC:44,TAPS:6,EDUC:4,CHINLANG:3,OB:2
+repertoire and	now	MUSIC:4,TAPS:2
+repertoire composed	now	MUSIC:2
+repertoire for	now	MUSIC:7
+repertoire from	now	MUSIC:8
+repertoire includes	now	MUSIC:2
+repertoire of	now	MUSIC:2,OB:2,CHINLANG:1
+repertoire readings	now	MUSIC:1
+repertoire the	now	MUSIC:4
+repertoire there	all	MUSIC:23
+repertoire to	now	CHINLANG:2,MUSIC:2
+repertory	now	MUSIC:2
+replace	now	LAW:1
+replay	now	ME:2
+replay memories	now	ME:2
+replicat	now	LAW:1
+replicate	now	LAW:5
+replicate or	now	LAW:2
+replicated	now	LAW:2
+replicates	now	LAW:1
+replicates actual	now	LAW:1
+replication	now	BIO:2,PSYCH:2
+replication cell	now	BIO:2
+replication dna	all	BIO:22
+replication recombination	all	BIO:22
+report	now	LAW:48,EE:15,ENERGY:13,CEE:10,COMM:10
+report and	now	LAW:7,COMM:4,PUBLPOL:3
+report detailing	now	ENERGY:2,MATH:2
+report documenting	now	MS&E:2
+report for	now	LAW:3
+report in	now	EE:2
+report must	now	POLISCI:2
+report on	now	HISTORY:4,ENERGY:3,GSBGEN:3,LAW:2,CS:1
+report or	now	CEE:2,EE:2
+report outlining	now	AA:3,CS:3,MATSCI:3,ME:3
+report prerequisite	all	ENERGY:32
+report required	now	EE:7
+report that	now	LAW:7
+report will	now	LAW:5
+report write	now	COMM:2
+report writing	now	ENERGY:3
+reported	now	LAW:2
+reporter	now	GSBGEN:2
+reporters	now	GSBGEN:2
+reporters win	now	GSBGEN:2
+reporting	now	MED:42,COMM:23,PEDS:16,SURG:12,PSYC:10
+reporting activities	now	ACCT:2
+reporting and	now	COMM:9,ACCT:2
+reporting breaking	now	COMM:2
+reporting environment	now	ACCT:1
+reporting foreign	now	COMM:2
+reporting instructions	now	MED:41,PEDS:16,SURG:12,PSYC:10,RAD:7
+reporting interviewing	now	COMM:2
+reporting issues	all	ACCT:33
+reporting narrative	now	COMM:2
+reporting on	now	GSBGEN:1
+reporting principles	now	LAW:1
+reporting sports	now	COMM:2
+reporting telling	now	COMM:2
+reporting writing	now	COMM:4
+reports	now	LAW:18,CHINLANG:6,HISTORY:5,ACCT:4,EE:4
+reports and	now	LAW:4,INDE:2,MUSIC:2
+reports articles	all	EDUC:24
+reports comments	all	LAW:27
+reports discussions	now	CHINLANG:3
+reports in	now	EE:4,LAW:2
+reports on	all	CHINLANG:28
+reports radio	now	CHINLANG:3
+represent	now	LAW:32,ENGLISH:24,COMPLIT:7,FEMGEN:7,PWR:7
+represent a	now	LAW:6
+represent an	now	LAW:2
+represent and	now	PHYSICS:1
+represent clients	now	LAW:5,EDUC:3
+represent either	now	LAW:2
+represent elementary	now	EDUC:3,LAW:3
+represent immigrants	now	LAW:3
+represent love	now	CHINA:2
+represent multiple	now	LAW:3
+represent personal	now	ENGLISH:3
+represent student	now	PWR:3
+represent students	now	EDUC:3,LAW:3
+represent the	now	ENGLISH:4,LAW:2
+representation	now	ENGLISH:29,LAW:25,FEMGEN:24,AMSTUD:22,CS:22
+representation and	now	ENGLISH:5,CSRE:4,POLISCI:4,AFRICAAM:2,COMM:2
+representation ethics	now	LAW:2
+representation in	now	AMSTUD:6,FEMGEN:6,ENGLISH:4,CSRE:3,POLISCI:3
+representation machine	now	CS:1
+representation of	now	LAW:12,ARTHIST:5,EDUC:5,ILAC:5,FEMGEN:4
+representation preferences	all	ARTHIST:20
+representation prompting	now	FILMEDIA:4
+representation reflexivity	all	FILMSTUD:25
+representation so	now	CS:2
+representation the	now	LAW:4
+representation themes	all	ARTHIST:22
+representation theory	now	MATH:4
+representation through	all	LAW:28
+representation voting	all	POLISCI:31
+representation what	now	POLISCI:2
+representation with	all	ARTHIST:20
+representational	now	ANTHRO:4,ARTSTUDI:2,CHINA:2
+representational challenges	now	ANTHRO:2,CHINA:2
+representations	now	ENGLISH:12,CS:8,AMSTUD:7,FEMGEN:7,ILAC:7
+representations and	now	CS:2,PHYSICS:2,MATH:1
+representations fourier	now	EE:2
+representations have	all	PWR:20
+representations methods	now	COMM:2
+representations of	now	ENGLISH:10,AFRICAAM:5,AMSTUD:5,FEMGEN:5,SLAVIC:5
+representations trees	all	STATS:21
+representativ	now	LAW:5
+representative	now	LAW:12,ENGLISH:4,ME:4,MUSIC:4,POLISCI:4
+representative of	now	LAW:3,ME:2,RELIGST:1
+representative repertoire	now	MUSIC:2
+representative surveys	now	POLISCI:2
+representatives	now	LAW:5
+represented	now	ARTHIST:10,ENGLISH:9,COMPLIT:8,FILMEDIA:6,HISTORY:5
+represented and	now	AMSTUD:2,ARTHIST:2,HISTORY:2,CSRE:1
+represented by	now	LAW:1
+represented in	now	FILMEDIA:5,RELIGST:3,ARTHIST:2,HISTORY:2,CSRE:1
+representing	now	LAW:20,ENGLISH:6,REES:6,CEE:3,HISTORY:3
+representing a	now	REES:6,LAW:3
+representing clients	now	LAW:3
+representing the	now	LAW:3
+represents	now	LAW:11,FEMGEN:5
+represents immigrants	all	LAW:30
+represents more	all	ENERGY:24
+repressed	now	SLAVIC:2
+repressed by	now	SLAVIC:2
+repression	now	HISTORY:4,POLISCI:2
+reproach	all	PSYCH:28
+reproduce	now	SOC:5
+reproducibility	now	BIOS:8
+reproducible	now	BIOS:12
+reproducible research	now	BIOS:3
+reproducing	now	EDUC:1,LINGUIST:1
+reproduction	now	FEMGEN:7,HISTORY:7,ARTHIST:4,LAW:4,ANTHRO:3
+reproduction of	all	ANTHRO:37
+reproductive	now	FEMGEN:19,LAW:9,HISTORY:8,HUMBIO:6,CSRE:5
+reproductive decision	all	ANTHRO:22
+reproductive justice	now	LAW:3
+reproductive rights	now	FEMGEN:6,LAW:6
+reproductive technologies	now	ANTHRO:3,HUMBIO:2,LAW:2
+reptation	now	CHEMENG:3
+republic	now	HISTORY:12,POLISCI:7,CLASSICS:6,AFRICAAM:5,CSRE:5
+republic of	now	HISTORY:5,POLISCI:3,SOC:3,CHINA:1
+republic puerto	now	MUSIC:2
+republican	now	HISTORY:3,LAW:1,POLISCI:1
+republics	now	HISTORY:1
+republics politics	all	HISTORY:22
+reputation	now	OSPPARIS:5,MS&E:3,ECON:2,GSBGEN:2
+reputation systems	now	MS&E:2
+reputed	now	OSPPARIS:4
+reputed preparatory	now	OSPPARIS:4
+req	now	CEE:2,PWR:2
+req html	all	PWR:73
+req pwr	now	PWR:2
+reqs	now	CEE:2
+reqs ger	now	CEE:2
+request	now	LAW:54,MATH:38,PEDS:3,SURG:1
+request for	now	MATH:37,PEDS:1
+request form	now	LAW:11
+request to	all	LAW:29
+request will	now	MATH:37
+requests	now	LAW:38,PEDS:2
+requests comments	all	LAW:27
+requests for	now	LAW:33
+requests to	now	PEDS:1
+requir	now	MUSIC:30,LAW:23,CS:15,CEE:12,BIO:8
+require	now	LAW:54,MUSIC:30,CS:20,MATH:16,POLISCI:16
+require a	now	LAW:5
+require efficient	now	EE:3
+require instructor	now	MATH:14
+require long	all	CHEMENG:26,CHEM:22
+require new	now	CEE:1,PUBLPOL:1
+require one	all	PUBLPOL:20
+require some	now	COMM:2,POLISCI:2
+require students	now	COMM:3,HISTORY:3
+require the	now	LAW:5,STRAMGT:1
+required	now	LAW:132,CS:49,MUSIC:43,EDUC:37,HISTORY:37
+required advanced	now	LAW:1
+required aimed	now	MUSIC:1
+required all	now	EDUC:2
+required and	now	CS:2
+required application	now	MATH:5
+required before	all	CEE:28
+required but	now	FILMEDIA:5,CHINLANG:2,LAW:2,CS:1
+required by	now	ARTSTUDI:6,TAPS:2
+required class	now	LAW:3,PUBLPOL:2
+required concurrent	now	CS:4
+required counts	all	COMPLIT:20
+required course	now	EDUC:1,TAPS:1
+required deadline	all	EARTHSYS:20
+required elements	now	LAW:14
+required enroll	now	CLASSICS:1
+required enrollment	now	BIO:1
+required first	now	LAW:7
+required for	now	LAW:19,EDUC:17,SOC:11,ENGLISH:9,GEOPHYS:9
+required full	all	CEE:24
+required graduate	now	ANTHRO:2
+required https	now	MATH:6
+required in	now	CEE:4,LAW:3
+required is	now	CS:1
+required it	now	CHINLANG:3
+required lab	all	GEOLSCI:22
+required may	now	BIOE:2,MUSIC:2
+required no	all	ANTHRO:21
+required of	now	CHEM:9,ANTHRO:7,EARTHSYS:6,BIO:5,HISTORY:5
+required offered	now	GEOPHYS:2
+required open	now	EARTHSYS:2
+required or	now	POLISCI:2
+required passing	all	LAW:21
+required per	now	MUSIC:2
+required please	now	RELIGST:2
+required pre	now	PWR:2
+required preferably	now	CLASSICS:2
+required prerequisite	now	CS:4,CHINLANG:3,PHIL:2,PSYCH:2
+required prerequisites	now	EE:5,CS:3
+required prior	now	ARTSTUDI:5
+required readings	now	ARTHIST:3,HUMBIO:1,LAW:1
+required recommended	all	EE:34
+required see	all	ME:34
+required seminar	now	EDUC:1
+required sequence	now	EDUC:2
+required since	now	LAW:2
+required special	now	LAW:1
+required students	now	LAW:5,MUSIC:4,CEE:3,ARTSTUDI:2
+required the	now	LAW:2,MUSIC:2
+required this	now	MUSIC:1
+required to	now	LAW:61,HUMBIO:10,ME:10,PHYSICS:9,TAPS:9
+required two	all	CLASSICS:32
+required you	now	MATH:2
+requirement	now	LAW:129,PWR:22,HISTORY:17,ME:17,EDUC:15
+requirement and	all	PWR:71
+requirement as	all	BIOHOPK:23
+requirement elements	now	LAW:12
+requirement for	now	PWR:8,ENGLISH:5,CSRE:4,EDUC:4,HISTORY:4
+requirement in	now	OIT:2
+requirement of	now	LAW:3
+requirement or	now	PWR:3
+requirement prerequisite	now	GERLANG:2,FRENLANG:1,SPANLANG:1
+requirement prerequisites	now	LINGUIST:2
+requirement should	now	INTNLREL:3,POLISCI:1
+requirement students	now	LAW:1
+requirement that	now	LAW:2
+requirement the	now	LAW:3,PUBLPOL:2
+requirement these	now	LAW:3
+requirement this	now	MUSIC:2
+requirement to	now	LAW:3
+requirement with	now	LAW:59
+requirements	now	LAW:44,ME:15,EDUC:10,AA:9,CS:9
+requirements and	now	ME:5,LAW:2,MS&E:1
+requirements are	now	SOC:3
+requirements during	all	ATHLETIC:109
+requirements for	now	LAW:8,EDUC:5,AA:3,ME:3,MED:3
+requirements if	all	PUBLPOL:22
+requirements include	now	GSBGEN:2,LAW:2
+requirements must	now	CHINA:2,PUBLPOL:2
+requirements needed	now	GSBGEN:1
+requirements of	now	EDUC:3,LAW:3,ME:1
+requirements prerequisite	now	CHINLANG:4
+requirements regulation	now	OIT:2,BIOE:1,ME:1,MED:1
+requirements students	all	LAW:26
+requirements that	now	LAW:3
+requirements the	now	LAW:2
+requirements this	now	ME:2
+requirements to	now	LAW:3
+requirements will	now	LAW:6
+requires	now	MUSIC:30,LAW:23,CS:15,CEE:12,BIO:8
+requires a	now	MUSIC:30,LAW:7,EDUC:2,ENGLISH:1
+requires active	now	POLISCI:2
+requires an	now	LAW:2,BIO:1
+requires completion	all	SPECLANG:22
+requires department	now	BIO:2
+requires pre	now	PEDS:1
+requires professor	now	GERMAN:4
+requires substantial	all	CEE:20
+requires that	now	LAW:2
+requires the	now	LAW:1
+requires written	now	MED:2
+requiring	now	LAW:6,GSBGEN:4,OB:2,EE:1,ME:1
+requisit	now	GENE:7,CEE:5,ME:5,MATSCI:4,CME:1
+requisite	now	CEE:12,GENE:7,PWR:6,ESS:5,MATSCI:5
+requisite by	now	ANTHRO:3
+requisite chem31b	now	CEE:2
+requisites	now	GENE:7,CEE:5,ME:5,MATSCI:4,CME:1
+requisites none	now	EE:1
+resale	now	LAW:3
+resale right	now	LAW:1
+resampling	now	STATS:2,ECON:1
+resampling methods	now	STATS:2,ECON:1
+rescuer	now	EMED:2
+rescuer cpr	now	EMED:2
+research	now	LAW:242,PWR:153,EDUC:148,HISTORY:121,SOC:108
+research 2	now	LAW:3
+research a	now	LAW:1
+research activities	now	CEE:2
+research activity	now	MATH:2,MS&E:2
+research after	now	LAW:5
+research agendas	all	ANTHRO:24
+research an	all	BIOHOPK:28
+research analysis	all	PWR:77,CSRE:28
+research and	now	LAW:55,EDUC:35,HISTORY:20,SOC:16,CS:15
+research application	now	SOC:2
+research apprenticeship	now	SOC:3
+research areas	all	ENERGY:56
+research as	now	CSRE:2,EDUC:2,STATS:2,URBANST:2
+research at	now	GEOPHYS:4,MGTECON:1
+research based	now	PWR:143,EDUC:4,CEE:3
+research be	now	GSBGEN:1
+research by	now	LAW:6,BIO:3,SOC:3,EDUC:1,POLISCI:1
+research case	all	ANTHRO:20
+research center	now	CHPR:2,COMM:2
+research concepts	now	SOC:2
+research conducted	now	ANTHRO:1
+research core	now	EDUC:2
+research craft	all	STRAMGT:25
+research create	now	EDUC:3,LAW:3
+research credit	now	LAW:3
+research credits	now	LAW:2
+research design	now	EDUC:8,POLISCI:7,LAW:5,SOC:5,CSRE:4
+research designs	now	ACCT:3,SOC:2,EDUC:1
+research developments	now	CS:1,ME:1
+research directed	all	LAW:21
+research discussion	now	LINGUIST:2
+research documentation	all	LAW:24
+research efforts	all	EDUC:28
+research emphasis	now	SOC:2
+research enterprise	all	ANTHRO:20
+research ethics	now	ANTHRO:1
+research evaluation	now	PSYCH:2
+research examination	now	PWR:1
+research exercise	now	BIO:2
+research experience	now	ENGR:2,PSYCH:2,MED:1
+research exploration	all	PWR:75
+research field	now	OB:2,SOC:1
+research findings	now	EARTHSYS:5,CEE:4,EDUC:2,PSYCH:1
+research focus	all	BIOHOPK:28,LINGUIST:20
+research focused	all	EARTHSYS:25,BIO:24
+research focusing	now	JAPAN:2
+research for	now	HISTORY:4,CS:3,LAW:3,PWR:3,CHEMENG:2
+research from	now	OB:3,PSYCH:3,HISTORY:2,SOC:2,CSRE:1
+research frontiers	all	BIO:21
+research fundraising	all	ENGR:28
+research goals	now	LINGUIST:1
+research graduate	now	HISTORY:2
+research grant	now	ANTHRO:2
+research group	now	INDE:2
+research groups	now	AA:2
+research have	all	SOC:34
+research honors	now	POLISCI:3
+research how	now	LAW:2
+research hypotheses	now	BIO:1
+research ideas	now	MKTG:4,EDUC:2,FINANCE:2,SOC:2
+research in	now	EDUC:21,POLISCI:20,SOC:14,HISTORY:13,PSYCH:11
+research including	now	CSRE:1,EDUC:1
+research institute	now	ANTHRO:2
+research institutes	now	LAW:1
+research institutions	now	HISTORY:1
+research instructor	now	CS:7
+research interests	now	HRP:1
+research internship	now	OSPPARIS:2
+research internships	all	CEE:46
+research interviews	now	ME:2
+research into	now	LAW:4,HISTORY:3
+research is	now	SOC:3,EDUC:2,LAW:2
+research issues	now	MED:1
+research it	now	ANTHRO:2
+research lab	now	LINGUIST:10
+research laboratory	all	BIO:24
+research legislative	now	LAW:1
+research literature	now	BIO:3
+research marshal	now	LAW:3
+research may	now	MUSIC:3,BIO:2
+research methodological	now	SOC:3
+research methodologies	now	EDUC:1
+research methodology	now	GENE:3,HUMBIO:1
+research methods	now	EDUC:10,HISTORY:6,SOC:6,COMM:5,POLISCI:4
+research objective	now	LAW:2
+research of	now	EDUC:3,ARCHLGY:2
+research on	now	SOC:13,EDUC:12,POLISCI:11,GEOPHYS:10,MS&E:9
+research or	now	LAW:43,INTLPOL:4,POLISCI:3,MED:2
+research paper	now	LAW:77,HISTORY:15,POLISCI:10,INTLPOL:8,CS:5
+research papers	now	CS:13,LAW:11,SOC:6,POLISCI:5,EE:4
+research paradigms	now	EDUC:1
+research parent	now	EDUC:4
+research policy	now	LAW:5,EDUC:1
+research practice	now	CEE:1
+research practicum	now	SOC:8
+research presentations	now	SOC:1
+research prior	now	EARTHSYS:2
+research problems	now	ENERGY:3,ANTHRO:2,LAW:2,GEOPHYS:1
+research process	now	POLISCI:2,MKTG:1
+research program	now	EE:1,ME:1
+research progress	now	CHEM:2
+research project	now	CS:16,LINGUIST:10,LAW:9,SOC:9,EDUC:8
+research projects	now	SOC:8,EDUC:6,ARCHLGY:5,HISTORY:5,POLISCI:5
+research proposal	now	CEE:4,EDUC:3,BIO:2,BIOE:2,BIOS:2
+research proposals	now	ANTHRO:2,BIOE:1,LAW:1,MUSIC:1
+research prospectus	now	ANTHRO:2
+research prototyping	now	CS:3
+research question	now	POLISCI:3,SOC:3,ANTHRO:2
+research questions	now	ANTHRO:5,EDUC:4,LAW:4,PSYCH:4,ARCHLGY:3
+research r	now	LAW:14
+research recent	now	SOC:1
+research rediscover	now	ARTSTUDI:2
+research regarding	all	CHINLANG:28
+research related	now	EDUC:4
+research relevant	now	EDUC:2
+research report	now	CS:3,MATSCI:3,ME:3,AA:2
+research reports	all	EDUC:25
+research representative	now	LAW:2
+research requirement	now	LAW:3
+research requires	now	LAW:3
+research results	now	CS:2,LINGUIST:2
+research scholarly	now	HRP:2
+research see	all	PWR:272
+research seminar	now	HISTORY:42,CS:7,MS&E:7,SOC:7,JEWISHST:4
+research senior	all	LAW:122
+research skills	now	LAW:4,EDUC:2
+research so	now	SOC:2
+research sponsors	now	BIO:2
+research staff	all	GEOPHYS:24
+research strategies	now	LAW:4
+research strategy	now	LAW:2
+research students	now	HISTORY:3,LAW:3,SOC:2,HUMBIO:1
+research studies	now	MED:1
+research study	all	PWR:70,HUMBIO:22
+research such	now	MED:1
+research suggests	all	MKTG:22
+research team	now	LAW:2
+research that	now	LAW:4,SOC:4,ANTHRO:2,EDUC:2,MKTG:1
+research the	now	LAW:6,HISTORY:5,FEMGEN:3,CEE:2,EDUC:2
+research theory	all	EDUC:29
+research through	now	EDUC:2,INTNLREL:1
+research to	now	LAW:9,POLISCI:3,PWR:3,COMM:2,LINGUIST:2
+research tools	now	LAW:5
+research topic	now	CEE:2,LAW:1
+research topics	now	ME:3,BIO:2,ECON:2,ENERGY:2,JEWISHST:2
+research toward	now	LINGUIST:1
+research track	now	SOC:4,LAW:2
+research undertaken	now	PSYCH:2
+research using	now	HISTORY:3,MKTG:2,BIO:1
+research vessel	all	BIOHOPK:33
+research we	now	ANTHRO:2
+research while	now	LAW:1
+research will	now	LAW:7,EDUC:2
+research winter	now	HISTORY:2
+research with	now	EDUC:5,LAW:5,PSYCH:2,ANTHRO:1,ARCHLGY:1
+research work	now	ENERGY:2,POLISCI:1
+research workshop	now	LINGUIST:3,EDUC:2
+research writing	now	LAW:7,PWR:2
+researchable	now	EDUC:2
+researched	now	STRAMGT:4
+researched views	now	STRAMGT:3
+researcher	now	EDUC:14,LAW:13,CEE:10,BIOS:9,CS:9
+researchers	now	EDUC:13,LAW:12,BIOS:9,CEE:9,CS:9
+researchers and	now	CEE:4,EARTHSYS:4,PSYC:3,CS:2,ESS:2
+researchers as	all	ANTHRO:23
+researchers associated	now	CEE:1
+researchers doctors	now	LAW:3
+researchers from	now	CEE:3
+researchers in	now	PHIL:1
+researchers students	all	LAW:28
+researching	now	EDUC:4,LAW:4,GSBGEN:3,PWR:3,SOC:3
+researching adapting	all	TAPS:20
+researching and	now	LAW:3,DLCL:1,GSBGEN:1
+researching building	now	COMM:2
+resemble	all	ANTHRO:35
+resemble or	all	ANTHRO:35
+reserv	now	ENERGY:2,ANTHRO:1
+reservation	now	HISTORY:3,MUSIC:3
+reservation if	now	MUSIC:3
+reserve	now	BIO:2,ECON:2,ENERGY:2,FINANCE:2,ANTHRO:1
+reserve design	all	BIOHOPK:33
+reserved	now	LAW:2,TAPS:2
+reserved for	now	LAW:2,TAPS:2
+reserves	now	ENERGY:2,ANTHRO:1
+reserves operating	now	ENERGY:2
+reservoir	now	ENERGY:7,CEE:5,GEOPHYS:4
+reservoir characterization	now	ENERGY:2,GEOPHYS:1
+reservoir engineering	now	ENERGY:2
+reservoir geomechanics	all	GEOPHYS:20
+reservoir models	now	ENERGY:2
+reservoir simulation	all	ENERGY:32
+reservoirs	now	ENERGY:5,CEE:4,GEOPHYS:2
+reservoirs deep	now	ENERGY:2
+reservoirs topics	all	ENERGY:28
+reset	all	POLISCI:20
+resettlement	now	HISTORY:2
+reshape	now	LAW:5
+reshaped	now	HISTORY:18
+reshaping	now	COMM:4,LAW:4
+reshaping the	now	LAW:2
+reside	now	LAW:3
+residence	now	BIO:10,ARTSTUDI:1
+residence program	now	ARTSTUDI:1
+residency	now	SURG:3
+resident	now	MED:15,GENE:13,HISTORY:8,LAW:7,CEE:6
+resident and	now	EDUC:1
+resident fungi	now	BIO:2
+resident koreans	now	HISTORY:2
+resident organisms	all	BIOHOPK:26
+residential	now	CEE:10,ENERGY:6,SOC:4,URBANST:3,MED:2
+residential education	now	CEE:6,ENERGY:6
+residential program	all	MED:25
+residential segregation	now	SOC:4,URBANST:2
+residents	now	GENE:13,MED:9,LAW:7,CEE:6,ENERGY:6
+residents and	now	GENE:9,SURG:3
+residents fellows	now	GENE:5
+residents in	now	CEE:6,ENERGY:6,LAW:1
+residents on	now	PSYC:3
+residents while	all	LAW:39
+residu	now	MATH:3
+residual	now	ME:1
+residue	now	MATH:3
+residues	now	MATH:3
+resilience	now	CEE:14,EARTHSYS:8,LAW:7,PUBLPOL:7,POLISCI:6
+resilience and	now	CEE:3,EARTHSYS:2,PUBLPOL:2,ESS:1,POLISCI:1
+resilience of	now	EDUC:2
+resilient	now	CEE:7,EARTHSYS:6,POLISCI:4,PUBLPOL:4,EDUC:2
+resilient is	now	POLISCI:2
+resist	now	AFRICAAM:3,HISTORY:3,ILAC:2,RELIGST:1
+resist the	now	ILAC:2
+resist while	now	HISTORY:2
+resistance	now	HISTORY:33,AFRICAAM:14,FEMGEN:13,CSRE:10,ENGLISH:9
+resistance and	now	HISTORY:7,CSRE:5,ANTHRO:2
+resistance in	now	HISTORY:3
+resistance popular	now	HISTORY:2
+resistance to	now	HISTORY:2,LAW:1
+resistance we	now	RELIGST:2
+resistant	now	CEE:2
+resistant design	now	CEE:2
+resisted	now	HISTORY:3,JEWISHST:2
+resisted and	now	HISTORY:2,JEWISHST:2
+resisting	now	LAW:5,FEMGEN:4,CEE:1
+resisting systems	now	CEE:1
+resistive	now	EE:2
+resistivity	now	GEOPHYS:2
+resistor	now	EE:1,ENGR:1
+resistors	now	ENGR:1
+resistors capacitors	now	ENGR:1
+resnai	now	FRENCH:3
+resnais	now	FRENCH:3
+resnais hiroshima	now	FRENCH:3
+resolution	now	LAW:41,BIO:4,MATSCI:4,CS:3,BIOS:2
+resolution and	now	LAW:8
+resolution as	all	LAW:24
+resolution clinic	now	LAW:4
+resolution colloquium	now	LAW:1
+resolution configurations	now	MATSCI:2
+resolution consistent	all	LAW:39
+resolution in	now	LAW:2
+resolution limits	now	BIO:2
+resolution movement	all	LAW:24
+resolution of	now	LAW:5,OB:1
+resolution processes	now	LAW:3
+resolution system	now	LAW:1
+resolution team	all	MED:22
+resolution the	now	LAW:2
+resolution with	now	LAW:1
+resolve	now	LAW:16,CEE:2,PUBLPOL:1
+resolve disputes	now	LAW:2
+resolve resource	now	CEE:2
+resolved	now	LAW:10
+resolved at	now	LAW:3
+resolving	now	LAW:11,PHIL:2,OB:1
+resolving inter	now	LAW:1
+resolving legal	now	LAW:1
+resolving problems	now	OB:1
+resolving such	now	PHIL:2
+resonance	now	RAD:5,TAPS:5,EE:4,BIOE:3,PSYCH:3
+resonance and	now	TAPS:2
+resonance energy	now	BIO:2
+resonance imaging	now	RAD:4,EE:3
+resonance scanners	now	PSYCH:2
+resonant	now	EE:1
+resonate	now	SLAVIC:3
+resonator	now	EE:5
+resonators	now	EE:5
+resourc	now	LAW:34,CEE:29,EARTHSYS:28,ENGLISH:14,HISTORY:14
+resource	now	CEE:42,LAW:40,EARTHSYS:34,ENGLISH:17,HISTORY:16
+resource acquisition	all	ANTHRO:20
+resource allocation	now	MS&E:3,ECON:2,HRP:2
+resource and	now	CEE:2
+resource conservation	now	LAW:3
+resource decision	now	CEE:2,LAW:2
+resource efficiency	now	CEE:2
+resource extraction	now	LAW:3,CEE:2
+resource for	all	EDUC:20
+resource including	now	CEE:4
+resource management	now	EARTHSYS:3,LAW:3
+resource policy	now	EDUC:1
+resource recovery	now	CEE:3
+resource systems	now	CEE:2
+resource use	now	CEE:2,EARTHSYS:2,BIO:1
+resources	now	LAW:34,CEE:29,EARTHSYS:28,ENGLISH:14,HISTORY:14
+resources and	now	EARTHSYS:10,CEE:5,ENERGY:5,POLISCI:4,URBANST:4
+resources are	now	CHINLANG:10,CEE:4,EARTHSYS:1,STRAMGT:1
+resources at	now	MUSIC:1
+resources energy	now	ENERGY:2
+resources engineering	now	ENERGY:1
+resources environmental	all	ETHICSOC:20,PHIL:20
+resources for	now	EDUC:2,GENE:2,MUSIC:1,PWR:1
+resources how	now	LAW:2
+resources in	now	HISTORY:3
+resources law	now	LAW:6
+resources management	now	LAW:1
+resources necessary	now	ENGR:2
+resources political	all	LAW:20
+resources students	now	EARTHSYS:4
+resources such	now	SURG:1
+resources the	now	CEE:2,LAW:1
+resources there	now	CEE:2
+resources to	all	SOC:21
+respect	now	LAW:16,PHIL:7,ANTHRO:4,CLASSICS:4,ETHICSOC:4
+respect to	now	LAW:9,HISTORY:4,ANTHRO:2,ETHICSOC:2,PHIL:2
+respective	now	LAW:6,GENE:5,POLISCI:1
+respective perspectives	now	GENE:5
+respectively	now	LAW:6,HISTORY:3
+respectively in	now	HISTORY:3
+respiration	all	BIOHOPK:28
+respiration circulation	all	BIOHOPK:28
+respiratory	now	INDE:3,EMED:2,BIO:1,BIOE:1,MED:1
+respond	now	LAW:17,POLISCI:13,CSRE:11,INDE:11,FEMGEN:8
+respond to	now	LAW:14,POLISCI:11,CSRE:10,INDE:10,FEMGEN:7
+responded	now	HISTORY:13,ARTHIST:8,JEWISHST:7,CLASSICS:4,POLISCI:4
+responded resisted	now	HISTORY:2,JEWISHST:2
+responded to	now	HISTORY:10,ARTHIST:8,POLISCI:4,AFRICAAM:2,CSRE:2
+responder	now	EMED:3
+responding	now	LAW:9,EDUC:5,CSRE:4,PSYCH:4,ENGLISH:2
+responding to	now	LAW:8,CSRE:4,EDUC:4,ENGLISH:2
+respons	now	LAW:18,FEMGEN:12,ENGLISH:11,CSRE:7,SOC:7
+response	now	LAW:54,ENGLISH:24,FEMGEN:14,HISTORY:11,CS:10
+response and	now	EMED:5,PUBLPOL:2,MS&E:1
+response frequency	now	EE:1
+response of	now	CEE:3
+response papers	now	LAW:16,HISTORY:2
+response spectra	now	CEE:1
+response surfaces	now	STATS:2
+response to	now	LAW:15,GERMAN:7,CS:4,ENGLISH:4,HUMBIO:4
+response wilderness	now	EMED:2
+responses	now	LAW:18,FEMGEN:12,ENGLISH:11,CSRE:7,SOC:7
+responses to	now	LAW:11,SOC:6,AFRICAAM:5,ENGLISH:5,POLISCI:5
+responsibiliti	now	LAW:44,EDUC:5,CS:3,PUBLPOL:3,ARCHLGY:2
+responsibilitie	now	LAW:44,EDUC:5,CS:3,PUBLPOL:3,ARCHLGY:2
+responsibilities	now	LAW:44,EDUC:5,CS:3,PUBLPOL:3,ARCHLGY:2
+responsibilities and	now	LAW:2
+responsibilities demand	now	LAW:30
+responsibilities of	now	LAW:5,EDUC:2
+responsibility	now	LAW:23,PHIL:14,MED:10,CSRE:6,CS:3
+responsibility and	now	LAW:6,PHIL:5
+responsibility between	now	LAW:1
+responsibility csr	now	LAW:1
+responsibility for	now	MED:4,LAW:3,HISTORY:2
+responsibility this	now	GSBGEN:2
+responsibility to	all	FILMSTUD:25
+responsible	now	LAW:19,MED:7,PHIL:7,ME:6,BIO:5
+responsible conduct	now	MED:1
+responsible for	now	LAW:16,PHIL:6,HISTORY:5,ME:5,BIO:4
+responsive	now	CEE:4,EDUC:3,LAW:3,ME:2
+responsive structures	now	CEE:2
+rest	now	HISTORY:6,LAW:4,POLISCI:4,CLASSICS:3,CS:2
+rest of	now	HISTORY:6,POLISCI:4,CLASSICS:2,CS:2,ENGLISH:2
+restaurant	now	CHINLANG:3
+restaurant or	now	CHINLANG:3
+restitution	now	LAW:1
+restoration	now	HISTORY:5,CEE:3,EARTHSYS:3,ILAC:3,LAW:2
+restoration popular	now	HISTORY:2
+restoration rehabilitation	all	BIOHOPK:33
+restoration students	now	CEE:2
+restoration topics	now	HISTORY:2
+restorationism	now	HISTORY:2
+restorationism millenarianism	now	HISTORY:2
+restorative	now	LAW:4
+restorative justice	now	LAW:2
+restraint	now	LAW:2
+restraints	now	LAW:1
+restrict	now	LAW:3
+restricted	now	LAW:9,LINGUIST:6,SOC:6,CS:5,EDUC:5
+restricted credit	now	LAW:4
+restricted to	now	LAW:6,LINGUIST:6,SOC:6,CS:5,EDUC:5
+restriction	now	LAW:16,MUSIC:1
+restrictions	now	LAW:16,MUSIC:1
+restrictions are	now	MUSIC:1
+restrictions on	now	LAW:7
+restrictions workplace	now	LAW:2
+restrictive	now	HISTORY:4
+restrictive laws	now	HISTORY:4
+restructuring	now	FINANCE:4,LAW:2
+result	now	LAW:64,CS:14,PHIL:13,POLISCI:13,ME:12
+result in	now	LAW:39,EDUC:4,OB:2
+result is	now	GSBGEN:1
+result of	now	HISTORY:5,LAW:3
+result the	all	LAW:35
+resultant	all	LINGUIST:28
+resultant pidginized	all	LINGUIST:28
+resulted	now	LAW:4,HISTORY:3,PHIL:2
+resulted in	now	LAW:4,PHIL:2
+resulting	now	LAW:6,HISTORY:5,ANTHRO:3,ARTSTUDI:3,AA:2
+resulting acoustic	now	LINGUIST:1
+resulting from	now	ANTHRO:1
+resulting in	now	ARTSTUDI:3,ME:1
+resulting strategies	now	HISTORY:3
+results	now	LAW:14,CS:13,PHIL:11,ME:9,MS&E:9
+results and	now	LINGUIST:5,CS:4,ENGLISH:3,MATSCI:3,ME:3
+results are	now	COMM:2,POLISCI:2
+results corruption	now	COMM:2,POLISCI:2
+results for	now	COMM:2,CS:1,ECON:1
+results from	now	CEE:2,ME:1
+results in	now	MATH:2,PUBLPOL:1
+results levels	now	POLISCI:2
+results may	now	ENERGY:2,MATH:2
+results might	all	GEOPHYS:21
+results of	now	LAW:8,STATS:3,GEOPHYS:2,MED:2
+results on	now	MS&E:2
+results satisfy	now	PHYSICS:2
+results to	now	BIO:1,MS&E:1
+resume	now	LAW:11
+resume transcript	now	LAW:6
+resurrecting	now	RELIGST:2
+resurrecting his	now	RELIGST:2
+resuspended	now	CEE:2
+resuspended dust	now	CEE:2
+retail	now	CEE:2,OIT:1
+retain	now	ENGLISH:8,LAW:4,PSYC:2
+retain the	now	PSYC:2
+retain their	now	ENGLISH:2
+retaining	now	CEE:2
+retains	now	ENGLISH:4
+retention	now	EARTHSYS:1,LAW:1
+retention and	now	EARTHSYS:1,LAW:1
+rethinking	now	ANTHRO:3,EARTHSYS:2,FRENCH:2,LAW:2,TAPS:1
+rethinking of	all	PHIL:26
+rethinking the	all	TAPS:22
+retirement	now	PSYC:2
+retirement he	now	PSYC:2
+retreat	now	OB:2
+retrieval	now	CS:8,LINGUIST:2,MUSIC:2
+retrofit	now	CEE:1
+retrofit strategy	now	CEE:1
+retrovirus	all	MI:22
+retroviruse	all	MI:22
+retroviruses	all	MI:22
+retroviruses oncogenic	all	MI:22
+return	now	ARTHIST:12,FINANCE:6,LAW:6,MS&E:5,CEE:4
+return capital	now	FINANCE:1
+return fixed	now	MS&E:2
+return of	now	ARTHIST:5
+return predictability	now	FINANCE:1
+return to	now	LAW:2,ANTHRO:1
+return trade	now	LAW:1
+returning	now	ANTHRO:2
+returning athletes	all	ATHLETIC:109
+returning members	all	ATHLETIC:106
+returns	now	CEE:3,FINANCE:2
+returns to	now	CEE:2
+reunification	now	HISTORY:4,GERMAN:3
+reunification of	now	HISTORY:4
+reuse	now	CEE:8
+rev	now	ME:1
+reveal	now	ENGLISH:8,LAW:8,ARTHIST:6,FEMGEN:5,CLASSICS:4
+reveal about	now	GEOPHYS:2,EDUC:1
+revealed	now	OSPFLOR:2
+reveals	now	LAW:2
+revelation	now	RELIGST:1
+revenge	all	PHIL:22
+revenu	all	LAW:48
+revenue	now	OIT:4,STRAMGT:3,ACCT:2,LAW:2,MS&E:2
+revenue management	now	OIT:3
+revenue recognition	now	ACCT:2
+revenues	all	LAW:48
+revenues in	all	LAW:33
+reverberation	now	ARTHIST:2,MUSIC:2
+reverberation and	all	ARTHIST:24
+revered	now	HISTORY:2
+reversal	now	LAW:1
+review	now	LAW:96,MATH:42,EDUC:20,HISTORY:15,INDE:14
+review a	all	CEE:23
+review administrative	all	LAW:24
+review and	now	LAW:21,EDUC:8,HISTORY:4,BIO:2,CS:2
+review articles	now	LAW:4
+review basic	all	LINGUIST:20
+review by	all	STRAMGT:25
+review criteria	now	BIOS:2
+review form	now	MATH:37
+review in	now	LAW:2
+review of	now	LAW:14,INDE:10,MATH:5,ME:5,CEE:4
+review process	now	LAW:33
+review relevant	now	LAW:1
+review the	now	LAW:10,INDE:2,POLISCI:2,EARTHSYS:1
+reviewed	now	MATH:38,LAW:11,CS:5,MED:5,CEE:4
+reviewed and	now	LAW:2
+reviewed assigned	now	LAW:1
+reviewed by	now	MATH:37
+reviewed journal	now	BIO:1
+reviewed on	now	LAW:5,SOC:3
+reviewed scientific	all	EARTHSYS:24
+reviewing	now	CEE:4,ME:2,MED:2,OB:2,LAW:1
+reviewing basic	now	OB:1
+reviewing essential	now	ME:2
+reviewing major	all	PSYCH:21
+reviews	now	EDUC:3,ME:3,ANTHRO:2,INDE:2,OB:2
+reviews final	now	ME:2
+reviews the	all	HISTORY:23
+revise	now	ENGLISH:6,ANTHRO:2,FEMGEN:1,PWR:1
+revise and	all	PWR:21
+revised	now	LAW:4,ENGLISH:2
+revising	now	ANTHRO:3,ENGLISH:3,PWR:3,LAW:1
+revising and	now	PWR:3
+revising preparation	now	ANTHRO:2
+revision	now	PWR:72,ENGLISH:7,LAW:4,CS:2
+revision control	all	CME:24
+revision of	now	LAW:2
+revision strategies	now	PWR:72
+revisit	now	LAW:2
+revit	now	CEE:2
+revit formit	now	CEE:2
+revival	now	HISTORY:8,ARTHIST:4,ANTHRO:1
+revival of	now	HISTORY:5,ARTHIST:2
+revolt	now	HISTORY:3
+revolution	now	HISTORY:92,FRENCH:11,AFRICAAM:10,LAW:10,AMSTUD:9
+revolution and	now	HISTORY:22,GERMAN:3,ILAC:3,ARTHIST:2,CHINA:2
+revolution biological	now	HISTORY:2
+revolution early	now	HISTORY:2
+revolution gave	now	GERMAN:2
+revolution in	now	HISTORY:8,FRENCH:3,COMPLIT:1
+revolution industrialization	now	HISTORY:2
+revolution of	now	HISTORY:5,FRENCH:2,SOC:2
+revolution rise	now	HISTORY:2
+revolution slavery	now	AFRICAAM:1,HISTORY:1
+revolution state	all	HISTORY:33
+revolution the	now	HISTORY:8,AFRICAAM:4,CSRE:3
+revolution this	now	HISTORY:4
+revolution to	now	HISTORY:8,SOC:2
+revolutionari	now	HISTORY:1
+revolutionarie	now	HISTORY:1
+revolutionaries	now	HISTORY:1
+revolutionary	now	HISTORY:18,FRENCH:8,ENGLISH:7,POLISCI:7,COMPLIT:6
+revolutionary america	now	HISTORY:3
+revolutionary and	now	HISTORY:6
+revolutionary era	now	POLISCI:2
+revolutionary puritanism	now	HISTORY:2
+revolutionized	now	POLISCI:2
+revolutionized the	now	POLISCI:2
+revolutionizing	now	CS:2
+revolutions	now	HISTORY:28,ENGLISH:4,POLISCI:3,FRENCH:2,REES:2
+revolutions and	now	HISTORY:4
+revolutions focusing	now	HISTORY:2
+revolutions of	now	HISTORY:3
+revolutions we	now	HISTORY:2
+revolutions which	now	HISTORY:4
+revolve	all	LAW:20
+revolve around	all	LAW:20
+revs	now	ME:1
+reward	now	LAW:3,PSYCH:3,ANTHRO:2,CHINA:2
+rewarding	all	STRAMGT:23
+rewards	now	LAW:3,ANTHRO:2,CHINA:2
+rewards of	now	ANTHRO:2,CHINA:2
+reynold	now	ME:4,CHEMENG:1
+reynolds	now	ME:4,CHEMENG:1
+reynolds and	all	ARTHIST:22
+reynolds number	now	ME:2,CHEMENG:1
+rf	now	EE:7,APPPHYS:2
+rf integrated	now	EE:1
+rfid	all	OIT:21
+rheological	now	CHEMENG:2
+rheology	now	CHEMENG:5,ME:3
+rheology applications	all	CHEMENG:20
+rheology including	now	CHEMENG:1
+rhetoric	now	PWR:161,HISTORY:9,CSRE:5,FEMGEN:5,AMSTUD:4
+rhetoric 1	now	PWR:76
+rhetoric 2	now	PWR:65
+rhetoric and	now	HISTORY:4,PWR:4
+rhetoric as	now	LAW:1,PWR:1
+rhetoric in	now	PWR:1
+rhetoric of	now	PWR:78,OB:1
+rhetoric skills	all	PWR:23
+rhetorical	now	PWR:94,LAW:4,CLASSICS:2,CSRE:2,ARTHIST:1
+rhetorical analysis	now	PWR:75
+rhetorical and	now	PWR:2
+rhetorical eportfolio	now	PWR:3
+rhetorical lenses	all	FEMGEN:20
+rhetorical messages	all	ARTHIST:22
+rhetorical practices	now	PWR:2
+rhetorical principles	now	LAW:1
+rhetorical strategies	now	PWR:1
+rhetorical tradition	now	LAW:1
+rhetorical underpinnings	now	LAW:1
+rhetorically	now	PWR:1
+rhetorics	now	PWR:27
+rhetorics and	now	PWR:2
+rhetorics of	now	PWR:16
+rheumatology	now	MED:6
+rhino	now	CEE:3
+rhino n	now	CEE:2
+rhy	now	ENGLISH:5
+rhys	now	ENGLISH:5
+rhythm	now	MUSIC:11,COMPLIT:6,AFRICAAM:5,TAPS:4,ILAC:3
+rhythm and	now	MUSIC:3,DANCE:1
+rhythmic	now	MUSIC:7,DANCE:1
+rhythms	now	COMPLIT:5,AFRICAAM:3,PSYC:3,BIO:2,MUSIC:2
+rhythms associated	now	MUSIC:2
+rhythms from	now	MUSIC:2
+rhythms of	now	COMPLIT:3
+rhythms sleep	now	BIO:2,PSYC:2
+ribosome	now	CHEM:2
+ribosome structure	now	CHEM:2
+rican	now	CSRE:1
+ricci	all	ARTHIST:22
+ricci pellegrini	all	ARTHIST:22
+rice	now	EMED:2,PUBLPOL:2,LAW:1
+rice former	now	EMED:2,PUBLPOL:2
+rich	now	HISTORY:15,ENGLISH:13,ARTHIST:8,AFRICAAM:7,CSRE:7
+rich and	now	HISTORY:7,ARTHIST:4,PHIL:3
+rich nations	all	SOC:20
+richard	now	ENGLISH:12,GERMAN:6,AMSTUD:4,PHIL:4,EE:2
+richard rufus	all	PHIL:20
+richard wright	now	ENGLISH:4
+richer	now	LAW:4
+richer understanding	now	LAW:1
+richness	all	FILMSTUD:36
+richness in	all	FILMSTUD:22
+rickett	now	ENGLISH:3
+ricketts	all	BIOHOPK:26
+ricketts and	all	BIOHOPK:26
+rico	now	MUSIC:2
+rico peru	now	MUSIC:2
+ricoeur	now	FRENCH:1
+riddle	now	ENGLISH:4
+ride	now	LAW:4,STRAMGT:2
+ride along	now	LAW:3
+rider	now	HISTORY:2
+rider and	now	HISTORY:2
+ridge	now	BIO:5,EARTHSYS:4,STATS:3
+ridge and	now	STATS:3
+ridge biological	now	BIO:4,EARTHSYS:3
+ridge docent	all	BIO:22,EARTHSYS:20
+ridge education	now	BIO:2,EARTHSYS:2
+riding	all	PE:32
+riefensthal	all	GERMAN:20
+riefensthal benjamin	all	GERMAN:20
+riemann	now	MATH:7
+riemann roch	now	MATH:2
+riemann surfaces	now	MATH:3
+riemannian	now	MATH:1
+right	now	LAW:183,HISTORY:50,FEMGEN:39,POLISCI:28,PHIL:27
+right and	now	PHIL:3,SOC:2,STRAMGT:2,ETHICSOC:1,HISTORY:1
+right but	now	PHIL:2
+right copyright	now	LAW:1
+right corner	now	LAW:39
+right of	now	LAW:8
+right or	now	PHIL:1
+right thing	now	PHIL:2
+right to	now	LAW:18,POLISCI:4,PHIL:2,ETHICSOC:1
+right until	now	HISTORY:2
+right what	now	PHIL:2
+rightness	now	PHIL:4
+rightness and	now	PHIL:2
+rightness itself	now	PHIL:2
+rights	now	LAW:122,HISTORY:39,FEMGEN:37,CSRE:21,AMSTUD:20
+rights 3	all	LAW:24
+rights a	now	LAW:2
+rights act	now	LAW:3
+rights activist	all	LAW:39
+rights advocacy	now	LAW:5
+rights advocates	now	LAW:2
+rights and	now	LAW:34,HISTORY:17,INTNLREL:8,EDUC:7,FEMGEN:7
+rights are	now	LAW:1
+rights as	now	LAW:2
+rights at	now	LAW:2
+rights case	now	LAW:3
+rights censorship	now	FILMEDIA:4
+rights center	now	MED:1
+rights claims	now	LAW:3
+rights class	all	LAW:22
+rights clinic	now	LAW:4
+rights commission	now	LAW:3
+rights conservation	all	ETHICSOC:20,PHIL:20
+rights enforcement	all	LAW:25
+rights environmental	now	SOC:2
+rights era	now	AMSTUD:3,HISTORY:2,AFRICAAM:1
+rights framework	now	LAW:1
+rights green	all	ANTHRO:20
+rights humanity	all	ANTHRO:35
+rights in	now	LAW:5,SOC:5,CLASSICS:3
+rights including	now	LAW:2
+rights issues	now	LAW:5,INTNLREL:2
+rights law	now	LAW:8,INTLPOL:3
+rights materials	now	LAW:3
+rights movement	now	AMSTUD:5,HISTORY:5,AFRICAAM:4,ARTHIST:4,FEMGEN:4
+rights movements	now	LAW:1
+rights of	now	LAW:14
+rights organizations	all	LAW:20
+rights practitioners	all	LAW:24
+rights project	now	LAW:2
+rights promotion	all	LAW:39
+rights protection	now	LAW:3
+rights research	all	LAW:24
+rights revolution	now	LAW:1
+rights several	all	LAW:22
+rights sexual	now	LAW:1
+rights the	now	LAW:3,FEMGEN:2,POLISCI:1
+rights this	now	LAW:2
+rights to	now	FEMGEN:4,HISTORY:2,LAW:2
+rights under	now	LAW:4
+rights violations	now	LAW:4,CSRE:3,HISTORY:3,INTNLREL:3,FEMGEN:2
+rights women	now	LAW:2
+rights work	now	LAW:6
+rigid	now	AA:3,CS:3,CHEM:1,ENGR:1,ME:1
+rigid body	now	AA:2
+rigor	now	INDE:4
+rigorou	now	LAW:10,CS:9,HISTORY:6,POLISCI:5,PUBLPOL:5
+rigorous	now	LAW:10,CS:9,HISTORY:6,POLISCI:5,PUBLPOL:5
+rigorous analysis	now	PUBLPOL:2
+rigorous and	now	CS:4
+rigorous introduction	now	ECON:1,MATH:1
+rigorous short	now	PUBLPOL:2
+rigorous treatment	now	PHYSICS:3
+rigorous undergraduate	now	HISTORY:5
+rigorously	now	POLISCI:3
+rigorously learn	now	POLISCI:2
+rilke	now	GERMAN:7,COMPLIT:6
+rilke musil	now	GERMAN:2
+rilke schoenberg	all	GERMAN:20
+rimbaud	now	FRENCH:4
+ring	now	MATH:3,EE:2
+rings	now	MATH:2
+rings and	now	MATH:1
+riot	now	ARTHIST:4,CSRE:3,AFRICAAM:2
+riots	now	AFRICAAM:2
+rise	now	HISTORY:89,LAW:26,POLISCI:21,ENGLISH:18,AMSTUD:14
+rise and	now	HISTORY:12,LAW:6,CSRE:4,AFRICAAM:3,ENGLISH:3
+rise of	now	HISTORY:63,LAW:16,POLISCI:13,AMSTUD:9,ARTHIST:9
+rise to	now	HISTORY:13,LAW:2,PWR:1
+rising	now	LAW:10,HISTORY:5,POLISCI:2,CLASSICS:1
+rising inequality	now	LAW:2
+risk	now	LAW:41,CEE:19,MS&E:18,EARTHSYS:12,GSBGEN:11
+risk analysis	now	CEE:4,MS&E:4
+risk and	now	ECON:4,CEE:3,FINANCE:3,EDUC:2,HUMBIO:2
+risk assessment	now	CEE:4,GENE:2,MS&E:1
+risk attitude	now	MS&E:2
+risk aversion	now	MGTECON:3,LAW:1
+risk behaviors	all	PEDS:20
+risk designing	now	MS&E:1
+risk factors	now	CHPR:1
+risk for	now	PEDS:2
+risk management	now	LAW:5,MS&E:4,FINANCE:2,CEE:1,OIT:1
+risk models	now	MS&E:2
+risk of	now	LAW:5
+risk reduction	now	CHPR:1
+risk return	now	MS&E:2,LAW:1
+risk sharing	now	ECON:2,MGTECON:2
+risk taking	all	EDUC:28
+risk volatility	now	MS&E:2
+risking	now	OIT:2,BIOE:1,ME:1,MED:1
+risking strategies	now	OIT:2,BIOE:1,ME:1,MED:1
+risks	now	LAW:17,PUBLPOL:10,GSBGEN:6,CS:5,POLISCI:5
+risks and	now	LAW:5,PUBLPOL:5
+risks limited	now	GSBGEN:2
+risks of	now	SURG:3,LAW:2,PUBLPOL:2
+risks to	now	GSBGEN:2
+risky	now	GENE:5
+rit	all	ANTHRO:21
+rite	all	ANTHRO:21
+rites	all	ANTHRO:21
+ritual	now	RELIGST:28,JEWISHST:7,ANTHRO:6,HISTORY:6,ARCHLGY:4
+ritual affective	now	CHINA:2
+ritual and	now	RELIGST:7,JEWISHST:3,ANTHRO:2,CLASSICS:1,JAPAN:1
+ritual in	now	ARTHIST:1
+ritual practice	now	RELIGST:2
+rituals	now	RELIGST:15,HISTORY:4,ANTHRO:2,CLASSICS:2
+rituals and	now	RELIGST:1
+rituals death	now	HISTORY:2
+rituals of	all	ARTHIST:22
+rival	now	HISTORY:9
+rival forces	now	HISTORY:4
+rivalry	now	HISTORY:2
+river	now	CEE:10,EARTHSYS:3,POLISCI:3,ESS:2,HISTORY:2
+river mountains	all	EARTHSYS:20
+river school	all	ARTHIST:24
+rivera	now	ILAC:4
+rivers	now	CEE:6
+rivers and	all	CEE:24
+rivers basic	now	CEE:2
+rivers estuaries	now	CEE:2
+rivers streams	now	CEE:2
+rl	now	CS:5
+rm	now	PSYC:8,MED:2
+rm 2204	now	PSYC:7
+rmi	now	CEE:2
+rmi has	now	CEE:2
+rna	now	CHEM:3,BIO:2,CHEMENG:2,MI:1
+rna dna	now	CHEMENG:2
+rna splicing	all	BIO:22
+rnas	now	MI:1
+rnn	now	CS:2
+rnns	now	CS:2
+ro	now	AA:4,CS:3,EE:3
+road	now	POLISCI:5,ARCHLGY:4,PEDS:4,ENGLISH:3,AMSTUD:2
+road in	now	ENGLISH:2
+road to	now	HISTORY:1
+road trip	now	ENGLISH:2
+roadmap	now	CEE:3
+roads	now	POLISCI:2
+roads electricity	now	POLISCI:2
+robert	now	SURG:6,ARTHIST:5,PHIL:4,MUSIC:2
+robert brown	now	MUSIC:2
+robert strachan	now	SURG:5
+roberto	now	COMPLIT:2,ILAC:2,FRENCH:1,ITALIAN:1
+roberto bolano	now	ILAC:1
+robin	now	ENGLISH:2,TAPS:2
+robin bernstein	now	TAPS:2
+robinson	all	BIOHOPK:22
+robinson jeffers	all	BIOHOPK:22
+robot	now	CS:18,ME:10,AA:7,EE:5,HISTORY:4
+robot autonomy	now	AA:4,CS:3,EE:3
+robot motion	now	CS:3
+robot operating	now	AA:4,CS:3,EE:3
+robot perception	now	CS:4
+robotic	now	CS:20,ME:9,AA:7,CEE:7,MED:4
+robotic manipulation	now	CS:3
+robotics	now	CS:17,ME:6,CEE:5,AA:4,MED:4
+robotics and	now	CS:5
+robotics students	now	CS:1
+robots	now	CS:13,ME:8,AA:6,EE:4,HISTORY:4
+robots and	now	CS:4
+robots with	now	AA:4,CS:3,EE:3
+robust	now	CS:13,CEE:5,LAW:4,POLISCI:3,EE:2
+robust and	now	EE:1
+robust discussion	now	LAW:1
+robust machine	now	LINGUIST:2
+robustness	now	BIOE:3,CS:3,STATS:2
+robustness noise	now	BIOE:2
+roch	now	MATH:2
+roch theorem	now	MATH:2
+rock	now	GEOPHYS:13,MUSIC:8,ARTHIST:4,EARTHSYS:4,ENERGY:3
+rock and	now	MUSIC:2
+rock forming	all	GES:21
+rock funk	now	MUSIC:2
+rock mechanics	all	GEOPHYS:20
+rock physics	now	GEOPHYS:5,ENERGY:3
+rock the	all	ARTHIST:24
+rocket	now	AA:6
+rocket propulsion	now	AA:1
+rockets	now	AA:3
+rockets multistage	all	AA:21
+rocks	now	GEOPHYS:10,EARTHSYS:3,ESS:2
+rocks and	now	GEOPHYS:3,EARTHSYS:1
+rocks between	now	GEOPHYS:2
+rocks coupling	now	GEOPHYS:2
+rocks in	all	GEOLSCI:22
+rocks reveal	now	GEOPHYS:2
+rocks topics	now	EARTHSYS:2,ESS:2
+rocky	now	CEE:2,GEOPHYS:2
+rocky intertidal	all	BIOHOPK:22
+rocky mountain	now	CEE:2
+rocky mountains	all	EARTHSYS:20
+rodger	now	MUSIC:2
+rodgers	now	MUSIC:2
+rodgers sondheim	now	MUSIC:2
+rodo	all	ILAC:20
+rodoreda	now	ILAC:1
+roger	now	FRENCH:2
+roger vadim	now	FRENCH:2
+rogosateaching	all	EDUC:43,STATS:35
+rogosateaching com	all	EDUC:43,STATS:35
+rol	now	LAW:26,HISTORY:20,FEMGEN:12,EDUC:11,TAPS:9
+roland	all	ARTHIST:24,FILMSTUD:20
+roland barthes	all	ARTHIST:24,FILMSTUD:20
+role	now	LAW:169,HISTORY:82,POLISCI:38,EDUC:35,ECON:34
+role and	now	LAW:8,INTNLREL:2,POLISCI:2
+role as	now	INTNLREL:3
+role can	now	LAW:2
+role did	now	HISTORY:1
+role do	now	OB:2,PSYCH:2
+role does	now	ENGLISH:1
+role in	now	LAW:28,HISTORY:10,ARTHIST:9,AMSTUD:7,CSRE:6
+role it	all	PHIL:21
+role morality	now	HISTORY:2
+role of	now	LAW:104,HISTORY:40,POLISCI:22,ECON:19,SOC:18
+role play	now	JAPANLNG:6,LAW:2,STRAMGT:2,EDUC:1,OB:1
+role played	now	HISTORY:7
+role playing	now	GSBGEN:2,LAW:1,STRAMGT:1
+role plays	now	LAW:4,GSBGEN:3,OB:2,STRAMGT:2
+role that	now	LAW:10,CEE:5,RELIGST:3
+role the	now	LAW:2
+roleplay	now	LAW:2
+roles	now	LAW:26,HISTORY:20,FEMGEN:12,EDUC:11,TAPS:9
+roles actresses	now	FRENCH:2
+roles and	now	FEMGEN:4,BIOS:2,EDUC:2,PUBLPOL:2,HISTORY:1
+roles as	now	EDUC:1
+roles for	now	ARTHIST:2
+roles goddesses	now	HISTORY:2,RELIGST:2
+roles in	now	LAW:5,EDUC:4,CSRE:2,HISTORY:2,GSBGEN:1
+roles of	now	HISTORY:11,LAW:11,FEMGEN:7,ECON:4,POLISCI:3
+roles once	all	ANTHRO:22
+roles played	all	ANTHRO:25
+roles relations	now	HISTORY:2
+roles that	now	LAW:2
+roles to	now	MED:2
+rolling	now	LAW:16,SOC:3
+rolling basis	now	LAW:16,SOC:3
+roman	now	CLASSICS:61,ARCHLGY:16,HISTORY:16,ARTHIST:11,RELIGST:9
+roman and	now	CLASSICS:4
+roman antiquity	now	CLASSICS:5,CSRE:4,ARCHLGY:1
+roman art	now	CLASSICS:3
+roman citizens	now	HISTORY:4
+roman empire	now	CLASSICS:6,ARCHLGY:5,HISTORY:2
+roman gynecological	now	RELIGST:2
+roman history	now	CLASSICS:4,HISTORY:1
+roman literature	now	CLASSICS:3
+roman slavery	now	CLASSICS:5
+roman society	now	ARCHLGY:2,CLASSICS:2
+roman world	now	CLASSICS:9,ARCHLGY:4
+romanc	now	FRENCH:2
+romance	now	ENGLISH:11,FEMGEN:6,FRENCH:4,OSPFLOR:4,RELIGST:4
+romance language	now	SPANLANG:3,FRENLANG:2,OSPFLOR:2
+romance novels	now	RELIGST:3
+romances	now	FRENCH:2
+romanian	all	SPECLANG:109
+romanian first	all	SPECLANG:39
+romanian second	all	SPECLANG:32
+romanian third	all	SPECLANG:29
+romano	now	LAW:3
+romans	now	CLASSICS:5
+romantic	now	ENGLISH:9,HISTORY:7,MUSIC:7,FRENCH:5,ARTHIST:3
+romantic allegories	now	ILAC:2
+romantic alternative	all	ARTHIST:20
+romantic family	now	PSYC:2
+romantic love	now	FRENCH:4,CHINA:2
+romantic period	now	MUSIC:2
+romanticism	now	FRENCH:4,ARTHIST:2,COMPLIT:2,ILAC:2
+romantics	now	ENGLISH:4
+rome	now	CLASSICS:31,HISTORY:12,ARCHLGY:9,ARTHIST:6,COMPLIT:5
+rome and	now	CLASSICS:5
+rome byzantium	all	ARTHIST:25
+rome from	now	HISTORY:4
+rome in	now	HISTORY:1
+rome to	now	HISTORY:2
+ronsard	now	FRENCH:3
+ronsard labe	now	FRENCH:2
+room	now	SURG:12,MED:9,RELIGST:6,LAW:5,REES:5
+room 260	now	GERMAN:2
+room acoustics	now	MUSIC:2
+room and	all	PEDS:20
+rooms	now	LAW:1
+root	now	HISTORY:8,LAW:7,AFRICAAM:5,COMPLIT:5,ENGLISH:5
+root locus	now	ENGR:2
+rooted	now	CSRE:6,AFRICAAM:4,EDUC:4,COMM:3,ANTHRO:2
+rooted in	now	CSRE:6,COMM:3,EDUC:3,DANCE:2,EARTHSYS:2
+roots	now	HISTORY:7,LAW:6,COMPLIT:5,ENGLISH:5,AFRICAAM:4
+roots and	now	AFRICAAM:1
+roots in	now	PHIL:2
+roots of	now	HISTORY:5,LAW:5,MUSIC:3,SLAVIC:3,CLASSICS:2
+roots organizations	all	ANTHRO:22
+rorty	now	COMPLIT:4
+ros	now	AA:4,HISTORY:4,CS:3,EE:3
+rosa	now	ILAC:1
+rosalia	all	ILAC:27
+rosalia de	all	ILAC:27
+rosalind	now	PHIL:2
+rosalind hursthouse	now	PHIL:2
+rose	now	HISTORY:6
+rosenzweig	now	JEWISHST:1
+roses	now	HISTORY:4
+roses the	now	HISTORY:2
+roses to	now	HISTORY:4
+rossby	now	ESS:2
+rossby waves	now	ESS:2
+rossellini	now	ITALIAN:2
+rossetti	now	ARTHIST:2,ENGLISH:2
+rossi	now	FRENCH:2
+rossi tonie	now	FRENCH:2
+roster	now	ENGLISH:3
+roster spot	now	ENGLISH:2
+rotating	now	MED:3,SURG:3,ESS:2,AA:1
+rotation	now	MED:18,PEDS:7,PSYC:6,SURG:6,RAD:5
+rotation and	now	CEE:3,EARTHSYS:2
+rotation students	now	PEDS:2
+rotation topics	now	GENE:3
+rotational	now	PHYSICS:2
+rotational motion	now	PHYSICS:2
+rotations	now	EMED:2,SURG:1
+rotations upon	all	SURG:24
+rotman	now	FINANCE:1
+rotman interactive	now	FINANCE:1
+rotor	now	AA:2
+rotor noise	now	AA:1
+rouge	now	HISTORY:2,INTNLREL:2,JEWISHST:2
+rouge in	now	HISTORY:2,INTNLREL:2,JEWISHST:2
+rough	now	LAW:1
+roughly	now	LAW:7,PHIL:6,ARTHIST:3,HISTORY:3,TAPS:2
+roughly equal	all	HISTORY:24
+roughly the	now	PHIL:4
+roughly three	now	LAW:3
+roughly two	now	LAW:1
+round	now	MED:21,LAW:16,SURG:7,PEDS:5,PSYC:5
+round of	now	LAW:1
+rounds	now	MED:19,LAW:15,SURG:6,PEDS:5,PSYC:3
+rounds and	now	MED:4,LAW:1
+rounds are	now	MED:2
+rounds is	now	LAW:1
+rounds special	now	LAW:4
+rounds these	all	LAW:24
+rounds with	now	MED:3
+rousseau	now	POLISCI:6,FRENCH:4,PHIL:4,ETHICSOC:2,HISTORY:1
+rousseau and	now	PHIL:2,POLISCI:2
+rousseau hume	all	HISTORY:24
+rousseau kierkegaard	all	PHIL:26
+rout	now	HISTORY:2,POLISCI:2,RELIGST:1
+route	now	HISTORY:4,POLISCI:3,PHIL:2,EE:1,RELIGST:1
+route to	now	PHIL:2
+route tools	now	EE:1
+routed	now	PEDS:1
+routed to	now	PEDS:1
+router	now	CS:1,EE:1
+routers	now	EE:1
+routes	now	HISTORY:2,POLISCI:2,RELIGST:1
+routes to	now	POLISCI:2
+routin	now	SOC:2
+routine	now	MUSIC:2,SOC:2
+routine for	now	MUSIC:2
+routinely	now	LAW:3
+routines	now	SOC:2
+routing	now	EE:5,MS&E:4,CS:3
+routing and	now	MS&E:2
+routing protocols	now	EE:2
+rowing	all	ATHLETIC:35
+royal	now	HISTORY:6,OSPOXFRD:2,CLASSICS:1
+royal society	now	HISTORY:2
+rozelle	now	ENERGY:2
+rozelle determination	now	ENERGY:2
+ru	now	SLAVIC:2
+rubber	now	CHEMENG:1
+rubber elasticity	all	CHEMENG:20
+ruben	all	ARTHIST:32,ILAC:25
+rubens	all	ARTHIST:32
+rubens to	all	ARTHIST:26
+rubric	now	LAW:2
+rufu	all	PHIL:20
+rufus	all	PHIL:20
+rugby	all	ATHLETIC:28
+ruin	now	HISTORY:5
+ruins	now	HISTORY:4
+ruins of	now	HISTORY:4
+rul	now	LAW:99,POLISCI:7,GSBGEN:6,MS&E:6,ECON:5
+rule	now	LAW:126,HISTORY:33,POLISCI:15,INTNLREL:11,INTLPOL:10
+rule 144a	all	LAW:32
+rule and	now	HISTORY:6,POLISCI:1
+rule for	now	LAW:1
+rule how	now	HISTORY:3
+rule in	now	HISTORY:3
+rule of	now	LAW:20,POLISCI:8,INTLPOL:6,HISTORY:5,INTNLREL:3
+rule students	now	LAW:3
+rule the	now	HISTORY:3
+rule until	all	HISTORY:23
+rule will	now	LAW:1
+ruled	now	HISTORY:6
+rulemaking	now	LAW:6
+rulemaking and	all	LAW:33
+ruler	now	HISTORY:7,ARTHIST:2
+rulers	now	HISTORY:7,ARTHIST:2
+rulers borrowed	now	HISTORY:2
+rules	now	LAW:99,POLISCI:7,GSBGEN:6,MS&E:6,ECON:5
+rules after	now	LAW:3
+rules and	now	LAW:25,ECON:2,PUBLPOL:2
+rules are	now	LAW:3
+rules constrain	now	LAW:1
+rules described	now	LAW:30
+rules for	now	LAW:7,SPANLANG:3,PHIL:2,PHYSICS:2
+rules governing	now	LAW:3
+rules in	now	LAW:1
+rules of	now	LAW:12,EDUC:1
+rules on	all	POLISCI:27
+rules regarding	now	LAW:2
+rules regulating	now	LAW:1
+rules that	now	LAW:7
+rules the	now	LAW:2
+rules these	now	RELIGST:2
+rules this	now	LAW:2
+rules thus	now	LAW:3
+rulfo	now	ILAC:2
+rulfo ramos	now	ILAC:2
+ruling	now	LAW:5,HISTORY:3
+ruling elite	now	HISTORY:2
+rumi	now	COMPLIT:5
+rumi prerequisite	all	AMELANG:39
+run	now	LAW:45,CS:7,ECON:6,EE:5,POLISCI:4
+run and	now	SOC:2
+run as	now	LAW:3
+run economic	now	ECON:3,MGTECON:1
+run through	all	LAW:51
+run to	all	LAW:21
+runner	now	PHIL:1
+runner scott	now	PHIL:1
+running	now	CS:3,LAW:3,POLISCI:3,ME:1,PUBLPOL:1
+running across	all	TAPS:20
+running for	all	PUBLPOL:20
+runoff	now	CEE:3
+runoff and	now	CEE:2
+runs	now	LAW:34,STATS:2,CME:1
+runs for	now	STATS:2,CME:1
+runs through	now	LAW:33
+runtime	now	CS:4
+runtime environments	now	CS:2
+ruptur	all	ARTHIST:20
+rupture	now	ARTHIST:3
+ruptures	all	ARTHIST:20
+ruptures in	all	ARTHIST:20
+rural	now	HISTORY:10,LAW:6,ARTHIST:3,CSRE:3,URBANST:3
+rural across	now	LAW:1
+rural and	now	HISTORY:7,CEE:2
+rural hinterlands	now	HISTORY:2
+rural society	now	SOC:2
+rural the	all	ANTHRO:22
+rus	now	SLAVIC:2
+rus and	now	SLAVIC:2
+rush	now	AMSTUD:3,HISTORY:2
+russell	now	PHIL:4
+russell wittgenstein	now	PHIL:4
+russia	now	SLAVIC:31,HISTORY:21,REES:15,POLISCI:6,LAW:4
+russia and	now	SLAVIC:15,HISTORY:10,REES:8,POLISCI:3
+russia as	now	SLAVIC:5
+russia ca	now	HISTORY:3
+russia in	now	SLAVIC:3,HISTORY:1,REES:1
+russia korea	now	HISTORY:2
+russia prerequisite	all	SLAVLANG:39
+russian	now	SLAVIC:65,REES:24,HISTORY:14,POLISCI:4,ARTHIST:3
+russian and	now	SLAVIC:8
+russian at	all	SLAVLANG:20
+russian committee	all	HISTORY:20
+russian conversation	all	SLAVLANG:53
+russian culture	all	SLAVLANG:51
+russian east	now	REES:4
+russian empire	now	SLAVIC:7,HISTORY:2
+russian first	all	SLAVLANG:73
+russian for	all	SLAVLANG:49
+russian grammar	all	SLAVLANG:49
+russian history	now	HISTORY:2
+russian is	now	SLAVIC:7
+russian language	now	SLAVIC:2
+russian life	all	SLAVLANG:41
+russian literary	now	SLAVIC:2
+russian literature	now	SLAVIC:9
+russian majors	now	SLAVIC:2
+russian novel	now	SLAVIC:4
+russian orthodox	now	HISTORY:2
+russian part	all	SLAVLANG:20
+russian poetry	now	SLAVIC:6
+russian polish	now	SLAVIC:4,JEWISHST:2
+russian prerequisite	now	SLAVIC:3
+russian radicals	now	HISTORY:2
+russian realism	now	SLAVIC:4
+russian revolution	now	HISTORY:2,REES:1
+russian second	all	SLAVLANG:73
+russian societies	now	SLAVIC:4
+russian state	now	HISTORY:2
+russian third	all	SLAVLANG:73
+russian through	all	SLAVLANG:34
+russian ukrainian	now	SLAVIC:4,REES:3
+russian versification	now	SLAVIC:2
+russian view	all	SLAVLANG:41
+russian women	now	HISTORY:2
+russian writers	now	SLAVIC:3
+russians	now	HISTORY:1
+russo	now	HISTORY:6
+rust	now	CS:3
+rwanda	now	INTNLREL:6,HISTORY:3,INTLPOL:2,JEWISHST:2,LAW:2
+rwanda and	now	LAW:2,ANTHRO:1
+rwanda kosovo	now	INTNLREL:4,HISTORY:3,JEWISHST:2

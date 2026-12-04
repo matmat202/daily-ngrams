@@ -1,6 +1,6 @@
 import {
   parseTerms, parseTable, lookup, rates, change, fmtChange, searchUrl, peak, niceTicks, fmtRate, yearLabels,
-  encodeState, decodeState, decodeGroup, menu, fitLabels,
+  encodeState, decodeState, decodeGroup, menu, fitLabels, shardOf, parseWhere, whereFor,
 } from './course-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -25,6 +25,8 @@ const LOADED = new Map(); // group file -> table, fetched once
 let current = [];         // [{term, slot, counts, rates}]; counts null when under the floor
 let lastTerms = [];
 let unpin = () => {};
+const WHERE = new Map();  // shard -> Promise of Map term -> {span, depts}, fetched once
+let whereSeq = 0;
 
 const el = (tag, attrs = {}, text) => {
   const n = document.createElementNS(SVGNS, tag);
@@ -53,6 +55,7 @@ function show(terms, { push = true, refused = [] } = {}) {
     return { term, slot, counts: cs, rates: cs ? rates(cs, TOTALS) : TOTALS.map(() => null) };
   });
   draw();
+  drawWhere();
   if (!terms.length) { setStatus('Type a word to chart it.'); return; }
   const rare = current.filter((s) => !s.counts).map((s) => `“${s.term}”`);
   const floor = GROUP ? META.groupMin : META.minDocs;
@@ -190,6 +193,56 @@ function draw() {
   unpin = () => { pinned = -1; focus(-1); };
 
   drawTable();
+}
+
+/* Under the chart, the departments that use each term most, each a button that narrows
+ * the chart to it. Shards are fetched on first need; a later call supersedes an earlier
+ * one still waiting, so a fast typist never sees the previous words' departments. */
+function loadShard(s) {
+  if (!WHERE.has(s)) {
+    WHERE.set(s, fetch(`data/w/${s}.tsv`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then((t) => parseWhere(t).map)
+      .catch((e) => { WHERE.delete(s); throw e; }));
+  }
+  return WHERE.get(s);
+}
+async function drawWhere() {
+  const box = $('whereBox');
+  const seq = ++whereSeq;
+  const shown = current.filter((s) => s.counts);
+  if (!shown.length || GROUP?.kind === 'dept' || !META.groups?.length) { box.replaceChildren(); return; }
+  let maps;
+  try { maps = await Promise.all(shown.map((s) => loadShard(shardOf(s.term)))); }
+  catch (e) { if (seq === whereSeq) box.replaceChildren(); return; }
+  if (seq !== whereSeq) return;
+  const rows = [];
+  shown.forEach((s, i) => {
+    const entry = maps[i].get(s.term);
+    const ds = whereFor(entry, META.groups, GROUP);
+    if (!ds.length) return;
+    const p = document.createElement('p');
+    const sw = document.createElement('span');
+    sw.className = 'sw'; sw.style.background = COLORS[s.slot];
+    const b = document.createElement('b');
+    b.textContent = s.term;
+    p.append(sw, b, ` · ${entry.span === 'now' ? YEARS.at(-1) : `all ${YEARS.length} years`}: `);
+    for (const d of ds) {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.dataset.g = d.id;
+      btn.title = `Chart ${d.g.label} only`;
+      btn.textContent = `${d.id} ${num(d.n)}`;
+      btn.addEventListener('click', () => pick(d.g));
+      p.append(btn, ' ');
+    }
+    rows.push(p);
+  });
+  if (!rows.length) { box.replaceChildren(); return; }
+  const h = document.createElement('h3');
+  h.textContent = `Where ${shown.length > 1 ? 'they are' : 'it is'} used most${GROUP ? ` in ${GROUP.label}` : ''}`;
+  const note = document.createElement('p');
+  note.className = 'wnote';
+  note.textContent = `Courses using the word in each department; departments that used it fewer than ${META.groupMin} times in all years are left out. Tap one to chart it alone.`;
+  box.replaceChildren(h, ...rows, note);
 }
 
 function drawTable() {
