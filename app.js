@@ -1,7 +1,7 @@
 import {
   BINS, parseTerms, countUrl, archiveUrl, rates, niceTicks,
   fmtRate, encodeState, decodeState, decodeDropped, mapLimit, yearBins, yearRates,
-  isWeb, scaled, webCounts, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
+  isWeb, scaled, webCounts, ocrNoisy, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
   ignoredByIndex, plotted, relative, PEAK_TICKS, decodeScale,
   decodeFrom, windowStart, yearStep, windowMax,
 } from './ngram-logic.js';
@@ -196,6 +196,8 @@ async function show(terms, { push = true, quiet = false, dropped = [] } = {}) {
     if (ignored.length) notes.push(`${ignored.join(', ')}: too common to count. The archive's search skips such words and matches every article, so ${ignored.length > 1 ? 'they are' : 'it is'} not drawn.`);
     if (none.length) notes.push(`${none.join(', ')}: not found in any article.`);
     else if (phrases.length) notes.push(`${phrases.join(', ')}: phrases stop at 2014. The web site's search can't match a phrase, only its words.`);
+    const noisy = current.filter((s) => ocrNoisy(s.term) && s.counts.some((c) => c)).map((s) => `“${s.term}”`);
+    if (noisy.length) notes.push(`${noisy.join(', ')}: a two-letter word also matches scraps of misread scan text (in the scans “ai” is mostly “at”), so the line before 2015 overcounts, most of all in 2000–04.`);
     if (dropped.length) notes.push(`Four words at a time: left out ${dropped.map((t) => `“${t}”`).join(', ')}.`);
     setStatus(notes.join(' '));
   }

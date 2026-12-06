@@ -130,6 +130,12 @@ eq('archive link carries the dates', [au.searchParams.get('start_date'), au.sear
   ok('one word counts on the web', L.webCounts('war'));
   ok('a phrase does not', !L.webCounts('big game'));
   ok('a hyphenated word does not', !L.webCounts('co-ed'));
+  ok('a two-letter word is flagged as OCR-noisy', L.ocrNoisy('ai') && L.ocrNoisy('tv') && L.ocrNoisy('il'));
+  ok('a one-letter word too', L.ocrNoisy('x'));
+  eq('three letters, a phrase of short words, a hyphen, nothing: not flagged',
+    ['gpt', 'ai ml', 'a-i', '', null, undefined, 0].map(L.ocrNoisy), [false, false, false, false, false, false, false]);
+  ok('length counts characters, not UTF-16 units', L.ocrNoisy('𝔞𝔦') && !L.ocrNoisy('éaé'));
+  eq('what a user types reaches the check cleaned', [L.cleanTerm('AI'), L.ocrNoisy(L.cleanTerm(' AI '))], ['ai', true]);
   const r = new URL(L.archiveUrl('war', w));
   eq('web reading link is the site search', r.origin + r.pathname + r.search, 'https://stanforddaily.com/?s=war');
   const bs = [L.BINS[0], WEB[0], WEB[1]];

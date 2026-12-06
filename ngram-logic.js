@@ -155,6 +155,13 @@ export function countUrl(term, bin) {
  * rather than a wrong one. Single words track the scans within 1.1-1.5x. */
 export const webCounts = (term) => term == null || !/[ -]/.test(term);
 
+/* Two-letter words also match scraps of misread scan text: in the scans "ai" is mostly
+ * "at" ("ai the Pac-10s", "ai-large"), and the 2000-04 scans are the worst, where "ai" ran
+ * 7x and "il" 4x their neighbouring periods (measured 2026-12-06). The page says so rather
+ * than drawing an "AI" boom in 2000. (A phrase is never this short.) */
+export const OCR_SHORT = 2;
+export const ocrNoisy = (term) => typeof term === 'string' && term !== '' && [...term].length <= OCR_SHORT;
+
 const shiftDay = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 86400000).toISOString().slice(0, 10);
 /* after/before are both strict, so one second before the first day to midnight after the
  * last: adjacent bins then share no second and drop none. */
