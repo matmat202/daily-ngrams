@@ -1,7 +1,7 @@
 import {
   BINS, parseTerms, countUrl, archiveUrl, rates, niceTicks,
   fmtRate, encodeState, decodeState, decodeDropped, mapLimit, yearBins, yearRates,
-  isWeb, scaled, webCounts, ocrNoisy, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels,
+  isWeb, scaled, webCounts, ocrNoisy, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels, ocrNote, isNoisyBin, noiseRatio,
   ignoredByIndex, plotted, relative, PEAK_TICKS, decodeScale,
   decodeFrom, windowStart, yearStep, windowMax,
 } from './ngram-logic.js';
@@ -22,6 +22,7 @@ const measureLabel = (t) => {
 };
 
 let DATA = null;           // site/data/presets.json
+let NOISE = null;          // site/data/ocr-noise.json; null = never measured, not 'clean'
 // The run being drawn. Starts as the baked one; extendTail() moves its last bin to today.
 let bins = BINS, totals = null, yearTotals = null;
 const cache = new Map();   // term -> counts[]
@@ -196,8 +197,9 @@ async function show(terms, { push = true, quiet = false, dropped = [] } = {}) {
     if (ignored.length) notes.push(`${ignored.join(', ')}: too common to count. The archive's search skips such words and matches every article, so ${ignored.length > 1 ? 'they are' : 'it is'} not drawn.`);
     if (none.length) notes.push(`${none.join(', ')}: not found in any article.`);
     else if (phrases.length) notes.push(`${phrases.join(', ')}: phrases stop at 2014. The web site's search can't match a phrase, only its words.`);
-    const noisy = current.filter((s) => ocrNoisy(s.term) && s.counts.some((c) => c)).map((s) => `“${s.term}”`);
-    if (noisy.length) notes.push(`${noisy.join(', ')}: a two-letter word also matches scraps of misread scan text (in the scans “ai” is mostly “at”), so the line before 2015 overcounts, most of all in 2000–04.`);
+    const noisy = current.filter((s) => ocrNoisy(s.term) && s.counts.some((c) => c)).map((s) => s.term);
+    const note = ocrNote(noisy, NOISE, bins);
+    if (note) notes.push(note);
     if (dropped.length) notes.push(`Four words at a time: left out ${dropped.map((t) => `“${t}”`).join(', ')}.`);
     setStatus(notes.join(' '));
   }
@@ -319,6 +321,12 @@ function draw() {
     const upTo = i === bins.length - 1 && web ? `, to ${dayLabel(b.end)}` : '';
     tip.innerHTML = `<h3>${b.y0}–${b.y1}${web ? ' · web' : ''}</h3><table></table><div class="links"></div>` +
       `<div class="per" style="font-size:11px;color:var(--ink-3);margin-top:4px">${totals[i].toLocaleString('en-US')} ${web ? 'posts on stanforddaily.com' : 'articles'} that period${upTo}</div>` +
+      /* A property of the period, not of the search, so it shows on any hover of a bin the
+       * index marks -- a misread scan undercounts ordinary words too, not just short ones.
+       * isNoisyBin() is false for web bins and for anything unmeasured. */
+      (isNoisyBin(NOISE, b)
+        ? `<div class="noise" style="font-size:11px;color:var(--ink-3);margin-top:2px">⚠ these scans are rough: ${Math.round(noiseRatio(NOISE, b))}× the median period for misread words</div>`
+        : '') +
       `<div class="years">${pinned === i ? '' : 'Click to see each year.'}</div>`;
     const tb = tip.querySelector('table');
     const links = tip.querySelector('.links');
@@ -381,6 +389,9 @@ function drawTable() {
 async function main() {
   try {
     DATA = await (await fetch('data/presets.json')).json();
+    /* Fails soft on purpose: without it ocrNote() falls back to the plain warning, which is
+     * still true. A broken fetch must never read as "these scans are clean". */
+    try { NOISE = await (await fetch('data/ocr-noise.json')).json(); } catch { NOISE = null; }
   } catch (e) {
     setStatus('Could not load the chart data. Try reloading.', true);
     return;

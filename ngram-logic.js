@@ -162,6 +162,72 @@ export const webCounts = (term) => term == null || !/[ -]/.test(term);
 export const OCR_SHORT = 2;
 export const ocrNoisy = (term) => typeof term === 'string' && term !== '' && [...term].length <= OCR_SHORT;
 
+/* HOW NOISY EACH PERIOD'S SCANS ACTUALLY ARE. ocrNoisy above says a two-letter word is
+ * suspect everywhere; that is true but blunt, and the sentence it drove named 2000-04 off
+ * three hand-picked words. data/ocr-noise.json measures it: four tokens that are not
+ * English words and not plausible abbreviations (tbe, thc, tlie, iu -- misreads of "the"
+ * and "in") counted per 10k articles in each print bin, by scrape_ocr_noise.py. The
+ * generator holds the token list and the threshold, so a re-scrape cannot be hand-edited
+ * away. It excludes "ai" and "il" on purpose: the index exists to discount those two, and
+ * building it from them would make the warning evidence for itself.
+ *
+ * A bin is noisy at NOISY_AT x the median bin (the file carries both). On the 2026-12-07
+ * measurement that is 1892-94 (1533/10k), 1895-99 (655) and 2000-04 (856) against a median
+ * of 170 -- and the 1890s pair is the part the old hardcoded sentence never mentioned. */
+const binKey = (b) => (b && b.y0 != null && b.y1 != null ? `${b.y0}-${b.y1}` : null);
+
+/* The measured rate for one bin, or null when the file is absent, the bin is a web bin, or
+ * this bin was never measured. Null means "not known", never "clean". */
+export function noiseAt(noise, bin) {
+  if (!noise || !noise.bins || !bin || isWeb(bin)) return null;
+  const row = noise.bins[binKey(bin)];
+  const v = row && row.per10k;
+  return typeof v === 'number' && Number.isFinite(v) ? v : null;
+}
+
+/* The bin's rate as a multiple of the median bin. Null when either side is unknown or the
+ * median is not a usable denominator. */
+export function noiseRatio(noise, bin) {
+  const v = noiseAt(noise, bin);
+  const med = noise && noise.median_per10k;
+  if (v == null || typeof med !== 'number' || !(med > 0)) return null;
+  return v / med;
+}
+
+export function isNoisyBin(noise, bin) {
+  const r = noiseRatio(noise, bin);
+  const at = noise && noise.noisy_at;
+  if (r == null || typeof at !== 'number' || !(at > 0)) return false;
+  return r >= at;
+}
+
+/* Every measured bin at or above the threshold, in the order given. */
+export const noisyBins = (noise, bins) => (bins || []).filter((b) => isNoisyBin(noise, b));
+
+/* "1892–94, 1895–99 and 2000–04" — an Oxford-less list the note reads inline. */
+export function joinLabels(labels) {
+  const l = (labels || []).filter(Boolean);
+  if (!l.length) return '';
+  if (l.length === 1) return l[0];
+  return `${l.slice(0, -1).join(', ')} and ${l[l.length - 1]}`;
+}
+
+/* The sentence the page shows when a two-letter term is drawn. Falls back to the plain
+ * warning when the measurement is missing, rather than claiming a clean archive. */
+export function ocrNote(terms, noise, bins) {
+  const named = (terms || []).filter(Boolean);
+  if (!named.length) return null;
+  const lead = `${named.map((t) => `“${t}”`).join(', ')}: a two-letter word also `
+    + 'matches scraps of misread scan text (in the scans “ai” is mostly “at”), '
+    + 'so the line before 2015 overcounts';
+  const bad = noisyBins(noise, bins);
+  if (!bad.length) return `${lead}.`;
+  const at = bad.map((b) => binLabel(b));
+  return `${lead}, worst in ${joinLabels(at)}, whose scans run `
+    + `${bad.map((b) => `${Math.round(noiseRatio(noise, b))}×`).join('/')} `
+    + 'the median period for misread words.';
+}
+
 const shiftDay = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 86400000).toISOString().slice(0, 10);
 /* after/before are both strict, so one second before the first day to midnight after the
  * last: adjacent bins then share no second and drop none. */

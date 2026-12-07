@@ -547,5 +547,95 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
     [1990, 'peak', ['a b']]);
 }
 
+// --- OCR noise index ------------------------------------------------------------------
+// The shipped file, read the way the page reads it. These assertions are about DATA, so
+// they pin the measured boundaries rather than restating the constants: a test whose input
+// is the constant moves with a mutant that changes the constant.
+{
+  const NOISE = JSON.parse(readFileSync(new URL('./data/ocr-noise.json', import.meta.url)));
+  const P = L.BINS.filter((b) => !L.isWeb(b));
+  const at = (y0) => P.find((b) => b.y0 === y0);
+
+  eq('the index measures every scanned bin', Object.keys(NOISE.bins).length, 25);
+  eq('the index covers exactly the page’s print bins',
+    P.every((b) => NOISE.bins[`${b.y0}-${b.y1}`] != null), true);
+  eq('the index is built from the four pure non-words', NOISE.tokens, ['tbe', 'thc', 'tlie', 'iu']);
+  // Load-bearing: the whole point of the index is to discount "ai"/"il", so it must not be
+  // built out of them. If a later pass adds them back, this reds.
+  eq('the index excludes the terms it exists to discount',
+    ['ai', 'il'].every((t) => !NOISE.tokens.includes(t) && NOISE.excluded[t]), true);
+  eq('the contaminated tokens stay excluded with a reason',
+    ['aud', 'bv'].every((t) => !NOISE.tokens.includes(t) && /contaminated/.test(NOISE.excluded[t])), true);
+  eq('every bin divides by a real denominator',
+    Object.values(NOISE.bins).every((r) => r.total > 0 && r.hits >= 0), true);
+  eq('per10k is hits/total, recomputed not trusted',
+    Object.values(NOISE.bins).every((r) => Math.abs(r.per10k - (r.hits / r.total) * 10000) < 0.1), true);
+
+  // noiseAt: null means "not known", never "clean".
+  eq('noiseAt reads a measured bin', L.noiseAt(NOISE, at(2000)) > 800, true);
+  // The shipped file has no web rows, so absence alone would return null and the isWeb
+  // guard would never be exercised. Hand it a file that DOES carry a web bin: only the
+  // guard can reject this one.
+  const WEBBIN = L.BINS.find(L.isWeb);
+  const WITHWEB = { ...NOISE, bins: { ...NOISE.bins, [`${WEBBIN.y0}-${WEBBIN.y1}`]: { total: 10, hits: 9, per10k: 9000 } } };
+  eq('noiseAt is null for a web bin even when the file carries one',
+    [L.noiseAt(NOISE, WEBBIN), L.noiseAt(WITHWEB, WEBBIN)], [null, null]);
+  eq('a web bin is never noisy even when the file carries a huge rate',
+    [L.isNoisyBin(WITHWEB, WEBBIN), L.noisyBins(WITHWEB, L.BINS).map(L.binLabel).includes(L.binLabel(WEBBIN))],
+    [false, false]);
+  eq('noiseAt is null with no file, no bins key, unknown bin, junk bin',
+    [L.noiseAt(null, at(2000)), L.noiseAt({}, at(2000)),
+     L.noiseAt(NOISE, { y0: 1700, y1: 1704, src: 'print' }), L.noiseAt(NOISE, null)],
+    [null, null, null, null]);
+
+  // noiseRatio needs BOTH sides; each guard gets an input only it rejects.
+  eq('noiseRatio is null when the median is missing or unusable',
+    [L.noiseRatio({ bins: NOISE.bins }, at(2000)),
+     L.noiseRatio({ bins: NOISE.bins, median_per10k: 0 }, at(2000))], [null, null]);
+  eq('noiseRatio is the bin over the median',
+    Math.abs(L.noiseRatio(NOISE, at(2000)) - NOISE.bins['2000-2004'].per10k / NOISE.median_per10k) < 1e-9, true);
+
+  // The threshold is a >=, and a boundary test must not be written in terms of noisy_at or
+  // it moves with the mutant. Synthetic file, literal numbers: 3x of 100 is exactly 300.
+  const SYN = { median_per10k: 100, noisy_at: 3, bins: {
+    '1900-1904': { total: 10, hits: 1, per10k: 299.9 },
+    '1905-1909': { total: 10, hits: 1, per10k: 300 },
+    '1910-1914': { total: 10, hits: 1, per10k: 300.1 } } };
+  eq('the threshold is inclusive: 299.9 out, 300 in, 300.1 in',
+    [at(1900), at(1905), at(1910)].map((b) => L.isNoisyBin(SYN, b)), [false, true, true]);
+  eq('isNoisyBin is false when unmeasured or the threshold is unusable',
+    [L.isNoisyBin(NOISE, L.BINS.find(L.isWeb)), L.isNoisyBin(null, at(2000)),
+     L.isNoisyBin({ ...NOISE, noisy_at: 0 }, at(2000))], [false, false, false]);
+
+  // Against the live measurement: three bins clear 3x, and the 1890s pair is the part the
+  // old hardcoded sentence never named.
+  eq('the measured noisy bins are the 1890s pair and 2000-04',
+    L.noisyBins(NOISE, P).map(L.binLabel), ['1892–94', '1895–99', '2000–04']);
+  eq('the quietest periods are not flagged',
+    [1985, 1990, 2010].map((y) => L.isNoisyBin(NOISE, at(y))), [false, false, false]);
+  eq('noisyBins over no bins / no file is empty', [L.noisyBins(NOISE, []), L.noisyBins(null, P)], [[], []]);
+
+  // joinLabels with THREE items, and checked in a second order: a two-element list cannot
+  // tell "all but the last, then and" from a reversed or sliced variant.
+  eq('joinLabels: 1, 2, 3 items', [L.joinLabels(['a']), L.joinLabels(['a', 'b']), L.joinLabels(['a', 'b', 'c'])],
+    ['a', 'a and b', 'a, b and c']);
+  eq('joinLabels keeps the given order', L.joinLabels(['c', 'b', 'a']), 'c, b and a');
+  eq('joinLabels: empty and holes', [L.joinLabels([]), L.joinLabels(null), L.joinLabels([null, 'a'])], ['', '', 'a']);
+
+  // ocrNote
+  const note = L.ocrNote(['ai'], NOISE, P);
+  eq('the note names the measured bins, not a hardcoded period',
+    /1892–94, 1895–99 and 2000–04/.test(note), true);
+  eq('the note gives each bin its own multiple', /9×\/4×\/5×/.test(note), true);
+  eq('the note still quotes the term it is about', /“ai”/.test(note), true);
+  eq('two terms are both named', /“ai”, “il”/.test(L.ocrNote(['ai', 'il'], NOISE, P)), true);
+  // Fails soft: a missing index must degrade to the plain warning, never to silence and
+  // never to a claim that the scans are clean.
+  const bare = L.ocrNote(['ai'], null, P);
+  eq('with no index the note still warns', /two-letter word also matches/.test(bare), true);
+  eq('with no index the note claims nothing about which bins', /worst in|median period/.test(bare), false);
+  eq('no terms, no note', [L.ocrNote([], NOISE, P), L.ocrNote(null, NOISE, P)], [null, null]);
+}
+
 console.log(`${fail ? 'FAILED' : 'ok'}: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
