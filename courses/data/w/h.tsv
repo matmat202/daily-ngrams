@@ -1,13 +1,13 @@
-h	now	LAW:44,ENGLISH:6,MED:6,PEDS:4,FEMGEN:3
+h	now	LAW:44,ENGLISH:6,MED:6,PEDS:4,FEMGEN:3,COMPLIT:2,GSBGEN:1
 h d	now	ENGLISH:3,FEMGEN:3
 h lawrence	all	ENGLISH:20
 h p	now	LAW:43
 h s	now	LAW:1
 h3658	all	SURG:21
-ha	now	LAW:160,HISTORY:105,ENGLISH:82,POLISCI:48,FEMGEN:46
-haa	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13
-haas	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13
-haas center	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13
+ha	now	LAW:160,HISTORY:105,ENGLISH:82,POLISCI:48,FEMGEN:46,CSRE:40,CS:36,EDUC:26,MED:23,OSPFLOR:19,CEE:17,EARTHSYS:14,PSYC:14,PWR:14,OSPOXFRD:13,GSBGEN:12,OSPPARIS:10,STRAMGT:10,AA:9,ME:7,OSPBER:7,BIOS:6,EE:6,OIT:6,ENERGY:5,FINANCE:4,MGTECON:4,GEOPHYS:3,RAD:3,SURG:3,ESS:2
+haa	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13,LAW:10,AFRICAAM:8,COMM:8,PEDS:8,PSYCH:8,CHPR:5,ENERGY:5,PWR:4,CEE:3,ENGR:3,ESS:3,ME:2,MS&E:2
+haas	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13,LAW:10,AFRICAAM:8,COMM:8,PEDS:8,PSYCH:8,CHPR:5,ENERGY:5,PWR:4,CEE:3,ENGR:3,ESS:3,ME:2,MS&E:2
+haas center	now	EDUC:24,EARTHSYS:20,URBANST:18,CSRE:17,MED:13,LAW:10,AFRICAAM:8,COMM:8,PEDS:8,PSYCH:7,CHPR:5,ENERGY:5,PWR:4,CEE:3,ENGR:3,ESS:3,ME:2,MS&E:2
 haas stanford	now	COMM:2
 habea	now	LAW:8
 habeas	now	LAW:8
@@ -25,7 +25,7 @@ habits	now	LAW:8,PSYC:3,PWR:1
 habits of	now	LAW:4
 habsburg	now	HISTORY:6
 hacking	now	CS:3
-had	now	HISTORY:22,LAW:16,ARTHIST:12,ENGLISH:12,CLASSICS:8
+had	now	HISTORY:22,LAW:16,ARTHIST:12,ENGLISH:12,CLASSICS:8,SLAVIC:7,EDUC:6,CS:3,GSBGEN:3,FINANCE:2,PSYC:2
 had a	now	HISTORY:3,TAPS:2,LAW:1,POLISCI:1
 had extensive	now	GSBGEN:2
 had her	all	TAPS:26
@@ -40,10 +40,10 @@ haiti	now	HISTORY:5,AFRICAAM:4,LAW:2
 haitian	now	HISTORY:9,AFRICAAM:5,DANCE:2
 haitian revolution	now	HISTORY:4
 haitian revolutions	now	HISTORY:4
-half	now	HISTORY:18,LAW:12,ENGLISH:10,MED:8,AMSTUD:5
+half	now	HISTORY:18,LAW:12,ENGLISH:10,MED:8,AMSTUD:5,POLISCI:5,PUBLPOL:5,EMED:4,INDE:4,BIOE:3,CS:3,EDUC:3,ACCT:2,ME:2,MGTECON:2,OIT:2,PEDS:2
 half century	now	HISTORY:4,LAW:4
 half day	now	INDE:4,MED:3
-half of	now	HISTORY:11,ENGLISH:7,LAW:6,SLAVIC:5,CSRE:4
+half of	now	HISTORY:11,ENGLISH:7,LAW:6,SLAVIC:5,CSRE:4,ECON:4,CS:3,MED:3,ACCT:2,BIOE:2,EDUC:2,ME:2,MGTECON:2,OIT:2
 half the	now	EMED:4,PUBLPOL:4,LAW:1
 hall	now	FEMGEN:3,LAW:3,MUSIC:2,PHYSICS:2,TAPS:2
 hamburg	now	LAW:8
@@ -57,7 +57,7 @@ hamiltonian systems	now	MATH:2
 hamlet	now	ENGLISH:3
 han	now	GERMAN:7,RELIGST:2,HISTORY:1
 han dynasty	now	RELIGST:2
-hand	now	CS:44,BIOS:32,LAW:31,ARTSTUDI:27,ENGLISH:24
+hand	now	CS:44,BIOS:32,LAW:31,ARTSTUDI:27,ENGLISH:24,HISTORY:22,EE:20,LINGUIST:19,MUSIC:19,EARTHSYS:17,ME:17,BIOE:16,CEE:15,EDUC:12,MED:11,SURG:9,OIT:8,GENE:7,PSYC:7,ESS:5,FINANCE:4,OSPFLOR:4,STRAMGT:4,ENERGY:3,GEOPHYS:3,MGTECON:3,MKTG:3,OSPBER:3,OSPPARIS:2,PWR:2
 hand and	now	ARTHIST:2,TAPS:2,LAW:1
 hand encounters	now	ARTHIST:3
 hand on	now	ARTSTUDI:2
@@ -87,8 +87,8 @@ handling and	now	ME:1
 handling but	now	LAW:3
 handling syntactic	all	LINGUIST:20
 handling while	now	LAW:3
-hands	now	CS:43,BIOS:32,LAW:26,ARTSTUDI:21,EE:20
-hands on	now	CS:42,BIOS:32,LAW:23,ARTSTUDI:21,EE:20
+hands	now	CS:43,BIOS:32,LAW:26,ARTSTUDI:21,EE:20,LINGUIST:19,EARTHSYS:17,BIOE:16,HISTORY:16,ME:15,MUSIC:15,AA:14,ANTHRO:14,EDUC:12,MED:11,OIT:7,GENE:6,ESS:5,PEDS:5,RAD:4,STRAMGT:4,ENERGY:3,MKTG:3,OB:2,OSPPARIS:2,ACCT:1,OSPFLOR:1
+hands on	now	CS:42,BIOS:32,LAW:23,ARTSTUDI:21,EE:20,LINGUIST:19,EARTHSYS:17,BIOE:16,ME:15,MUSIC:15,AA:14,ANTHRO:14,HISTORY:13,EDUC:12,MED:11,OIT:7,GENE:6,ESS:5,PEDS:5,RAD:4,STRAMGT:4,ENERGY:3,MKTG:3,OB:2,OSPPARIS:2,ACCT:1,OSPFLOR:1
 hangul	now	HISTORY:2
 hangul and	now	HISTORY:2
 hannah	now	GERMAN:9,POLISCI:9,COMPLIT:5,FRENCH:4,HISTORY:4
@@ -100,7 +100,7 @@ hantavirus	now	EARTHSYS:2
 hantavirus plague	now	EARTHSYS:2
 hanyu	now	CHINLANG:5
 hanyu pinyin	now	CHINLANG:5
-happen	now	ENGLISH:8,HISTORY:7,LAW:6,POLISCI:6,CSRE:4
+happen	now	ENGLISH:8,HISTORY:7,LAW:6,POLISCI:6,CSRE:4,RELIGST:4,GSBGEN:2
 happened	now	CLASSICS:3,POLISCI:2,PSYCH:2,HISTORY:1
 happening	now	TAPS:2
 happens	now	ENGLISH:7,CSRE:4,RELIGST:4,CHINA:2,ANTHRO:1
@@ -121,7 +121,7 @@ harbor	now	CLASSICS:2
 harbors	now	CLASSICS:2
 harbors around	all	CEE:22
 harbors from	all	CEE:22
-hard	now	LAW:12,ENGLISH:5,PHIL:5,CS:4,EE:3
+hard	now	LAW:12,ENGLISH:5,PHIL:5,CS:4,EE:3,JAPANLNG:3,CEE:2,CME:2,ME:2,PSYCH:2,ARTHIST:1
 hard earth	now	CEE:2
 hard in	now	JAPANLNG:3
 hard no	all	ECON:27
@@ -129,7 +129,7 @@ hard problems	now	CME:2
 hard questions	all	ANTHRO:35
 hardening	now	MATSCI:2
 hardening and	now	MATSCI:2
-hardware	now	CS:27,EE:20,ME:6,AA:5,BIOE:4
+hardware	now	CS:27,EE:20,ME:6,AA:5,BIOE:4,APPPHYS:3
 hardware and	now	EE:9,CS:6,ENGR:1,ME:1
 hardware architecture	now	EE:2
 hardware design	now	EE:2
@@ -139,11 +139,11 @@ harlem	now	AFRICAAM:2,ENGLISH:2,AMSTUD:1,CSRE:1
 harlem renaissance	now	AFRICAAM:2,ENGLISH:2,AMSTUD:1,CSRE:1
 harlequin	now	RELIGST:2
 harlequin romance	now	RELIGST:2
-harm	now	LAW:20,CSRE:6,COMM:4,PHIL:4,POLISCI:4
+harm	now	LAW:20,CSRE:6,COMM:4,PHIL:4,POLISCI:4,HISTORY:3
 harm and	now	LAW:3
 harmful	now	LAW:4
 harmful to	all	LAW:21
-harmonic	now	MUSIC:6,CHEM:3,MATH:3,EE:2,CHEMENG:1
+harmonic	now	MUSIC:6,CHEM:3,MATH:3,EE:2,CHEMENG:1,ME:1,PHYSICS:1
 harmonic and	now	MUSIC:3
 harmonic functions	now	MATH:1
 harmonic generation	now	EE:1
@@ -172,13 +172,13 @@ harvest	now	GSBGEN:2
 harvest their	now	GSBGEN:2
 harvested	all	BIOHOPK:22
 harvested marine	all	BIOHOPK:22
-has	now	LAW:160,HISTORY:105,ENGLISH:82,POLISCI:48,FEMGEN:46
-has a	now	ANTHRO:5,HISTORY:5,LAW:5,TAPS:4,FILMEDIA:3
+has	now	LAW:160,HISTORY:105,ENGLISH:82,POLISCI:48,FEMGEN:46,CSRE:40,CS:36,EDUC:26,MED:23,OSPFLOR:19,CEE:17,EARTHSYS:14,PSYC:14,PWR:14,OSPOXFRD:13,GSBGEN:12,OSPPARIS:10,STRAMGT:10,AA:9,ME:7,OSPBER:7,BIOS:6,EE:6,OIT:6,ENERGY:5,FINANCE:4,MGTECON:4,GEOPHYS:3,RAD:3,SURG:3,ESS:2
+has a	now	ANTHRO:5,HISTORY:5,LAW:5,TAPS:4,FILMEDIA:3,CS:2,EDUC:2,GSBGEN:1
 has affected	now	MED:1
 has also	now	HISTORY:8,LAW:4,ANTHRO:1
 has applied	now	LAW:27
-has become	now	LAW:8,CS:5,ANTHRO:4,ARTHIST:4,ARCHLGY:3
-has been	now	HISTORY:48,LAW:37,ENGLISH:22,AMSTUD:19,AFRICAAM:14
+has become	now	LAW:8,CS:5,ANTHRO:4,ARTHIST:4,ARCHLGY:3,CSRE:3,SOC:3,EDUC:1
+has been	now	HISTORY:48,LAW:37,ENGLISH:22,AMSTUD:19,AFRICAAM:14,CSRE:14,PSYC:6,PWR:6,STRAMGT:6,CS:5,OSPFLOR:5,EDUC:4,MED:4,EARTHSYS:3,GSBGEN:3,ME:2,EE:1,PEDS:1
 has both	now	MKTG:1
 has created	now	LAW:2
 has developed	now	HISTORY:4,JEWISHST:3,LAW:3,POLISCI:3,EDUC:2
@@ -213,7 +213,7 @@ has shaped	now	ARTHIST:1,COMPLIT:1
 has significant	now	CEE:4
 has spawned	now	EDUC:2
 has taken	now	LAW:3
-has the	now	ENGLISH:6,LAW:5,HISTORY:4,MUSIC:4,POLISCI:4
+has the	now	ENGLISH:6,LAW:5,HISTORY:4,MUSIC:4,POLISCI:4,FEMGEN:3,CS:2,EDUC:2
 has traditionally	now	EDUC:1
 has two	now	ECON:2
 has with	now	POLISCI:2
@@ -226,8 +226,8 @@ hate speech	now	LAW:3,COMM:2,POLISCI:2
 hausa	all	AMELANG:43
 haussmann	all	ARTHIST:20
 haussmann baudelaire	all	ARTHIST:20
-have	now	LAW:298,HISTORY:159,ENGLISH:115,POLISCI:91,CSRE:80
-have a	now	LAW:17,CS:12,POLISCI:11,MED:7,PHIL:7
+have	now	LAW:298,HISTORY:159,ENGLISH:115,POLISCI:91,CSRE:80,FEMGEN:79,CS:62,EDUC:54,CEE:52,EARTHSYS:46,MED:42,PSYC:28,BIOS:25,GSBGEN:24,OSPPARIS:23,STRAMGT:23,PWR:21,MATSCI:18,ME:18,GEOPHYS:17,OSPOXFRD:17,SURG:17,OB:16,FINANCE:14,OSPFLOR:14,PEDS:14,BIOE:12,ESS:12,MGTECON:12,OSPMADRD:12,ENERGY:3,ATHLETIC:1
+have a	now	LAW:17,CS:12,POLISCI:11,MED:7,PHIL:7,HISTORY:6,SOC:6,STRAMGT:5,CEE:4,ENGLISH:4,MGTECON:4,OB:4,PSYC:4,EARTHSYS:3,EDUC:3,GSBGEN:3,MKTG:3,ATHLETIC:1,ENGR:1,INDE:1,ME:1
 have access	now	ARTSTUDI:3,EMED:1
 have accompanied	all	SOC:24
 have active	now	MED:3
@@ -237,7 +237,7 @@ have adopted	now	LAW:1
 have advanced	now	POLISCI:3
 have already	now	LAW:10,PHYSICS:2
 have also	now	LAW:3,ANTHRO:2
-have an	now	LAW:22,EDUC:6,EMED:5,PHIL:5,MED:4
+have an	now	LAW:22,EDUC:6,EMED:5,PHIL:5,MED:4,OB:4,PUBLPOL:4,CEE:3,CS:3,HUMBIO:3,MATSCI:3,PEDS:3,POLISCI:3,SURG:3,BIOE:2,COMM:2,EARTHSYS:2,GSBGEN:2
 have and	now	CEE:1
 have any	now	LAW:5,CSRE:3,ANTHRO:1
 have arisen	now	LAW:3
@@ -246,13 +246,13 @@ have associated	all	ARTHIST:27
 have assumptions	now	HISTORY:2,RELIGST:2
 have at	all	EE:20
 have basic	now	MUSIC:6,COMM:2
-have become	now	LAW:11,CS:4,COMM:3,SOC:3,PWR:2
-have been	now	LAW:52,HISTORY:17,POLISCI:16,CLASSICS:15,ENGLISH:14
+have become	now	LAW:11,CS:4,COMM:3,SOC:3,PWR:2,CSRE:1
+have been	now	LAW:52,HISTORY:17,POLISCI:16,CLASSICS:15,ENGLISH:14,RELIGST:14,EARTHSYS:10,CEE:5,EDUC:5,CS:4,CHEMENG:3,FINANCE:3,MED:3,OSPPARIS:3,MS&E:2,PWR:2,STRAMGT:2,GSBGEN:1,ME:1,OB:1
 have carefully	now	LAW:3
 have changed	now	HISTORY:4,SOC:4,FEMGEN:2,MUSIC:1
 have coincided	all	PWR:20
 have come	now	ANTHRO:6,LAW:1
-have completed	now	LAW:6,CHINLANG:5,CEE:4,ME:4,SURG:4
+have completed	now	LAW:6,CHINLANG:5,CEE:4,ME:4,SURG:4,INTLPOL:3,PHIL:3,POLISCI:3,FRENLANG:2,MED:2,CS:1,PEDS:1
 have complex	now	OB:1
 have conflicting	now	LAW:3
 have confronted	now	REES:6
@@ -281,7 +281,7 @@ have for	now	PHIL:5,POLISCI:1
 have free	now	PHIL:4
 have grappled	all	HISTORY:24
 have guest	now	LAW:4,MGTECON:1
-have had	now	EDUC:3,LAW:3,TAPS:3,FINANCE:2,GSBGEN:2
+have had	now	EDUC:3,LAW:3,TAPS:3,FINANCE:2,GSBGEN:2,CSRE:1
 have helped	now	BIOE:1
 have highly	now	OB:1
 have historians	now	HISTORY:3
@@ -305,7 +305,7 @@ have mediated	now	HISTORY:1
 have merged	all	ARTHIST:22
 have moral	now	PHIL:4,ETHICSOC:3,POLISCI:3
 have no	now	LAW:32,GSBGEN:3
-have not	now	LAW:7,PHIL:5,LINGUIST:3,COMPLIT:2,EDUC:2
+have not	now	LAW:7,PHIL:5,LINGUIST:3,COMPLIT:2,EDUC:2,PHYSICS:2,HUMBIO:1
 have on	now	LAW:3,HISTORY:1
 have overcome	all	POLISCI:22
 have participated	now	JAPANLNG:3
@@ -324,7 +324,7 @@ have resulted	now	PHIL:2
 have revolutionized	now	POLISCI:2
 have seen	now	CS:2
 have served	all	ANTHRO:21
-have shaped	now	HISTORY:21,AMSTUD:8,CSRE:8,FEMGEN:8,AFRICAAM:5
+have shaped	now	HISTORY:21,AMSTUD:8,CSRE:8,FEMGEN:8,AFRICAAM:5,EDUC:5,LAW:5
 have shifted	now	ARTHIST:2
 have some	now	LAW:5,JEWISHST:2,MKTG:2,SLAVIC:2
 have students	now	LAW:12
@@ -332,10 +332,10 @@ have studied	now	LAW:2
 have successfully	now	CEE:1
 have sufficient	now	PHIL:2
 have surfaced	all	EDUC:28
-have taken	now	LAW:16,ARTSTUDI:7,RELIGST:7,PHIL:4,TAPS:4
-have the	now	LAW:58,POLISCI:12,EDUC:9,ENGLISH:9,INTLPOL:8
+have taken	now	LAW:16,ARTSTUDI:7,RELIGST:7,PHIL:4,TAPS:4,CS:3,ECON:3,STRAMGT:3,CEE:2,MGTECON:2,MS&E:2
+have the	now	LAW:58,POLISCI:12,EDUC:9,ENGLISH:9,INTLPOL:8,CSRE:7,SOC:7,CEE:6,PSYC:6,BIOS:5,EARTHSYS:5,ME:5,SURG:5,MED:4,EMED:3,GSBGEN:3,STRAMGT:3,CS:2,PWR:2,OB:1
 have their	now	LAW:2
-have to	now	CLASSICS:6,PHIL:6,ENGLISH:5,HISTORY:5,LAW:5
+have to	now	CLASSICS:6,PHIL:6,ENGLISH:5,HISTORY:5,LAW:5,POLISCI:5
 have transformed	now	HISTORY:3,SOC:2
 have triggered	all	PSYCH:21
 have two	all	LAW:48
@@ -345,7 +345,7 @@ have used	now	LAW:3,HISTORY:2
 have weak	all	POLISCI:22
 have yet	now	ARTHIST:2
 have you	now	PSYCH:2
-having	now	LAW:9,PHIL:7,CHINLANG:6,CS:6,STRAMGT:4
+having	now	LAW:9,PHIL:7,CHINLANG:6,CS:6,STRAMGT:4,CEE:3,COMM:2,MUSIC:2,OB:2,PSYC:2,TAPS:2
 having a	now	OB:2
 having completed	now	CHINLANG:6
 having mediated	now	COMM:2
@@ -365,7 +365,7 @@ haydn	now	MUSIC:2
 haye	now	DANCE:5
 hayes	now	DANCE:5
 hayes ahayes1	now	DANCE:4
-hazard	now	GEOPHYS:8,CEE:7,EARTHSYS:5,ECON:4,MGTECON:3
+hazard	now	GEOPHYS:8,CEE:7,EARTHSYS:5,ECON:4,MGTECON:3,LAW:2,POLISCI:2,STATS:2
 hazard and	now	MGTECON:2,POLISCI:2,ECON:1
 hazardou	now	CEE:5
 hazardous	now	CEE:5
@@ -374,7 +374,7 @@ hazards	now	CEE:5,EARTHSYS:5,GEOPHYS:4,LAW:2
 hazards posed	now	CEE:2
 hazards taxes	now	LAW:1
 hci	now	CS:6,MUSIC:2
-he	now	LAW:37,CLASSICS:10,ENGLISH:9,AMSTUD:7,COMPLIT:6
+he	now	LAW:37,CLASSICS:10,ENGLISH:9,AMSTUD:7,COMPLIT:6,ARTHIST:5,GSBGEN:3,PSYC:3,CEE:2,PEDS:2,EDUC:1,STRAMGT:1
 he continued	now	PSYC:2
 he had	now	PSYC:2
 he is	now	AMSTUD:4,LAW:2
@@ -382,7 +382,7 @@ he or	now	LAW:26
 he selected	now	PSYC:2
 he was	now	CLASSICS:4
 he would	now	PSYC:2
-head	now	SURG:6,LAW:5,GSBGEN:3,LINGUIST:3,DANCE:2
+head	now	SURG:6,LAW:5,GSBGEN:3,LINGUIST:3,DANCE:2,HISTORY:2,ATHLETIC:1
 head and	now	SURG:3
 head movement	now	LINGUIST:1
 head neck	now	SURG:2
@@ -394,18 +394,18 @@ headquarter	now	CS:2
 headquarters	now	CS:2
 headquarters of	now	CS:2
 heads	now	DANCE:2
-healing	now	HISTORY:8,ANTHRO:7,AFRICAAM:6,FEMGEN:5,RELIGST:5
+healing	now	HISTORY:8,ANTHRO:7,AFRICAAM:6,FEMGEN:5,RELIGST:5,MED:2
 healing and	now	CSRE:3
 healing are	now	ANTHRO:2,HUMBIO:2
-health	now	MED:77,LAW:50,HUMBIO:36,CHPR:33,PEDS:30
+health	now	MED:77,LAW:50,HUMBIO:36,CHPR:33,PEDS:30,PSYC:30,HRP:28,HISTORY:23,CEE:22,EDUC:22,BIOE:21,EARTHSYS:21,CSRE:20,FEMGEN:20,PSYCH:19,ESS:11,CS:9,MS&E:9,PWR:9,GSBGEN:6,ME:6,STRAMGT:5,MGTECON:4,OSPOXFRD:4,OSPPARIS:3,OIT:2,OSPMADRD:2
 health access	now	MED:2
-health and	now	MED:20,HUMBIO:14,CHPR:11,PEDS:10,PSYCH:10
+health and	now	MED:20,HUMBIO:14,CHPR:11,PEDS:10,PSYCH:10,LAW:9,PSYC:9,BIO:7,CEE:7,HRP:7,EARTHSYS:6,PUBLPOL:6,AFRICAAM:5,BIOE:5,ESS:5,EDUC:4,PWR:4,ME:3,ENGR:2,OSPPARIS:2,MS&E:1
 health are	now	INDE:2
 health as	now	HUMBIO:1
 health aspects	all	MI:22
 health assessment	all	HUMBIO:20
 health behavior	all	HUMBIO:30
-health care	now	MED:15,HUMBIO:8,PEDS:8,LAW:7,PUBLPOL:7
+health care	now	MED:15,HUMBIO:8,PEDS:8,LAW:7,PUBLPOL:7,HRP:6,INDE:5,CSRE:4,ECON:4,PSYC:4,EDUC:3,BIOE:2,GSBGEN:2,MS&E:2,SOC:2,STRAMGT:2,OSPMADRD:1
 health challenges	now	MED:5,BIOE:3
 health clinics	all	MED:28
 health competition	all	BIOMEDIN:20
@@ -427,17 +427,17 @@ health how	all	MED:34
 health illness	now	ANTHRO:2
 health impact	now	HUMBIO:2
 health importance	now	HUMBIO:1
-health in	now	PSYC:9,HRP:3,INDE:3,HISTORY:2,MED:2
+health in	now	PSYC:9,HRP:3,INDE:3,HISTORY:2,MED:2,HUMBIO:1
 health includes	all	CEE:20
-health insurance	now	HRP:5,ECON:4,LAW:2,PEDS:2,HUMBIO:1
-health issues	now	FEMGEN:5,HUMBIO:5,PEDS:5,CHPR:4,MED:4
+health insurance	now	HRP:5,ECON:4,LAW:2,PEDS:2,HUMBIO:1,MED:1
+health issues	now	FEMGEN:5,HUMBIO:5,PEDS:5,CHPR:4,MED:4,CSRE:2,HISTORY:2,INTNLREL:2,PSYC:1
 health law	now	HRP:5,LAW:4
 health literacy	now	MED:1
 health medicine	now	FEMGEN:4,HISTORY:3
 health monitoring	now	AA:1
 health of	now	MED:8,PEDS:2
 health outcomes	now	MED:7,PEDS:4,HUMBIO:3,SOC:2
-health policy	now	HRP:10,INDE:7,HUMBIO:4,MED:4,PEDS:3
+health policy	now	HRP:10,INDE:7,HUMBIO:4,MED:4,PEDS:3,MS&E:2,LAW:1,SIW:1
 health politics	now	ANTHRO:2,CHINA:2
 health problems	now	EDUC:4,MED:3,HUMBIO:1
 health professionals	now	EDUC:3,LAW:3,MED:3,PEDS:2
@@ -462,7 +462,7 @@ health technology	now	MED:6,BIOE:4,MS&E:2,OIT:2,ME:1
 health the	now	MED:7,INDE:3,ECON:2,EDUC:2
 health threat	now	EARTHSYS:2
 health topics	now	HUMBIO:2,MED:2
-healthcare	now	MED:30,CS:17,EMED:11,PEDS:10,BIOE:9
+healthcare	now	MED:30,CS:17,EMED:11,PEDS:10,BIOE:9,PSYC:8,GENE:7,OIT:7,PUBLPOL:7,SOC:7,LAW:5,MS&E:5,PSYCH:5,STATS:5,CSRE:4,ME:2
 healthcare and	now	MED:5,SOC:5,PEDS:3,COMM:2
 healthcare companies	now	OIT:2,BIOE:1,ME:1,MED:1
 healthcare costs	now	CS:2
@@ -485,16 +485,16 @@ healthcare systems	now	EMED:3
 healthcare technology	now	EMED:2
 healthcare the	now	PSYCH:2
 healthcare to	now	EMED:2,PUBLPOL:2
-healthy	now	CHPR:6,LAW:6,MED:5,EDUC:4,PSYCH:4
+healthy	now	CHPR:6,LAW:6,MED:5,EDUC:4,PSYCH:4,SOC:4,HUMBIO:3,SURG:3
 healthy lifestyle	all	PE:314
 healthy living	now	CHPR:2
 heap	now	CS:3
 heaps	now	CS:3
-hear	now	LAW:10,EDUC:5,SOC:4,ENGLISH:3,MED:3
+hear	now	LAW:10,EDUC:5,SOC:4,ENGLISH:3,MED:3,MUSIC:3,RELIGST:3,CSRE:2,EARTHSYS:2,GSBGEN:2,PWR:2,MKTG:1
 hear from	now	LAW:6,EDUC:5,EARTHSYS:2,GSBGEN:2
 hear of	now	RELIGST:2
 hear the	all	LAW:24
-heard	now	HISTORY:5,ARTHIST:4,CSRE:4,LAW:3,ITALIAN:2
+heard	now	HISTORY:5,ARTHIST:4,CSRE:4,LAW:3,ITALIAN:2,PHYSICS:2
 heard from	now	PHYSICS:2
 heard the	now	HISTORY:4
 hearer	now	JAPAN:2
@@ -510,12 +510,12 @@ hearings provide	now	EDUC:3,LAW:3
 hearings such	now	EDUC:3,LAW:3
 hearings this	now	EDUC:3,LAW:3
 hearsay	now	LAW:4
-heart	now	LAW:8,RELIGST:7,ENERGY:4,CSRE:3,ENGLISH:3
+heart	now	LAW:8,RELIGST:7,ENERGY:4,CSRE:3,ENGLISH:3,HISTORY:3,ANTHRO:2,CHEMENG:2,CS:2,GSBGEN:2,MED:1,STRAMGT:1
 heart intelligent	all	EE:20
-heart of	now	LAW:7,ENERGY:4,CS:2,CSRE:2,POLISCI:2
+heart of	now	LAW:7,ENERGY:4,CS:2,CSRE:2,POLISCI:2,STRAMGT:1
 heartbreaking	now	LAW:3
 heartbreaking it	now	LAW:3
-heat	now	CEE:13,ME:12,CHEMENG:6,EARTHSYS:6,ENERGY:6
+heat	now	CEE:13,ME:12,CHEMENG:6,EARTHSYS:6,ENERGY:6,GEOPHYS:6,PHYSICS:6,ESS:5,AA:3,MATSCI:3,SLAVIC:2,MATH:1
 heat and	now	ME:3,ENERGY:2,GEOPHYS:2,CEE:1
 heat by	now	CEE:2,EARTHSYS:2
 heat conduction	now	ME:1
@@ -537,7 +537,7 @@ heavy	now	LAW:6,OIT:5,STATS:3,CS:2
 heavy emphasis	now	LAW:4
 hebdige	all	ARTHIST:24,FILMSTUD:20
 hebdige and	all	ARTHIST:24,FILMSTUD:20
-hebrew	now	JEWISHST:16,LAW:8,RELIGST:7,COMPLIT:2,HISTORY:2
+hebrew	now	JEWISHST:16,LAW:8,RELIGST:7,COMPLIT:2,HISTORY:2,SLAVIC:2
 hebrew and	all	AMELANG:25,JEWISHST:22
 hebrew bible	now	JEWISHST:4,RELIGST:4,CLASSICS:1
 hebrew discussion	all	AMELANG:27,JEWISHST:23
@@ -576,7 +576,7 @@ heine	now	GERMAN:2
 heine buchner	all	GERMAN:28
 heisenberg	now	PHYSICS:1
 heisenberg uncertainty	now	PHYSICS:1
-held	now	LAW:20,ARTHIST:8,AFRICAAM:6,COMPLIT:6,MED:6
+held	now	LAW:20,ARTHIST:8,AFRICAAM:6,COMPLIT:6,MED:6,PHIL:6,CSRE:5,PEDS:5,EDUC:3,SURG:3,EE:2,GSBGEN:2,OB:2,EARTHSYS:1,EMED:1,FINANCE:1
 held at	now	EDUC:3,LAW:3
 held before	now	LAW:3
 held by	now	DLCL:3,LAW:3
@@ -591,7 +591,7 @@ hell poland	now	HISTORY:2,JEWISHST:2
 hellenistic	now	PHIL:5,CLASSICS:2
 hellenistic philosophy	now	PHIL:2
 hellenistic schools	now	PHIL:3
-help	now	LAW:60,ENGLISH:27,EDUC:19,HISTORY:18,COMPLIT:17
+help	now	LAW:60,ENGLISH:27,EDUC:19,HISTORY:18,COMPLIT:17,CS:17,SOC:16,CSRE:15,EARTHSYS:15,PSYC:13,ENGR:12,GSBGEN:12,OB:12,MED:11,OSPFLOR:11,BIOS:10,STRAMGT:10,MKTG:8,PWR:7,CEE:5,EE:5,ESS:5,FINANCE:5,MS&E:5,OSPOXFRD:5,GENE:4,EMED:2,ENERGY:2,OSPPARIS:2
 help determine	now	MKTG:2
 help develop	now	LAW:4
 help explain	all	PSYCH:20
@@ -601,25 +601,25 @@ help of	now	COMPLIT:4,ENGLISH:4,FRENCH:4
 help poor	all	SOC:20
 help screen	now	LAW:3
 help shape	now	LAW:4,ARTHIST:2
-help students	now	LAW:15,CSRE:4,EDUC:4,ENGLISH:3,HISTORY:3
+help students	now	LAW:15,CSRE:4,EDUC:4,ENGLISH:3,HISTORY:3,JAPANLNG:3,MED:3,MKTG:3,POLISCI:3,EARTHSYS:2,ME:2,STRAMGT:2,GSBGEN:1,OB:1
 help the	now	JAPANLNG:3,LAW:1
 help their	now	LAW:3
 help them	now	LAW:2
 help to	now	LAW:2
-help us	now	ENGLISH:12,COMPLIT:10,FEMGEN:8,CSRE:6,OSPFLOR:6
+help us	now	ENGLISH:12,COMPLIT:10,FEMGEN:8,CSRE:6,OSPFLOR:6,PHIL:6
 help with	now	EARTHSYS:1
 help would	now	GSBGEN:2
-help you	now	OB:5,SOC:5,LAW:4,ACCT:3,BIOS:3
-helped	now	RELIGST:5,AFRICAAM:3,AMSTUD:3,ARCHLGY:3,BIOE:3
+help you	now	OB:5,SOC:5,LAW:4,ACCT:3,BIOS:3,CS:3,GSBGEN:3,MKTG:3,EDUC:2,FINANCE:2,HISTORY:2,EARTHSYS:1
+helped	now	RELIGST:5,AFRICAAM:3,AMSTUD:3,ARCHLGY:3,BIOE:3,FEMGEN:2,GSBGEN:2,OIT:2,LAW:1,ME:1,MED:1,OB:1
 helped hundreds	now	OIT:2,BIOE:1,ME:1,MED:1
 helped new	now	GSBGEN:2
 helped to	now	RELIGST:4,ARCHLGY:2
-helpful	now	CS:7,LAW:7,ARTSTUDI:4,PSYCH:4,CEE:3
+helpful	now	CS:7,LAW:7,ARTSTUDI:4,PSYCH:4,CEE:3,GSBGEN:3,PHYSICS:2,SOC:2,EDUC:1,EE:1
 helpful basic	now	EE:1
 helpful but	now	LAW:3,CS:2,PHYSICS:1
 helpful e	all	ENERGY:37
 helpful tips	now	GSBGEN:2
-helping	now	LAW:10,EDUC:5,TAPS:4,STRAMGT:3,ANTHRO:1
+helping	now	LAW:10,EDUC:5,TAPS:4,STRAMGT:3,ANTHRO:1,GSBGEN:1
 helping is	all	ANTHRO:35
 helping people	all	EDUC:30
 helping students	now	EDUC:3,LAW:1
@@ -637,7 +637,7 @@ hence examines	now	LAW:1
 hence no	now	LAW:30
 henry	now	ENGLISH:10,LAW:2
 henry james	now	ENGLISH:5,LAW:2
-her	now	LAW:17,ENGLISH:14,FEMGEN:9,AFRICAAM:7,ARTHIST:7
+her	now	LAW:17,ENGLISH:14,FEMGEN:9,AFRICAAM:7,ARTHIST:7,AMSTUD:5,CEE:4,MGTECON:1
 her career	all	STRAMGT:25
 her current	now	LAW:3
 her experience	now	LAW:2
@@ -648,7 +648,7 @@ heraclitus	now	PHIL:2
 heraclitus parmenides	now	PHIL:2
 herder	all	GERMAN:38
 herder goethe	all	GERMAN:30
-here	now	PWR:76,LAW:34,HISTORY:13,ENGLISH:10,EARTHSYS:7
+here	now	PWR:76,LAW:34,HISTORY:13,ENGLISH:10,EARTHSYS:7,AFRICAAM:6,PHIL:6,SOC:6,CEE:4,CS:4,MKTG:2,FINANCE:1
 here and	now	MKTG:2
 here do	now	LAW:30
 here https	now	PWR:15,SOC:4,EARTHSYS:2
@@ -660,7 +660,7 @@ heresy the	now	HISTORY:2,ITALIAN:2
 heretic	now	HISTORY:5,ITALIAN:2
 heretics	now	HISTORY:5,ITALIAN:2
 heretics prostitutes	now	HISTORY:2
-heritage	now	ARCHLGY:9,ANTHRO:7,CSRE:7,OSPFLOR:6,AFRICAAM:5
+heritage	now	ARCHLGY:9,ANTHRO:7,CSRE:7,OSPFLOR:6,AFRICAAM:5,CLASSICS:5,CEE:3,OSPPARIS:3,LAW:1
 heritage and	now	ARCHLGY:1
 heritage be	all	ANTHRO:20
 heritage concepts	all	ARCHLGY:24
@@ -704,8 +704,8 @@ herself	now	PHIL:2
 hesiod	now	CLASSICS:5
 heterochromatin	now	BIO:2
 heterogeneity	now	ECON:2,POLISCI:1
-heterogeneou	now	ARTHIST:5,ECON:5,CHEMENG:4,CS:4,GERMAN:4
-heterogeneous	now	ARTHIST:5,ECON:5,CHEMENG:4,CS:4,GERMAN:4
+heterogeneou	now	ARTHIST:5,ECON:5,CHEMENG:4,CS:4,GERMAN:4,ANTHRO:3,EE:3,GEOPHYS:2,STATS:2,EDUC:1,ENERGY:1
+heterogeneous	now	ARTHIST:5,ECON:5,CHEMENG:4,CS:4,GERMAN:4,ANTHRO:3,EE:3,GEOPHYS:2,STATS:2,EDUC:1,ENERGY:1
 heterogeneous catalysis	now	CHEMENG:4
 heterogeneous classrooms	now	EDUC:1
 heterogeneous earth	now	GEOPHYS:2
@@ -720,9 +720,9 @@ heuristics and	now	LAW:1
 hh	now	MED:8
 hhs	now	MED:8
 hhs sccgov	now	MED:7
-hi	now	ENGLISH:29,ARTHIST:25,HISTORY:21,CLASSICS:17,GERMAN:17
+hi	now	ENGLISH:29,ARTHIST:25,HISTORY:21,CLASSICS:17,GERMAN:17,LAW:14,GSBGEN:5,OSPFLOR:5,CEE:4,OSPOXFRD:4,PSYC:4,EDUC:1,MGTECON:1
 hi and	now	PHYSICS:2
-hidden	now	CS:3,BIO:2,RELIGST:2,BIOE:1,ECON:1
+hidden	now	CS:3,BIO:2,RELIGST:2,BIOE:1,ECON:1,GENE:1,STATS:1
 hidden components	now	BIO:2
 hidden kingdom	now	BIO:2
 hidden markov	now	CS:2,BIOE:1,GENE:1,STATS:1
@@ -737,7 +737,7 @@ hierarchical models	now	LAW:2
 hierarchie	now	FEMGEN:5,ARTHIST:4,COMPLIT:4,CSRE:4,RELIGST:4
 hierarchies	now	FEMGEN:5,ARTHIST:4,COMPLIT:4,CSRE:4,RELIGST:4
 hierarchies and	now	ARCHLGY:2
-hierarchy	now	SOC:5,EDUC:4,LAW:4,CSRE:2,FEMGEN:2
+hierarchy	now	SOC:5,EDUC:4,LAW:4,CSRE:2,FEMGEN:2,HISTORY:2,PHIL:2,MS&E:1
 hierarchy and	now	PHIL:2
 hierarchy topics	now	EDUC:2,SOC:2
 hieroglyphic	all	ANTHRO:26
@@ -745,7 +745,7 @@ hieroglyphic writing	all	ANTHRO:26
 higg	now	PHYSICS:2
 higgs	now	PHYSICS:2
 higgs mechanism	now	PHYSICS:1
-high	now	CS:38,LAW:36,EE:19,ME:18,CEE:17
+high	now	CS:38,LAW:36,EE:19,ME:18,CEE:17,EDUC:15,AA:13,BIOS:13,MED:13,PHYSICS:11,ECON:9,STATS:9,APPPHYS:8,EARTHSYS:8,GSBGEN:8,ENGLISH:7,PSYC:7,ESS:6,GENE:6,STRAMGT:6,ENERGY:5,FINANCE:3,GEOPHYS:3,MGTECON:3,OB:3,OSPFLOR:3,PWR:3,OSPSANTG:2,PEDS:2
 high achieving	all	PEDS:20
 high and	now	CEE:2,SOC:2
 high art	all	ARTHIST:21
@@ -760,27 +760,27 @@ high energy	now	PHYSICS:4
 high frequency	now	MS&E:3,EE:1
 high growth	now	MS&E:3
 high impact	now	ENGR:2,STRAMGT:2,CS:1
-high level	now	CS:10,ME:4,AA:3,MUSIC:3,PSYCH:3
+high level	now	CS:10,ME:4,AA:3,MUSIC:3,PSYCH:3,LAW:2
 high levels	now	EDUC:1
 high literary	now	CHINA:2
 high middle	now	HISTORY:4
-high performance	now	EE:4,ME:4,CS:3,CEE:2,GEOPHYS:2
+high performance	now	EE:4,ME:4,CS:3,CEE:2,GEOPHYS:2,OB:2
 high performing	now	OB:2,GSBGEN:1
 high potential	now	GSBGEN:2
 high power	now	EE:2
 high profile	now	LAW:5
 high quality	now	MED:4,CS:3,CEE:2,EMED:1
 high resolution	now	MATSCI:3,AA:1
-high school	now	EDUC:9,LAW:6,PHYSICS:5,APPPHYS:3,CS:3
+high school	now	EDUC:9,LAW:6,PHYSICS:5,APPPHYS:3,CS:3,CHEM:2,PWR:2,CHEMENG:1,CSRE:1,HISTORY:1
 high speed	now	EE:1
 high stakes	now	LAW:5,GSBGEN:2,POLISCI:2
 high tech	now	EE:1,LAW:1
 high technology	now	CS:3,ME:3,AA:2,MATSCI:2,MS&E:1
 high temperature	now	MATSCI:2,ME:2
 high throughput	now	BIOE:5,BIOS:3,GENE:3
-higher	now	EDUC:24,LAW:9,POLISCI:7,CSRE:5,GSBGEN:3
+higher	now	EDUC:24,LAW:9,POLISCI:7,CSRE:5,GSBGEN:3,HISTORY:3,JAPANLNG:3,PSYCH:3,CME:2,EE:2,PWR:2,CS:1
 higher and	all	STATS:20
-higher education	now	EDUC:22,LAW:5,CSRE:4,GSBGEN:3,HISTORY:3
+higher education	now	EDUC:22,LAW:5,CSRE:4,GSBGEN:3,HISTORY:3,SOC:3,AMSTUD:2,PWR:1
 higher level	now	JAPANLNG:3
 higher order	now	CS:1
 higher things	now	ARTHIST:1
@@ -790,18 +790,18 @@ highland	all	ANTHRO:28
 highland s	all	ANTHRO:20
 highlands	all	ANTHRO:23
 highlands of	all	ANTHRO:20
-highlight	now	LAW:8,CEE:7,HISTORY:6,ENERGY:5,GERMAN:5
+highlight	now	LAW:8,CEE:7,HISTORY:6,ENERGY:5,GERMAN:5,ANTHRO:4,EARTHSYS:4,EE:4,MED:4,STRAMGT:4,ARTSTUDI:3,CSRE:3,EDUC:3,PSYC:3,PWR:3,SURG:3,INDE:2,MS&E:2,OB:1
 highlight how	now	CSRE:2
 highlight the	now	SURG:3,STRAMGT:2,OB:1
 highlight their	now	EE:2
 highlighted	now	LAW:1,ME:1
 highlighting	all	PSYCH:21
 highlighting areas	all	PSYCH:21
-highlights	now	GERMAN:5,ENERGY:3,CEE:2,PHIL:2,PSYC:2
+highlights	now	GERMAN:5,ENERGY:3,CEE:2,PHIL:2,PSYC:2,ANTHRO:1,LAW:1
 highlights connections	now	PHIL:2
 highlights developments	all	LAW:23
 highlights practical	now	PSYC:2
-highly	now	LAW:16,CS:11,GSBGEN:9,STRAMGT:7,CLASSICS:6
+highly	now	LAW:16,CS:11,GSBGEN:9,STRAMGT:7,CLASSICS:6,ENGR:6,OB:6,FEMGEN:5,MED:5,EDUC:4,ENGLISH:4,FRENCH:4,PHIL:4,PSYC:4,CEE:3,EARTHSYS:3,BIOE:2,BIOS:2,ME:2,PEDS:2
 highly dynamic	now	STRAMGT:1
 highly educated	now	GSBGEN:1
 highly encouraged	now	FRENCH:3
@@ -816,7 +816,7 @@ hii regions	now	PHYSICS:2
 hilbert	now	MATH:4,STATS:2,PHIL:1
 hilbert spaces	now	MATH:2,STATS:2
 hillslope	now	EARTHSYS:2
-him	now	ITALIAN:6,HISTORY:5,ARTHIST:4,ENGLISH:4,CLASSICS:3
+him	now	ITALIAN:6,HISTORY:5,ARTHIST:4,ENGLISH:4,CLASSICS:3,PSYC:2
 him he	now	PSYC:2
 hindi	all	SPECLANG:141,MUSIC:27
 hindi culture	all	SPECLANG:23
@@ -838,12 +838,12 @@ hindus	now	RELIGST:3
 hinterland	now	HISTORY:2
 hinterlands	now	HISTORY:2
 hinterlands and	now	HISTORY:2
-hip	now	DANCE:6,MUSIC:6,AFRICAAM:3,AMSTUD:2,CSRE:1
-hip hop	now	DANCE:6,MUSIC:6,AFRICAAM:3,AMSTUD:1,CSRE:1
+hip	now	DANCE:6,MUSIC:6,AFRICAAM:3,AMSTUD:2,CSRE:1,EDUC:1,PWR:1
+hip hop	now	DANCE:6,MUSIC:6,AFRICAAM:3,AMSTUD:1,CSRE:1,EDUC:1,PWR:1
 hiring	now	LAW:4,STRAMGT:3
 hiroshima	now	FRENCH:4
 hiroshima mon	now	FRENCH:3
-his	now	ENGLISH:29,ARTHIST:25,HISTORY:21,CLASSICS:17,GERMAN:17
+his	now	ENGLISH:29,ARTHIST:25,HISTORY:21,CLASSICS:17,GERMAN:17,LAW:14,GSBGEN:5,OSPFLOR:5,CEE:4,OSPOXFRD:4,PSYC:4,EDUC:1,MGTECON:1
 his art	now	ARTHIST:4
 his attempts	now	PHIL:2
 his career	all	ARTHIST:22
@@ -874,24 +874,24 @@ histology and	now	INDE:9
 histology pathology	now	INDE:10
 histone	now	BIO:4
 histone modifications	now	BIO:4
-histori	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20
-historian	now	HISTORY:49,ARTHIST:10,CLASSICS:10,CSRE:7,POLISCI:7
+histori	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20,EARTHSYS:5,LAW:5,EDUC:3,MED:3,CEE:2,ME:1
+historian	now	HISTORY:49,ARTHIST:10,CLASSICS:10,CSRE:7,POLISCI:7,LAW:3
 historian and	now	ARTHIST:4
-historians	now	HISTORY:47,CLASSICS:9,CSRE:6,ARTHIST:5,POLISCI:5
+historians	now	HISTORY:47,CLASSICS:9,CSRE:6,ARTHIST:5,POLISCI:5,LAW:2
 historians and	now	HISTORY:10,POLISCI:2
 historians have	now	HISTORY:4,CLASSICS:3,POLISCI:1
 historians interpretations	now	HISTORY:2
 historians of	now	HISTORY:1
-historic	now	CEE:6,POLISCI:6,HISTORY:5,LAW:5,ARCHLGY:4
+historic	now	CEE:6,POLISCI:6,HISTORY:5,LAW:5,ARCHLGY:4,URBANST:4,CSRE:3,EDUC:2,GSBGEN:1,OSPMADRD:1
 historic animal	all	ANTHRO:26
 historic archaeology	now	ANTHRO:1
 historic climate	now	CEE:2
 historic or	all	ANTHRO:26
 historic preservation	all	CEE:29
-historical	now	HISTORY:196,COMPLIT:58,CSRE:58,ENGLISH:56,AFRICAAM:52
+historical	now	HISTORY:196,COMPLIT:58,CSRE:58,ENGLISH:56,AFRICAAM:52,LAW:47,EDUC:24,OSPFLOR:21,PSYC:12,EARTHSYS:11,OSPPARIS:10,OSPMADRD:9,OSPBER:7,CEE:6,CS:5,MED:5,PWR:5,BIOE:2,ME:2,PEDS:2,STRAMGT:2,CHEMENG:1,GSBGEN:1
 historical aesthetic	all	FILMSTUD:28
 historical analysis	now	HISTORY:3
-historical and	now	HISTORY:20,CSRE:18,SOC:17,POLISCI:16,RELIGST:14
+historical and	now	HISTORY:20,CSRE:18,SOC:17,POLISCI:16,RELIGST:14,LAW:8,EARTHSYS:5,PSYC:3,PWR:3,BIOE:2,EDUC:2,OSPFLOR:2
 historical antecedents	now	PSYCH:2,EDUC:1
 historical archaeology	now	ARCHLGY:4,ANTHRO:3
 historical as	all	ANTHRO:32
@@ -901,7 +901,7 @@ historical causality	now	ANTHRO:2
 historical colonial	now	ANTHRO:1
 historical conditioned	now	HISTORY:2
 historical contemporary	all	SOC:22
-historical context	now	HISTORY:16,AMSTUD:10,ARTHIST:5,CSRE:5,CLASSICS:4
+historical context	now	HISTORY:16,AMSTUD:10,ARTHIST:5,CSRE:5,CLASSICS:4,LAW:4,EDUC:1
 historical contexts	now	HISTORY:5,COMPLIT:4,ANTHRO:3,SLAVIC:3
 historical cultural	now	FEMGEN:1
 historical development	now	HISTORY:4,RELIGST:4,SLAVIC:4,CSRE:1
@@ -955,7 +955,7 @@ historical trajectory	now	INTNLREL:2
 historical transformations	now	HISTORY:4
 historical trends	now	HISTORY:4,AMSTUD:2
 historical writing	all	HISTORY:47
-historically	now	HISTORY:25,ENGLISH:15,LAW:10,CSRE:9,COMPLIT:8
+historically	now	HISTORY:25,ENGLISH:15,LAW:10,CSRE:9,COMPLIT:8,FEMGEN:8,EARTHSYS:5,CEE:2
 historically about	now	INTNLREL:3,HISTORY:2
 historically and	now	REES:6,COMPLIT:3
 historically based	now	ARTHIST:2
@@ -966,13 +966,13 @@ historically informed	now	MUSIC:2
 historicist	now	ENGLISH:3
 historicity	now	ANTHRO:4
 historicizing	all	ANTHRO:24
-historie	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20
-histories	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20
-histories and	now	ARTHIST:8,HISTORY:8,AFRICAAM:6,CSRE:6,ANTHRO:5
+historie	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20,EARTHSYS:5,LAW:5,EDUC:3,MED:3,CEE:2,ME:1
+histories	now	HISTORY:75,CSRE:28,AFRICAAM:25,ARTHIST:22,ANTHRO:20,EARTHSYS:5,LAW:5,EDUC:3,MED:3,CEE:2,ME:1
+histories and	now	ARTHIST:8,HISTORY:8,AFRICAAM:6,CSRE:6,ANTHRO:5,CEE:2,EDUC:1
 histories at	now	ANTHRO:2
 histories based	all	ANTHRO:22
 histories ethnohistory	now	ANTHRO:1
-histories of	now	HISTORY:41,ANTHRO:9,ARTHIST:9,CSRE:9,AFRICAAM:6
+histories of	now	HISTORY:41,ANTHRO:9,ARTHIST:9,CSRE:9,AFRICAAM:6,LAW:1
 histories physiology	all	BIOHOPK:24
 histories that	now	HISTORY:5
 histories theories	now	HISTORY:2
@@ -984,12 +984,12 @@ historiography	now	HISTORY:12,ARTHIST:3,CHINA:2,FEMGEN:2,TAPS:2
 historiography and	now	ARTHIST:3
 historiography ethnography	all	FEMGEN:22
 historiography of	now	HISTORY:8,ARTHIST:1
-history	now	HISTORY:468,ARTHIST:100,AMSTUD:84,FEMGEN:80,LAW:69
+history	now	HISTORY:468,ARTHIST:100,AMSTUD:84,FEMGEN:80,LAW:69,ENGLISH:65,EDUC:30,OSPFLOR:27,EARTHSYS:25,OSPOXFRD:22,OSPPARIS:21,MED:14,OSPMADRD:14,PSYC:14,CEE:12,OSPBER:11,PEDS:8,CS:7,ESS:6,MATSCI:6,GEOPHYS:5,BIOS:4,GENE:4,GSBGEN:4,ENERGY:3,FINANCE:3,ME:2
 history 1200	now	HISTORY:4
 history a	now	HISTORY:5,CLASSICS:3
 history aesthetic	now	FRENCH:3
 history aesthetics	now	JAPAN:4
-history and	now	HISTORY:47,ANTHRO:20,AMSTUD:18,COMPLIT:18,RELIGST:17
+history and	now	HISTORY:47,ANTHRO:20,AMSTUD:18,COMPLIT:18,RELIGST:17,LAW:16,EDUC:10,EARTHSYS:8,MED:4,OSPBER:3,OSPFLOR:3,OSPPARIS:3,PSYC:3,CS:2,EMED:2,OSPSANTG:2,CEE:1,MI:1,PWR:1
 history anthropology	now	ANTHRO:1
 history as	now	HISTORY:15,ARTHIST:2
 history before	now	HISTORY:2
@@ -1010,11 +1010,11 @@ history etc	now	CHINA:2
 history experiences	now	JAPANLNG:4
 history feminist	all	ARTHIST:22
 history focus	now	HISTORY:1
-history from	now	HISTORY:25,AMSTUD:7,FEMGEN:4,ARCHLGY:2,CHINA:2
+history from	now	HISTORY:25,AMSTUD:7,FEMGEN:4,ARCHLGY:2,CHINA:2,OSPFLOR:1
 history graduate	now	HISTORY:1
 history has	now	HISTORY:7
 history how	now	HISTORY:8
-history in	now	HISTORY:21,AMSTUD:5,FEMGEN:4,RELIGST:4,ARTHIST:3
+history in	now	HISTORY:21,AMSTUD:5,FEMGEN:4,RELIGST:4,ARTHIST:3,OSPBER:1
 history including	now	HISTORY:3,ARTHIST:2
 history instruction	now	EDUC:2
 history interviews	all	FEMGEN:22
@@ -1025,7 +1025,7 @@ history literary	now	HISTORY:2
 history literature	now	CHINA:2
 history majors	now	HISTORY:8
 history manuscript	now	CHINA:2
-history of	now	HISTORY:200,AMSTUD:41,FEMGEN:41,ARTHIST:35,AFRICAAM:31
+history of	now	HISTORY:200,AMSTUD:41,FEMGEN:41,ARTHIST:35,AFRICAAM:31,LAW:19,OSPOXFRD:10,CEE:9,EARTHSYS:9,OSPFLOR:9,EDUC:8,PSYC:8,OSPMADRD:5,OSPPARIS:5,CS:4,ESS:4,BIOS:3,PEDS:3,MED:2,OSPBER:2,ME:1
 history or	now	HISTORY:4
 history painting	now	ARTHIST:1
 history part	now	HISTORY:11
@@ -1083,7 +1083,7 @@ hofmannsthal schnitzler	all	GERMAN:21
 hogarth	all	ARTHIST:22
 hogarth and	all	ARTHIST:22
 hol	now	PHYSICS:9
-hold	now	LAW:11,PHIL:6,CSRE:5,HISTORY:4,ENGLISH:3
+hold	now	LAW:11,PHIL:6,CSRE:5,HISTORY:4,ENGLISH:3,GERMAN:3,GSBGEN:1
 hold people	now	PHIL:4
 holder	all	MS&E:23
 holder dynamics	all	MS&E:23
@@ -1103,7 +1103,7 @@ holistically	now	CEE:1
 holistically considering	now	CEE:1
 holland	all	ARTHIST:20
 holland from	all	ARTHIST:20
-hollywood	now	FILMEDIA:10,AMSTUD:3,HISTORY:2,PWR:2,AFRICAAM:1
+hollywood	now	FILMEDIA:10,AMSTUD:3,HISTORY:2,PWR:2,AFRICAAM:1,CSRE:1
 hollywood studio	all	FILMSTUD:29
 holocaust	now	HISTORY:18,JEWISHST:12,CSRE:2,INTNLREL:2,LAW:1
 holocaust and	now	JEWISHST:6,HISTORY:4
@@ -1115,7 +1115,7 @@ holy	now	HISTORY:8,ARTHIST:5,RELIGST:4,CLASSICS:3
 holy dead	now	RELIGST:3
 holy land	now	HISTORY:4
 hom	now	CEE:5
-home	now	LAW:32,HISTORY:19,CEE:11,EDUC:7,COMPLIT:6
+home	now	LAW:32,HISTORY:19,CEE:11,EDUC:7,COMPLIT:6,MUSIC:6,ARTHIST:5,CSRE:5,EARTHSYS:4,MED:4,CS:3,PSYC:3,GSBGEN:2,ENGR:1,MATSCI:1
 home and	now	SPANLANG:1
 home background	all	ARABLANG:51
 home community	now	EDUC:4
@@ -1146,7 +1146,7 @@ homer hesiod	now	CLASSICS:5
 homer to	now	CLASSICS:2
 homeric	now	CLASSICS:1
 homes	now	CEE:5
-homework	now	CS:13,LAW:9,CEE:7,ME:6,EE:5
+homework	now	CS:13,LAW:9,CEE:7,ME:6,EE:5,MS&E:5,STATS:3,ENERGY:2
 homework and	now	CS:2,ME:1
 homework assignments	now	CEE:5,LAW:5,STATS:1
 homeworks	now	CS:3
@@ -1166,7 +1166,7 @@ homosexuality	now	FEMGEN:1,HISTORY:1
 homotopy	now	MATH:2
 homotopy theory	now	MATH:2
 hon	now	COMM:2
-hone	now	LAW:8,COMM:4,OB:3,STRAMGT:3,CLASSICS:2
+hone	now	LAW:8,COMM:4,OB:3,STRAMGT:3,CLASSICS:2,GSBGEN:2,ARTSTUDI:1,MKTG:1
 hone their	now	LAW:7,MKTG:1
 hone translation	now	CLASSICS:2
 hone well	now	STRAMGT:3
@@ -1177,9 +1177,9 @@ hong	now	LAW:1
 hong kong	now	LAW:1
 honing	now	ARTSTUDI:3,SURG:2
 honing individual	now	SURG:2
-honor	now	LAW:7,URBANST:7,SOC:6,AFRICAAM:5,ETHICSOC:5
+honor	now	LAW:7,URBANST:7,SOC:6,AFRICAAM:5,ETHICSOC:5,HISTORY:5,EDUC:4,CEE:3,EARTHSYS:3,CHEMENG:2,PEDS:2,PSYC:2
 honor his	now	PSYC:2
-honors	now	URBANST:7,LAW:6,SOC:6,ETHICSOC:5,EDUC:4
+honors	now	URBANST:7,LAW:6,SOC:6,ETHICSOC:5,EDUC:4,FEMGEN:4,HUMBIO:4,EARTHSYS:3,CEE:2,CHEMENG:2,PEDS:2
 honors essay	now	ENGLISH:1
 honors in	now	PHIL:1
 honors math	now	MATH:2
@@ -1187,13 +1187,13 @@ honors mathematics	now	MATH:2
 honors multivariable	all	MATH:21
 honors or	now	SOC:4
 honors pass	now	LAW:6
-honors program	now	SOC:5,EARTHSYS:3,INTNLREL:2,EDUC:1,FEMGEN:1
+honors program	now	SOC:5,EARTHSYS:3,INTNLREL:2,EDUC:1,FEMGEN:1,PSYCH:1
 honors project	now	HUMBIO:2,SYMSYS:2
 honors research	now	CHEMENG:2,LINGUIST:1,PSYCH:1
 honors seminar	now	AMSTUD:2,PUBLPOL:1
 honors students	now	ETHICSOC:4,POLISCI:3,PHIL:2,DLCL:1
 honors theses	now	FEMGEN:3,CSRE:1
-honors thesis	now	URBANST:6,ETHICSOC:4,AFRICAAM:3,AMSTUD:3,HUMBIO:3
+honors thesis	now	URBANST:6,ETHICSOC:4,AFRICAAM:3,AMSTUD:3,HUMBIO:3,CEE:2,EDUC:2
 honors track	all	POLISCI:29
 honors workshop	now	FEMGEN:2
 hook	now	ENGLISH:4,FEMGEN:4
@@ -1201,11 +1201,11 @@ hooks	now	ENGLISH:4,FEMGEN:4
 hoover	now	HISTORY:5
 hoover archives	now	HISTORY:2
 hoover institution	now	HISTORY:2
-hop	now	DANCE:8,MUSIC:6,AFRICAAM:4,GERMAN:4,EDUC:3
+hop	now	DANCE:8,MUSIC:6,AFRICAAM:4,GERMAN:4,EDUC:3,PWR:2,AMSTUD:1
 hop and	now	MUSIC:3,DANCE:1
 hop dance	now	DANCE:1
 hop film	all	MUSIC:26
-hope	now	LAW:13,EDUC:8,GERMAN:7,COMPLIT:6,PHIL:6
+hope	now	LAW:13,EDUC:8,GERMAN:7,COMPLIT:6,PHIL:6,AFRICAAM:5,CLASSICS:5,CS:4,PWR:4,CEE:3
 hope that	now	EDUC:4,SOC:2
 hope to	now	LAW:7,PHIL:3,CS:2,CSRE:1
 hopefulness	now	FILMEDIA:4
@@ -1235,7 +1235,7 @@ horse	all	PE:28,ATHLETIC:20
 horse care	all	PE:22
 horsemanship	all	PE:35,ATHLETIC:23
 hospice	now	MED:1
-hospital	now	MED:16,PEDS:10,EMED:9,PSYC:5,PUBLPOL:5
+hospital	now	MED:16,PEDS:10,EMED:9,PSYC:5,PUBLPOL:5,SURG:4,BIOE:3,HISTORY:3,MS&E:3,ECON:2,HUMBIO:2,OSPPARIS:2,LAW:1
 hospital and	now	PEDS:4,MED:3
 hospital or	now	MED:1
 hospital procedures	all	HRP:31,SPANLANG:31
@@ -1243,10 +1243,10 @@ hospital surge	now	EMED:2,PUBLPOL:2
 hospitality	all	OSPPARIS:20
 hospitality administration	all	OSPPARIS:20
 hospitalized	now	PEDS:1
-hospitals	now	PSYC:3,PUBLPOL:3,ECON:2,EMED:2,HISTORY:2
+hospitals	now	PSYC:3,PUBLPOL:3,ECON:2,EMED:2,HISTORY:2,MED:2,PEDS:2,OSPPARIS:1
 hospitals academia	now	EMED:2
 hospitals and	all	HISTORY:21
-host	now	HISTORY:6,LAW:5,CEE:4,CS:3,EARTHSYS:3
+host	now	HISTORY:6,LAW:5,CEE:4,CS:3,EARTHSYS:3,GSBGEN:3,CSRE:2,BIO:1,BIOE:1,HUMBIO:1,MI:1
 host and	all	MI:29
 host defense	now	BIOE:1
 host of	now	HISTORY:4,LAW:2
@@ -1268,14 +1268,14 @@ hou	all	FILMSTUD:33
 hou hsiao	all	FILMSTUD:33
 houda	now	FRENCH:2
 houda benyamina	now	FRENCH:2
-hour	now	LAW:61,EDUC:7,PEDS:6,SPANLANG:6,CHEM:5
+hour	now	LAW:61,EDUC:7,PEDS:6,SPANLANG:6,CHEM:5,MED:5,CHPR:4,COMM:4,GEOPHYS:4,INDE:4,MUSIC:4,ATHLETIC:3,CME:3,EMED:3,ENGLISH:3,CS:2,MS&E:2,OB:2,OSPPARIS:2,CEE:1,ENERGY:1,GSBGEN:1
 hour and	all	LAW:39
 hour crisis	all	POLISCI:31
 hour on	now	LAW:3
 hour seminar	now	PEDS:1
 hour sessions	now	LAW:2
 hour weekly	now	EDUC:3
-hours	now	LAW:47,SPANLANG:5,ATHLETIC:3,CHPR:3,CME:3
+hours	now	LAW:47,SPANLANG:5,ATHLETIC:3,CHPR:3,CME:3,EDUC:3,INDE:3,MUSIC:3,EMED:2,ENGLISH:2,GEOPHYS:2,HUMBIO:2,JAPAN:2,MED:2,OB:2,OSPPARIS:2,CEE:1
 hours and	now	ATHLETIC:1
 hours because	now	LAW:30
 hours enrollment	now	LAW:3
@@ -1285,8 +1285,8 @@ hours of	now	LAW:34,CHPR:3,JAPAN:2,ATHLETIC:1
 hours per	now	LAW:39,CME:3,EDUC:2
 hours second	now	LAW:30
 hours with	now	URBANST:1
-hous	now	CEE:7,ENERGY:6,HISTORY:4,ARTHIST:2,CLASSICS:2
-house	now	LAW:19,CEE:8,ENERGY:6,ENGLISH:6,ARTHIST:5
+hous	now	CEE:7,ENERGY:6,HISTORY:4,ARTHIST:2,CLASSICS:2,LAW:1
+house	now	LAW:19,CEE:8,ENERGY:6,ENGLISH:6,ARTHIST:5,HISTORY:5,MED:5,EDUC:4,SIW:4,CSRE:3,GSBGEN:2
 house and	now	LAW:1
 house counsel	now	LAW:9
 house dialogues	now	CEE:6,ENERGY:6
@@ -1297,33 +1297,33 @@ house roles	now	LAW:1
 house seminar	now	EDUC:3,CSRE:2
 house staff	now	MED:3
 housed	now	LAW:2
-household	now	ECON:8,ARCHLGY:5,HISTORY:5,ANTHRO:3,EARTHSYS:3
+household	now	ECON:8,ARCHLGY:5,HISTORY:5,ANTHRO:3,EARTHSYS:3,SOC:3,FINANCE:2,MGTECON:2,CEE:1
 households	now	ECON:5,CEE:1
-houses	now	CEE:7,ENERGY:6,HISTORY:4,ARTHIST:2,CLASSICS:2
+houses	now	CEE:7,ENERGY:6,HISTORY:4,ARTHIST:2,CLASSICS:2,LAW:1
 houses hideaways	all	ARTHIST:26
 houses with	now	CEE:6,ENERGY:6
-housing	now	LAW:19,URBANST:16,PUBLPOL:10,CSRE:7,EARTHSYS:7
+housing	now	LAW:19,URBANST:16,PUBLPOL:10,CSRE:7,EARTHSYS:7,ECON:5,MGTECON:5,CEE:4,SOC:4,FINANCE:2,GSBGEN:1,PEDS:1
 housing act	now	LAW:2
 housing affordability	now	PUBLPOL:2
 housing and	now	LAW:5,PUBLPOL:4,URBANST:4,EARTHSYS:3,ECON:2
 housing eviction	all	LAW:39
 housing food	now	PEDS:1
 housing projects	now	SOC:2
-how	now	HISTORY:342,LAW:257,ENGLISH:200,POLISCI:141,FEMGEN:135
-how a	now	HISTORY:4,LAW:4,ENGLISH:3,ANTHRO:2,CS:2
+how	now	HISTORY:342,LAW:257,ENGLISH:200,POLISCI:141,FEMGEN:135,CSRE:133,EDUC:129,CS:111,PWR:94,CEE:77,EARTHSYS:76,BIOS:57,PSYC:47,MED:44,ESS:41,GSBGEN:41,OSPFLOR:40,MS&E:39,MATSCI:30,STRAMGT:30,BIOE:29,OB:29,OSPOXFRD:26,PEDS:26,GEOPHYS:24,OSPPARIS:23,OSPBER:21,OIT:20,GENE:19,FINANCE:18,ENERGY:8
+how a	now	HISTORY:4,LAW:4,ENGLISH:3,ANTHRO:2,CS:2,ARTHIST:1,ECON:1
 how accurate	now	COMM:2,POLISCI:2
 how agencies	now	CEE:2
 how algorithms	now	COMM:2
 how american	now	AMSTUD:5,HISTORY:4,JEWISHST:2
 how americans	now	HISTORY:6
 how an	all	LAW:25
-how and	now	HISTORY:12,LAW:10,COMPLIT:4,ENGLISH:4,POLISCI:4
+how and	now	HISTORY:12,LAW:10,COMPLIT:4,ENGLISH:4,POLISCI:4,SOC:4,EARTHSYS:3,EDUC:3,PWR:3,OB:2
 how animals	all	BIOHOPK:32
 how anthropological	now	ANTHRO:3
 how anthropologists	now	ANTHRO:5
 how archaeologists	now	ARCHLGY:7,ANTHRO:5
 how archaeology	all	ANTHRO:20
-how are	now	ANTHRO:5,ENGLISH:5,CSRE:4,ILAC:4,PHYSICS:4
+how are	now	ANTHRO:5,ENGLISH:5,CSRE:4,ILAC:4,PHYSICS:4,FINANCE:3,LAW:3,CEE:2,EE:2,EDUC:1
 how art	now	ARTHIST:6,OSPFLOR:1
 how artists	now	ARTHIST:4,CSRE:4,AFRICAAM:3
 how being	now	COMM:2
@@ -1332,7 +1332,7 @@ how bim	now	CEE:2
 how biological	now	HUMBIO:1
 how black	now	AFRICAAM:9
 how business	now	LAW:3
-how can	now	HISTORY:19,PHIL:17,CS:15,ENGLISH:15,PSYCH:13
+how can	now	HISTORY:19,PHIL:17,CS:15,ENGLISH:15,PSYCH:13,POLISCI:12,LAW:11,MED:6,CEE:5,EDUC:5,PWR:5,EARTHSYS:4,EE:2,GSBGEN:1,OB:1,STRAMGT:1
 how certain	now	ARCHLGY:2
 how changes	now	EDUC:2,SOC:2
 how changing	now	HISTORY:4
@@ -1353,13 +1353,13 @@ how cultural	now	CSRE:4,FEMGEN:3,ANTHRO:1,LAW:1
 how culture	now	OB:4,FEMGEN:3,CSRE:2,ENGR:2
 how dance	all	TAPS:31,DANCE:21
 how demographic	all	SOC:27
-how did	now	HISTORY:72,AFRICAAM:10,ARTHIST:10,CLASSICS:10,ENGLISH:10
-how different	now	HISTORY:8,ANTHRO:5,COMPLIT:4,ENGLISH:4,LAW:3
+how did	now	HISTORY:72,AFRICAAM:10,ARTHIST:10,CLASSICS:10,ENGLISH:10,LAW:1
+how different	now	HISTORY:8,ANTHRO:5,COMPLIT:4,ENGLISH:4,LAW:3,HUMBIO:2,PWR:2,STRAMGT:2,EDUC:1
 how differing	now	LAW:1
 how diseases	now	INDE:10
 how diverse	all	ANTHRO:24
-how do	now	ENGLISH:36,HISTORY:32,POLISCI:29,COMPLIT:27,CSRE:26
-how does	now	ENGLISH:21,COMPLIT:20,POLISCI:17,FRENCH:15,ARTHIST:13
+how do	now	ENGLISH:36,HISTORY:32,POLISCI:29,COMPLIT:27,CSRE:26,LAW:18,PWR:14,CS:13,EDUC:11,EARTHSYS:9,PSYC:7,GSBGEN:6,ESS:5,GENE:5,OB:3,AA:2,EE:2,ENGR:2,FINANCE:2,MED:2,CEE:1,MGTECON:1,STRAMGT:1
+how does	now	ENGLISH:21,COMPLIT:20,POLISCI:17,FRENCH:15,ARTHIST:13,LAW:12,PSYC:7,PWR:5,ENGR:3,MGTECON:3,BIOE:2,MED:2,CEE:1,EDUC:1,GSBGEN:1
 how each	now	ENGLISH:1
 how eastern	all	ARTHIST:22
 how economic	now	PUBLPOL:3,ECON:2
@@ -1389,8 +1389,8 @@ how inequality	now	SOC:1
 how installed	all	ENERGY:24
 how international	now	LAW:2
 how interpretations	all	ANTHRO:24
-how is	now	ENGLISH:6,ANTHRO:5,ARTHIST:5,LAW:5,COMPLIT:4
-how it	now	LAW:13,HISTORY:11,ARTHIST:5,CS:5,POLISCI:5
+how is	now	ENGLISH:6,ANTHRO:5,ARTHIST:5,LAW:5,COMPLIT:4,FRENCH:4,OSPPARIS:3,CEE:1
+how it	now	LAW:13,HISTORY:11,ARTHIST:5,CS:5,POLISCI:5,PWR:5,CEE:4,ENGLISH:4,SOC:4,EE:3,STRAMGT:3,GSBGEN:2,MED:1,OB:1
 how its	now	POLISCI:3
 how japan	now	HISTORY:2
 how language	all	LINGUIST:37,EDUC:23
@@ -1407,7 +1407,7 @@ how markets	now	LAW:3
 how materials	now	MATSCI:2
 how media	now	COMM:4
 how microorganisms	now	EARTHSYS:2,ESS:2
-how might	now	COMPLIT:6,ANTHRO:5,CS:5,ARTHIST:3,CLASSICS:3
+how might	now	COMPLIT:6,ANTHRO:5,CS:5,ARTHIST:3,CLASSICS:3,CSRE:3,CEE:2
 how modern	now	HISTORY:3,CHINA:2
 how molecular	now	CHEM:2
 how much	now	LAW:10,PHIL:4,POLISCI:4,SOC:3,EE:1
@@ -1420,7 +1420,7 @@ how osteoarchaeologists	all	ANTHRO:22
 how our	now	POLISCI:7,CSRE:4,PHIL:3,SOC:3,PWR:1
 how paris	now	FRENCH:1
 how patterns	now	BIO:4
-how people	now	HISTORY:9,ANTHRO:7,EDUC:5,CSRE:4,PUBLPOL:3
+how people	now	HISTORY:9,ANTHRO:7,EDUC:5,CSRE:4,PUBLPOL:3,INTLPOL:2
 how performance	now	TAPS:2
 how personal	now	CSRE:1
 how physical	now	BIO:2
@@ -1437,7 +1437,7 @@ how projects	now	CEE:2
 how psychological	now	PSYCH:2
 how question	now	COMM:2,POLISCI:2
 how questions	all	ANTHRO:24
-how race	now	CSRE:11,AFRICAAM:3,ANTHRO:3,FEMGEN:3,PWR:1
+how race	now	CSRE:11,AFRICAAM:3,ANTHRO:3,FEMGEN:3,PWR:1,SOC:1
 how racial	now	CSRE:2
 how religion	now	RELIGST:4
 how resilient	now	POLISCI:2
@@ -1447,7 +1447,7 @@ how schools	now	EDUC:2
 how science	now	HISTORY:3
 how scientific	now	GEOPHYS:3
 how sex	now	FEMGEN:5,HISTORY:4,CHINA:2
-how should	now	LAW:14,PHIL:11,POLISCI:8,ETHICSOC:7,FRENCH:3
+how should	now	LAW:14,PHIL:11,POLISCI:8,ETHICSOC:7,FRENCH:3,HISTORY:3,EARTHSYS:1,STRAMGT:1
 how significant	now	STRAMGT:1
 how sleep	now	PSYC:2
 how social	now	SOC:9,CSRE:4,EDUC:2,LAW:2
@@ -1461,22 +1461,22 @@ how technologies	now	COMM:2
 how technology	now	LAW:3
 how terms	now	PWR:1
 how that	now	LAW:3,PWR:2
-how the	now	HISTORY:55,LAW:34,ENGLISH:20,AFRICAAM:17,AMSTUD:17
+how the	now	HISTORY:55,LAW:34,ENGLISH:20,AFRICAAM:17,AMSTUD:17,CSRE:13,INDE:11,CS:8,OSPFLOR:8,OSPPARIS:7,PSYC:7,OSPBER:6,OSPOXFRD:6,MED:5,PWR:5,ESS:4,MS&E:4,BIOE:3,EARTHSYS:3,GSBGEN:3,ACCT:2,CEE:2,EDUC:2,EMED:2,GEOPHYS:2,MATSCI:2,STRAMGT:2,FINANCE:1
 how their	now	EDUC:1,STRAMGT:1
 how theory	all	ANTHRO:21
-how these	now	HISTORY:16,ENGLISH:11,LAW:11,CSRE:10,SOC:9
-how they	now	LAW:19,HISTORY:17,ANTHRO:10,CEE:10,COMPLIT:10
+how these	now	HISTORY:16,ENGLISH:11,LAW:11,CSRE:10,SOC:9,ARTHIST:8,EDUC:7,ESS:5,CEE:4,PWR:4,BIOS:3,OIT:2
+how they	now	LAW:19,HISTORY:17,ANTHRO:10,CEE:10,COMPLIT:10,CSRE:10,POLISCI:9,EARTHSYS:7,BIOS:5,GEOPHYS:5,EDUC:4,CS:3,EE:3,ESS:3,OIT:3,EMED:2,GENE:2,GSBGEN:2,MED:2,MS&E:2,PEDS:2,PWR:2,STRAMGT:2
 how this	now	HISTORY:7,RELIGST:4,ACCT:3,LAW:3,FRENCH:2
 how those	now	LAW:6,AMSTUD:2,COMM:2,POLISCI:2,RELIGST:1
 how thought	all	ANTHRO:20
-how to	now	LAW:63,EDUC:42,CS:37,ENGLISH:32,HISTORY:31
+how to	now	LAW:63,EDUC:42,CS:37,ENGLISH:32,HISTORY:31,BIOS:25,POLISCI:23,CEE:20,MS&E:19,PSYCH:19,BIO:18,EARTHSYS:18,BIOE:15,PSYC:15,STRAMGT:15,ENGR:14,MED:14,PEDS:14,GSBGEN:12,ESS:10,OB:10,OIT:9,PWR:9,FINANCE:7,GENE:7,OSPPARIS:4,GEOPHYS:3,OSPOXFRD:3,ENERGY:2
 how understanding	now	PHIL:3
 how various	now	ARCHLGY:2,LAW:2
 how venture	now	STRAMGT:1
 how vulnerable	all	PEDS:25
 how wars	now	HISTORY:2
 how was	now	CLASSICS:3,HISTORY:2
-how we	now	PHIL:13,CSRE:10,SOC:9,ENGLISH:8,GERMAN:7
+how we	now	PHIL:13,CSRE:10,SOC:9,ENGLISH:8,GERMAN:7,LAW:7,CEE:6,EDUC:6,PWR:6,CS:5,PSYC:3,GSBGEN:2,EARTHSYS:1
 how well	now	LAW:4,PUBLPOL:3
 how were	now	HISTORY:4
 how western	now	HISTORY:2
@@ -1489,7 +1489,7 @@ how writers	now	COMPLIT:3
 how writing	all	LINGUIST:20
 how you	now	OB:4,GSBGEN:3,MKTG:2,OIT:1
 howard	now	EDUC:1
-however	now	LAW:34,HISTORY:13,CEE:9,POLISCI:9,CS:8
+however	now	LAW:34,HISTORY:13,CEE:9,POLISCI:9,CS:8,BIOS:7,AA:6,EDUC:6,GERMAN:6,PSYC:6,ARTHIST:5,RELIGST:5,MED:4,STRAMGT:4,GSBGEN:3,BIOE:2,MGTECON:2,MS&E:1,OB:1
 however at	now	MUSIC:1
 however beyond	all	ANTHRO:22
 however different	now	HISTORY:2
@@ -1504,11 +1504,11 @@ hrp	now	HRP:3
 hsiao	all	FILMSTUD:33
 hsiao hsien	all	FILMSTUD:33
 hsien	all	FILMSTUD:33
-html	now	MUSIC:36,PEDS:12,MED:3,BIOE:2,CS:2
+html	now	MUSIC:36,PEDS:12,MED:3,BIOE:2,CS:2,OIT:2,PWR:2,ME:1
 html for	now	MUSIC:36
 html prerequisites	now	PEDS:7
 html to	now	OIT:2,BIOE:1,ME:1,MED:1
-http	now	LAW:166,PWR:165,MUSIC:129,MATH:44,CS:33
+http	now	LAW:166,PWR:165,MUSIC:129,MATH:44,CS:33,EARTHSYS:27,MED:21,PEDS:18,BIO:14,ENGR:14,STATS:14,CEE:13,JAPANLNG:13,BIOE:12,MS&E:10,EDUC:9,SURG:9,PSYC:7,EMED:6,OSPFLOR:5,GEOPHYS:4,ESS:3,GSBGEN:2,OIT:2
 http bay	all	GEOPHYS:32,ESS:30,PUBLPOL:27,CEE:24
 http biodesign	now	OIT:2,BIOE:1,ME:1,MED:1
 http biohonors	all	BIO:44
@@ -1531,7 +1531,7 @@ http statweb	all	STATS:36,MATH:28
 http tinyurl	now	MUSIC:1
 http ual	all	PWR:239
 http www	now	LAW:3,PWR:3,ARTSTUDI:2,ENGR:2,MUSIC:1
-https	now	LAW:163,PWR:162,MUSIC:74,MATH:44,CS:29
+https	now	LAW:163,PWR:162,MUSIC:74,MATH:44,CS:29,EARTHSYS:27,MED:17,BIO:14,STATS:14,CEE:13,CSRE:11,MS&E:10,EDUC:8,CME:7,ENGR:6,SURG:6,ESS:3,GSBGEN:2
 https app	now	HUMBIO:2
 https biology	now	BIO:3
 https ccrma	now	MUSIC:5,CS:2
@@ -1540,7 +1540,7 @@ https earth	now	EARTHSYS:3
 https economics	now	ECON:10
 https energy	now	CEE:2
 https engineering	now	MATH:6,CME:3
-https forms	now	MATH:37,GERMAN:7,CS:6,EARTHSYS:6,FEMGEN:6
+https forms	now	MATH:37,GERMAN:7,CS:6,EARTHSYS:6,FEMGEN:6,HISTORY:6,CSRE:5,MED:5,MS&E:5,LAW:4,CEE:2
 https goo	now	EARTHSYS:2
 https haas	now	COMM:2
 https hopkinsmarinestation	now	BIO:8
@@ -1576,25 +1576,25 @@ hughes	now	ENGLISH:3
 hugo	now	ENGLISH:3
 huidobro	now	ILAC:4
 huidobro borges	now	ILAC:2
-human	now	HISTORY:71,LAW:66,CS:62,ENGLISH:55,HUMBIO:44
+human	now	HISTORY:71,LAW:66,CS:62,ENGLISH:55,HUMBIO:44,ANTHRO:42,EARTHSYS:42,PSYCH:41,CEE:32,EDUC:23,PSYC:23,MED:21,SURG:21,BIOE:19,ESS:18,OSPFLOR:16,BIOS:13,PWR:12,OSPOXFRD:11,GSBGEN:10,AA:9,ME:9,CHPR:8,OSPPARIS:8,OB:6,OSPMADRD:6,GEOPHYS:3,MKTG:2,STRAMGT:1
 human action	now	MS&E:2
 human activities	now	CEE:4,ESS:4
 human agencies	now	ANTHRO:1
 human agency	now	PHIL:1
 human anatomy	now	SURG:13,BIOE:3,RAD:3,ARTSTUDI:2
-human and	now	EARTHSYS:8,MED:7,COMPLIT:5,ANTHRO:4,BIOE:2
+human and	now	EARTHSYS:8,MED:7,COMPLIT:5,ANTHRO:4,BIOE:2,MI:2,CSRE:1,EE:1,ME:1
 human animal	all	ANTHRO:60,ARCHLGY:27
 human animals	now	PHIL:1
 human autecology	all	ANTHRO:25
-human behavior	now	GSBGEN:3,PSYCH:3,ARCHLGY:2,LAW:2,SYMSYS:2
+human behavior	now	GSBGEN:3,PSYCH:3,ARCHLGY:2,LAW:2,SYMSYS:2,MUSIC:1
 human behavioral	now	BIO:1,HUMBIO:1
-human beings	now	PHIL:6,HISTORY:5,ETHICSOC:3,OSPMADRD:2,POLISCI:2
-human biology	now	HUMBIO:28,BIO:3,PSYC:3,CHPR:2,EARTHSYS:2
+human beings	now	PHIL:6,HISTORY:5,ETHICSOC:3,OSPMADRD:2,POLISCI:2,PWR:2,HUMBIO:1
+human biology	now	HUMBIO:28,BIO:3,PSYC:3,CHPR:2,EARTHSYS:2,FEMGEN:2,MED:1,MI:1,OSPOXFRD:1,PSYCH:1
 human body	now	SURG:6,HISTORY:3,CHINA:2,JAPAN:2
 human bones	all	ANTHRO:22
 human brain	now	PSYCH:3
 human capital	now	ECON:3
-human centered	now	CS:8,CEE:6,EARTHSYS:4,EDUC:3,CLASSICS:2
+human centered	now	CS:8,CEE:6,EARTHSYS:4,EDUC:3,CLASSICS:2,LAW:2,MKTG:2
 human characteristics	all	LINGUIST:20
 human cognition	now	PSYCH:3,SYMSYS:1
 human communication	now	COMM:2,GERMAN:1
@@ -1620,7 +1620,7 @@ human genetics	now	GENE:2
 human genome	now	HUMBIO:1
 human geography	now	HISTORY:2
 human group	now	ANTHRO:1
-human health	now	CEE:5,EARTHSYS:5,ANTHRO:3,BIOE:3,ESS:3
+human health	now	CEE:5,EARTHSYS:5,ANTHRO:3,BIOE:3,ESS:3,HUMBIO:3,EMED:2,INDE:1
 human herpes	all	MI:22
 human history	now	HISTORY:4,ARCHLGY:2
 human identity	now	PUBLPOL:2
@@ -1663,7 +1663,7 @@ human representations	now	COMM:2
 human reproduction	now	LAW:2
 human resource	now	EDUC:1
 human resources	now	ECON:1
-human rights	now	LAW:32,HISTORY:14,INTNLREL:13,INTLPOL:9,CSRE:6
+human rights	now	LAW:32,HISTORY:14,INTNLREL:13,INTLPOL:9,CSRE:6,ANTHRO:5,OSPFLOR:5,MED:2,OSPSANTG:2
 human robot	now	CS:1
 human sexuality	now	FEMGEN:3,HISTORY:2,RELIGST:2
 human skeletal	all	ANTHRO:46,BIO:22
@@ -1689,7 +1689,7 @@ humanist	now	ENGLISH:6,DLCL:4,ANTHRO:2,CLASSICS:2,ARTHIST:1
 humanist revival	all	ARTHIST:22
 humanistic	now	ENGLISH:5
 humanists	now	DLCL:4
-humanitarian	now	INTNLREL:8,HISTORY:5,LAW:4,PUBLPOL:3,JEWISHST:2
+humanitarian	now	INTNLREL:8,HISTORY:5,LAW:4,PUBLPOL:3,JEWISHST:2,PEDS:2,ANTHRO:1
 humanitarian aid	all	ANTHRO:35
 humanitarian assistance	all	PHIL:26
 humanitarian constituent	now	ANTHRO:1
@@ -1700,22 +1700,22 @@ humanitarian war	now	INTNLREL:2
 humanitarianism	all	ANTHRO:48
 humanitarianism can	all	ANTHRO:35
 humanitarianism charity	all	ANTHRO:41
-humaniti	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11
-humanitie	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11
-humanities	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11
+humaniti	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11,CLASSICS:10,LAW:3,CEE:2,INDE:2,OSPPARIS:2,PEDS:2,OSPBER:1
+humanitie	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11,CLASSICS:10,LAW:3,CEE:2,INDE:2,OSPPARIS:2,PEDS:2,OSPBER:1
+humanities	now	ENGLISH:30,CSRE:12,HISTORY:12,COMPLIT:11,EDUC:11,CLASSICS:10,LAW:3,CEE:2,INDE:2,OSPPARIS:2,PEDS:2,OSPBER:1
 humanities 2	all	OSPBER:28
-humanities and	now	ANTHRO:7,CSRE:6,ENGLISH:6,FRENCH:5,ITALIAN:4
+humanities and	now	ANTHRO:7,CSRE:6,ENGLISH:6,FRENCH:5,ITALIAN:4,EDUC:3,CEE:2
 humanities core	now	COMPLIT:4,CLASSICS:3,HISTORY:3,CHINA:2,JAPAN:2
 humanities medicine	all	ANTHRO:24
 humanities research	now	ENGLISH:3,DLCL:1
 humanities the	now	JAPAN:2
 humanitiescore	now	COMPLIT:4
 humanitiescore stanford	now	COMPLIT:4
-humanity	now	HISTORY:11,ENGLISH:8,CLASSICS:5,LAW:5,COMPLIT:4
+humanity	now	HISTORY:11,ENGLISH:8,CLASSICS:5,LAW:5,COMPLIT:4,AFRICAAM:3,EARTHSYS:1
 humanity and	now	PUBLPOL:2,HISTORY:1
 humanity in	all	ANTHRO:35
 humanoid	now	CS:1
-humans	now	HISTORY:13,CS:11,ENGLISH:10,PSYCH:9,BIO:8
+humans	now	HISTORY:13,CS:11,ENGLISH:10,PSYCH:9,BIO:8,COMM:6,OSPFLOR:5,EARTHSYS:4,LAW:4,PWR:4,EDUC:2,ESS:2,MED:2
 humans adapt	now	COMM:2
 humans and	now	LAW:3,BIO:1,HUMBIO:1,PWR:1
 humans beginnings	now	ARCHLGY:2,CHINA:2
@@ -1746,10 +1746,10 @@ humorou	now	JAPAN:2
 humorous	now	JAPAN:2
 humorous and	all	FILMSTUD:24
 humorous personal	now	JAPAN:2
-hundred	now	HISTORY:7,LAW:6,ARTHIST:4,RELIGST:4,CLASSICS:3
+hundred	now	HISTORY:7,LAW:6,ARTHIST:4,RELIGST:4,CLASSICS:3,ITALIAN:3,OIT:2,BIOE:1,ME:1,MED:1
 hundred years	now	HISTORY:2,ITALIAN:2,ARTHIST:1
-hundreds	now	LAW:5,ARTHIST:3,INTLPOL:2,OIT:2,STATS:2
-hundreds of	now	LAW:4,INTLPOL:2,OIT:2,BIOE:1,ME:1
+hundreds	now	LAW:5,ARTHIST:3,INTLPOL:2,OIT:2,STATS:2,BIOE:1,ME:1,MED:1
+hundreds of	now	LAW:4,INTLPOL:2,OIT:2,BIOE:1,ME:1,MED:1
 hungarian	all	SPECLANG:150,FILMSTUD:40
 hungarian culture	all	SPECLANG:23
 hungarian czech	all	FILMSTUD:40
@@ -1788,7 +1788,7 @@ hvac	now	CEE:4
 hvac lighting	now	CEE:2
 hvac systems	now	CEE:2
 hwang	now	MED:2
-hybrid	now	ARTSTUDI:7,ENGLISH:7,FILMEDIA:4,GSBGEN:4,MED:3
+hybrid	now	ARTSTUDI:7,ENGLISH:7,FILMEDIA:4,GSBGEN:4,MED:3,STATS:3,AA:2,AMSTUD:2,CEE:2,EDUC:2,LAW:2
 hybrid and	now	ILAC:1
 hybrid cars	all	EE:20
 hybrid rockets	now	AA:2
@@ -1808,7 +1808,7 @@ hydroelectric wind	now	CEE:4
 hydrogel	now	MATSCI:3
 hydrogels	now	MATSCI:3
 hydrogels and	now	MATSCI:2
-hydrogen	now	CEE:4,PHYSICS:3,CHEM:1,CHEMENG:1,EE:1
+hydrogen	now	CEE:4,PHYSICS:3,CHEM:1,CHEMENG:1,EE:1,MATSCI:1
 hydrogen atom	now	PHYSICS:2
 hydrogeology	now	CEE:2,ESS:2
 hydrologic	now	CEE:4
@@ -1830,17 +1830,17 @@ hypergeometric	now	STATS:2
 hypersonic	now	AA:2
 hypertension	now	MED:3
 hypocrisy	all	PSYCH:28
-hypothes	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3
-hypothese	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3
-hypotheses	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3
+hypothes	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3,ANTHRO:2,EARTHSYS:2,BIOS:1,ESS:1
+hypothese	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3,ANTHRO:2,EARTHSYS:2,BIOS:1,ESS:1
+hypotheses	now	SOC:6,STRAMGT:4,BIO:3,PHIL:3,PSYCH:3,ANTHRO:2,EARTHSYS:2,BIOS:1,ESS:1
 hypotheses about	all	LINGUIST:22
 hypotheses and	now	ANTHRO:2,SOC:2,BIO:1
 hypotheses learning	now	BIO:1
 hypotheses probability	now	SOC:2
 hypotheses t	all	STATS:30
-hypothesi	now	STATS:10,ECON:6,LAW:4,OIT:4,BIO:3
-hypothesis	now	STATS:10,ECON:6,LAW:4,OIT:4,BIO:3
-hypothesis testing	now	STATS:8,ECON:5,OIT:4,LAW:2,BIO:1
+hypothesi	now	STATS:10,ECON:6,LAW:4,OIT:4,BIO:3,EE:3,PHIL:3,ENGR:2,PHYSICS:2,ME:1,MGTECON:1
+hypothesis	now	STATS:10,ECON:6,LAW:4,OIT:4,BIO:3,EE:3,PHIL:3,ENGR:2,PHYSICS:2,ME:1,MGTECON:1
+hypothesis testing	now	STATS:8,ECON:5,OIT:4,LAW:2,BIO:1,MGTECON:1,POLISCI:1
 hypothesis tests	now	STATS:2
 hypothesize	now	BIO:2
 hypothesize about	now	BIO:2

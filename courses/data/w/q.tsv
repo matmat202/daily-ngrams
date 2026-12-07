@@ -26,7 +26,7 @@ quadrature	now	CME:1
 quadrature numerical	now	CME:1
 qualifi	now	OSPBER:2
 qualifie	now	OSPBER:2
-qualified	now	LAW:5,CS:3,MATH:2,POLISCI:2,SYMSYS:2
+qualified	now	LAW:5,CS:3,MATH:2,POLISCI:2,SYMSYS:2,CHEM:1
 qualified computer	now	CS:3
 qualified graduate	now	CHEM:1
 qualified offer	now	MATH:2
@@ -35,13 +35,13 @@ qualifies	now	OSPBER:2
 qualifies students	now	OSPBER:2
 qualify	now	LAW:6
 qualify for	now	LAW:2
-qualifying	now	ANTHRO:4,BIO:3,EDUC:3,ENGLISH:3,CEE:2
+qualifying	now	ANTHRO:4,BIO:3,EDUC:3,ENGLISH:3,CEE:2,LINGUIST:1
 qualifying carpools	now	BIO:3
 qualifying examination	now	ANTHRO:2
 qualifying paper	now	ANTHRO:3,EDUC:2
 qualifying papers	now	LINGUIST:1
 qualifying written	now	ANTHRO:2
-qualitative	now	EDUC:10,SOC:9,LAW:8,COMM:6,CHEM:4
+qualitative	now	EDUC:10,SOC:9,LAW:8,COMM:6,CHEM:4,APPPHYS:3,CHPR:3,MED:3,PEDS:3,HUMBIO:2,OB:2,CEE:1,ME:1
 qualitative analysis	now	EDUC:2
 qualitative and	now	CHEM:3,SOC:3
 qualitative data	now	PEDS:2
@@ -54,20 +54,20 @@ qualiti	now	ENGLISH:6,CLASSICS:3,HISTORY:2
 qualitie	now	ENGLISH:6,CLASSICS:3,HISTORY:2
 qualities	now	ENGLISH:6,CLASSICS:3,HISTORY:2
 qualities of	now	CLASSICS:2
-quality	now	CEE:18,LAW:18,MED:15,CS:8,EARTHSYS:6
-quality and	now	MED:4,CEE:3,LAW:3,ARTSTUDI:2,COMM:2
+quality	now	CEE:18,LAW:18,MED:15,CS:8,EARTHSYS:6,EE:6,HRP:6,POLISCI:6,BIOE:5,ECON:5,MS&E:5,EDUC:4,INDE:4,CHPR:3,COMM:3,CSRE:3,DANCE:3,EMED:3,GEOPHYS:3,ACCT:2,OSPPARIS:2,PWR:2,ESS:1,GSBGEN:1,STRAMGT:1
+quality and	now	MED:4,CEE:3,LAW:3,ARTSTUDI:2,COMM:2,EARTHSYS:2,ECON:2
 quality environment	now	CEE:2
 quality hands	now	LINGUIST:2
 quality improvement	now	MED:8
 quality including	all	CEE:24
 quality measurement	now	HRP:3
 quality metrics	now	EE:3
-quality of	now	LAW:13,POLISCI:5,CEE:4,CSRE:2,EARTHSYS:2
+quality of	now	LAW:13,POLISCI:5,CEE:4,CSRE:2,EARTHSYS:2,EDUC:2,ENGR:2,FEMGEN:2,GEOPHYS:2,INDE:2,MED:2,MS&E:2,SOC:2,EE:1,PUBLPOL:1
 quality transitional	now	MED:3
 qualtric	now	EARTHSYS:11,SURG:5,MED:4,PSYCH:2
 qualtrics	now	EARTHSYS:11,SURG:5,MED:4,PSYCH:2
 qualtrics com	now	EARTHSYS:11,MED:4,SURG:4
-quantification	now	ME:3,BIOE:2,CEE:2,CLASSICS:2,ENERGY:2
+quantification	now	ME:3,BIOE:2,CEE:2,CLASSICS:2,ENERGY:2,RAD:2
 quantification plurality	now	CLASSICS:2
 quantify	now	EARTHSYS:7,CEE:6,BIO:2
 quantify the	now	CEE:3,EARTHSYS:2
@@ -75,7 +75,7 @@ quantifying	now	CEE:9,EARTHSYS:4
 quantifying human	now	CEE:2
 quantile	now	ECON:2
 quantile regression	now	ECON:2
-quantitative	now	CEE:15,EDUC:14,BIO:12,BIOE:12,SOC:11
+quantitative	now	CEE:15,EDUC:14,BIO:12,BIOE:12,SOC:11,ENERGY:9,GEOPHYS:9,COMM:8,ECON:8,LAW:8,ME:8,MS&E:7,OIT:7,POLISCI:7,BIOS:6,CHEMENG:6,EARTHSYS:5,MKTG:5,CHPR:4,ESS:4,MED:4,MGTECON:4,FINANCE:2,RAD:2,HRP:1
 quantitative analysis	now	BIOE:2,OIT:2
 quantitative and	now	COMM:3,EDUC:2,SOC:2,ME:1
 quantitative anthropological	all	ANTHRO:25
@@ -114,7 +114,7 @@ quantity and	now	EARTHSYS:2,GEOPHYS:2
 quantization	now	EE:7,PHYSICS:6
 quantization in	now	EE:2
 quantization of	now	PHYSICS:3
-quantum	now	PHYSICS:41,APPPHYS:17,MATSCI:13,EE:8,CHEM:6
+quantum	now	PHYSICS:41,APPPHYS:17,MATSCI:13,EE:8,CHEM:6,CS:5,PHIL:4,CHEMENG:2,CME:2
 quantum and	now	MATSCI:2,PHYSICS:1
 quantum chemistry	now	CHEM:1
 quantum computing	now	CS:3,PHYSICS:2
@@ -127,7 +127,7 @@ quantum hall	now	PHYSICS:2
 quantum information	now	PHYSICS:5,APPPHYS:3,EE:1
 quantum measurement	all	PHYSICS:31
 quantum mechanical	now	CHEM:3,PHYSICS:2
-quantum mechanics	now	PHYSICS:16,APPPHYS:6,CHEM:6,MATSCI:6,EE:4
+quantum mechanics	now	PHYSICS:16,APPPHYS:6,CHEM:6,MATSCI:6,EE:4,PHIL:3,CHEMENG:2,ME:1
 quantum optics	now	APPPHYS:3,PHYSICS:2
 quantum perturbations	now	PHYSICS:2
 quantum phase	now	APPPHYS:2
@@ -143,7 +143,7 @@ quarks	now	PHYSICS:2
 quarks and	now	PHYSICS:2
 quarry	now	PSYC:7
 quarry rd	now	PSYC:7
-quarter	now	LAW:162,CHINLANG:64,MUSIC:42,CS:39,HISTORY:39
+quarter	now	LAW:162,CHINLANG:64,MUSIC:42,CS:39,HISTORY:39,CEE:36,ENGLISH:31,EARTHSYS:28,EDUC:22,JAPANLNG:22,ME:22,MED:18,PEDS:17,ENERGY:15,INDE:12,ENGR:10,GEOPHYS:10,MS&E:10,HRP:9,OSPFLOR:9,OSPPARIS:8,OSPBER:7,EMED:6,ESS:6,GSBGEN:6,OB:6,OSPMADRD:6,OSPSANTG:6,ATHLETIC:5,OIT:4,FINANCE:3,MGTECON:3
 quarter 2019	now	OSPPARIS:1
 quarter a	now	CHINLANG:3,POLISCI:2
 quarter admission	now	MUSIC:1
@@ -173,14 +173,14 @@ quarter focuses	now	ENERGY:4,ME:4
 quarter for	now	LAW:2
 quarter foundation	now	MLA:3
 quarter graduate	now	HISTORY:5
-quarter in	now	LAW:33,BIO:10,POLISCI:6,ENGLISH:3,COMPLIT:1
+quarter in	now	LAW:33,BIO:10,POLISCI:6,ENGLISH:3,COMPLIT:1,GSBGEN:1
 quarter is	now	HUMBIO:3,LAW:2
 quarter it	now	LAW:8
 quarter long	now	CS:12
 quarter may	now	MUSIC:6
 quarter meeting	all	LAW:82
 quarter nor	now	LAW:3
-quarter of	now	CHINLANG:10,HUMBIO:5,EDUC:4,PEDS:4,GERLANG:3
+quarter of	now	CHINLANG:10,HUMBIO:5,EDUC:4,PEDS:4,GERLANG:3,SPANLANG:3,CEE:2,OSPMADRD:2,TAPS:2,CHEMENG:1,MED:1
 quarter on	now	LAW:4
 quarter only	now	MUSIC:2
 quarter or	now	SOC:4,LAW:2
@@ -201,24 +201,24 @@ quarter specific	all	EMED:40
 quarter spring	now	OIT:2,BIOE:1,ME:1,MED:1
 quarter stanford	now	EMED:4
 quarter stay	all	OSPPARIS:20
-quarter students	now	LAW:24,SOC:8,EARTHSYS:5,INDE:5,PUBLPOL:5
+quarter students	now	LAW:24,SOC:8,EARTHSYS:5,INDE:5,PUBLPOL:5,CEE:3,ENGR:2,ARTSTUDI:1
 quarter supporting	now	CEE:6,ENERGY:6
 quarter teams	all	STRAMGT:32
-quarter the	now	LAW:16,EDUC:4,EARTHSYS:3,EE:3,CEE:2
+quarter the	now	LAW:16,EDUC:4,EARTHSYS:3,EE:3,CEE:2,COMM:2,ME:1
 quarter then	all	LAW:22
 quarter they	now	CS:3
 quarter this	now	LAW:9
-quarter to	now	CHINLANG:9,SPANLANG:3,CEE:2,LAW:2,ATHLETIC:1
+quarter to	now	CHINLANG:9,SPANLANG:3,CEE:2,LAW:2,ATHLETIC:1,GENE:1
 quarter unlike	now	LAW:3
 quarter vietnamese	all	SPECLANG:36
-quarter we	now	LAW:7,ENGLISH:5,HISTORY:3,CSRE:2,FEMGEN:2
+quarter we	now	LAW:7,ENGLISH:5,HISTORY:3,CSRE:2,FEMGEN:2,TAPS:2
 quarter weekly	now	LAW:3
 quarter will	now	LAW:5,MUSIC:4,ENGLISH:3,TAPS:1
 quarter winter	now	OIT:2,BIOE:1,ME:1,MED:1
 quarter with	now	ATHLETIC:3,LAW:3
 quarter you	now	LAW:2
 quarter zero	now	MUSIC:2
-quarters	now	LAW:30,EARTHSYS:6,HUMBIO:6,ME:6,AA:5
+quarters	now	LAW:30,EARTHSYS:6,HUMBIO:6,ME:6,AA:5,MED:5,OSPPARIS:5,ARABLANG:4,CEE:4,EDUC:4,OSPFLOR:4,OSPMADRD:4,OSPSANTG:4,BIOE:3,ENGLISH:3,GENE:3,INDE:3,INTLPOL:3,MUSIC:3,OSPBER:3,EE:2,OB:2,OIT:2,GEOPHYS:1
 quarters all	now	LAW:2,OSPPARIS:2
 quarters also	now	MUSIC:2
 quarters and	now	LAW:4
@@ -226,7 +226,7 @@ quarters explore	all	BIO:32
 quarters for	now	ARABLANG:2,OSPFLOR:2,SPANLANG:2
 quarters if	now	LAW:3
 quarters in	now	LAW:4
-quarters of	now	LAW:6,ME:5,BIOE:3,AA:2,MED:2
+quarters of	now	LAW:6,ME:5,BIOE:3,AA:2,MED:2,OIT:2,OSPPARIS:2
 quarters once	all	ATHLETIC:109
 quarters or	now	HUMBIO:3
 quarters prerequisite	all	CLASSICS:24
@@ -276,10 +276,10 @@ query	now	CS:4,ENGLISH:3,FEMGEN:3
 query and	now	CS:2
 query optimization	now	CS:2
 query processing	now	CS:1
-quest	now	COMPLIT:6,HISTORY:5,CEE:4,ENGLISH:4,FRENCH:4
+quest	now	COMPLIT:6,HISTORY:5,CEE:4,ENGLISH:4,FRENCH:4,EDUC:1
 quest for	now	CEE:4,HISTORY:4,EDUC:1
 quest to	now	COMPLIT:3
-question	now	LAW:137,HISTORY:112,PHIL:97,ENGLISH:96,POLISCI:93
+question	now	LAW:137,HISTORY:112,PHIL:97,ENGLISH:96,POLISCI:93,RELIGST:51,EDUC:36,CS:31,EARTHSYS:23,PWR:21,BIOS:20,GSBGEN:19,CEE:15,MED:15,PSYC:14,GENE:13,OSPFLOR:13,OB:12,BIOE:10,ESS:10,MKTG:8,OSPPARIS:8,MS&E:7,OIT:7,OSPBER:7,OSPOXFRD:7,MGTECON:6,CHPR:5,ENGR:5,GEOPHYS:5,ENERGY:3
 question and	now	EDUC:2,ANTHRO:1
 question answering	now	CS:3,LINGUIST:1
 question by	now	HISTORY:3
@@ -289,7 +289,7 @@ question how	now	HISTORY:6,LAW:5,AFRICAAM:3,ANTHRO:2,FEMGEN:1
 question in	now	LAW:3,HISTORY:2
 question incentive	all	POLISCI:22
 question is	now	ANTHRO:2,LAW:1
-question of	now	COMPLIT:11,ENGLISH:9,LAW:9,EARTHSYS:7,JEWISHST:7
+question of	now	COMPLIT:11,ENGLISH:9,LAW:9,EARTHSYS:7,JEWISHST:7,AFRICAAM:6,HISTORY:6,EDUC:2
 question the	now	ARTSTUDI:2,LAW:2
 question what	now	OB:1
 question when	now	MKTG:2
@@ -301,12 +301,12 @@ questionnaire design	now	POLISCI:1
 questionnaires	now	COMM:3,POLISCI:3,PSYCH:2
 questionnaires and	all	MED:30
 questionnaires that	now	COMM:2,POLISCI:2
-questions	now	LAW:113,HISTORY:90,PHIL:89,ENGLISH:84,POLISCI:78
-questions about	now	PHIL:15,LAW:12,ENGLISH:11,ARTHIST:7,AFRICAAM:6
+questions	now	LAW:113,HISTORY:90,PHIL:89,ENGLISH:84,POLISCI:78,RELIGST:41,EDUC:28,CS:26,GSBGEN:19,BIOS:18,EARTHSYS:17,PWR:16,GENE:13,PSYC:13,OSPFLOR:12,CEE:10,MED:10,BIOE:8,ESS:8,MGTECON:6,MKTG:6,MS&E:6,OB:6,OSPBER:6,OSPOXFRD:6,OSPPARIS:6,GEOPHYS:5,OIT:5,AA:4,CHPR:4,ENERGY:3
+questions about	now	PHIL:15,LAW:12,ENGLISH:11,ARTHIST:7,AFRICAAM:6,PSYCH:6,PWR:4,CEE:3
 questions addressed	now	POLISCI:2
 questions alongside	all	EARTHSYS:22
 questions among	all	ANTHRO:35
-questions and	now	LAW:9,POLISCI:9,COMM:7,PHIL:7,PSYCH:7
+questions and	now	LAW:9,POLISCI:9,COMM:7,PHIL:7,PSYCH:7,ANTHRO:6,CS:5,BIOS:4,EDUC:4,CEE:3,MKTG:3,BIOE:2,GSBGEN:2
 questions are	now	LAW:2,PHIL:1
 questions as	now	LAW:2
 questions at	now	LAW:2
@@ -321,23 +321,23 @@ questions framed	now	LAW:1
 questions from	now	HISTORY:4,GSBGEN:2
 questions have	now	POLISCI:3,COMM:2
 questions how	now	LAW:3,HISTORY:1
-questions in	now	PHIL:14,HISTORY:8,LAW:8,POLISCI:7,COMPLIT:6
+questions in	now	PHIL:14,HISTORY:8,LAW:8,POLISCI:7,COMPLIT:6,PSYCH:6,CS:3,EDUC:2
 questions include	now	PHIL:3
 questions including	now	PHIL:6,POLISCI:2,LAW:1
 questions like	now	PHIL:4,AFRICAAM:2,MGTECON:1
-questions of	now	ENGLISH:18,FEMGEN:13,LAW:13,ARTHIST:12,COMPLIT:12
+questions of	now	ENGLISH:18,FEMGEN:13,LAW:13,ARTHIST:12,COMPLIT:12,HISTORY:12,CS:3
 questions on	now	LAW:2,POLISCI:2
 questions raised	now	HISTORY:2
 questions regarding	now	RELIGST:2
 questions related	now	POLISCI:1
 questions such	now	LAW:7,PHIL:6,POLISCI:6,INTNLREL:4,HISTORY:1
 questions techniques	now	MED:1
-questions that	now	LAW:10,PHIL:9,ANTHRO:7,POLISCI:7,EDUC:5
+questions that	now	LAW:10,PHIL:9,ANTHRO:7,POLISCI:7,EDUC:5,ENGLISH:5,ETHICSOC:5,MKTG:1
 questions the	now	PHIL:2
 questions they	now	PHIL:2
 questions through	now	ANTHRO:3,PHIL:3,SLAVIC:3,CSRE:2,HISTORY:1
 questions to	now	LAW:8,MKTG:2,HISTORY:1
-questions we	now	POLISCI:9,LAW:5,ENGLISH:4,GERMAN:4,TAPS:4
+questions we	now	POLISCI:9,LAW:5,ENGLISH:4,GERMAN:4,TAPS:4,HISTORY:3
 questions what	now	HISTORY:9,PHIL:4,POLISCI:3,RELIGST:3
 questions while	now	HISTORY:5
 questions will	now	ITALIAN:3,ANTHRO:2
@@ -350,7 +350,7 @@ queueing theory	now	MS&E:3,OIT:2
 queues	now	MS&E:1
 queuing	now	MS&E:1
 quick	now	LAW:5
-quickly	now	LAW:5,CS:3,CSRE:3,POLISCI:3,AFRICAAM:2
+quickly	now	LAW:5,CS:3,CSRE:3,POLISCI:3,AFRICAAM:2,CEE:2,STRAMGT:2,TAPS:2
 quickly changing	now	POLISCI:2
 quickly move	now	CSRE:2
 quine	now	PHIL:2

@@ -1,4 +1,4 @@
-j	now	MED:12,LAW:11,PEDS:6,ENGLISH:4,PSYC:4
+j	now	MED:12,LAW:11,PEDS:6,ENGLISH:4,PSYC:4,RAD:4,COMPLIT:3,GERMAN:3,ANTHRO:2,COMM:2,ENERGY:2,SURG:2
 j d	now	LAW:11
 j function	now	ENERGY:2
 j pop	now	ANTHRO:2
@@ -25,11 +25,11 @@ jain	now	RELIGST:5
 jainism	now	RELIGST:3
 jalal	now	COMPLIT:2
 jalal al	now	COMPLIT:2
-jam	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5
+jam	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5,LAW:4
 jamaica	now	AFRICAAM:6
 jamaica and	all	LINGUIST:28
-jame	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5
-james	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5
+jame	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5,LAW:3
+james	now	ENGLISH:22,AFRICAAM:7,AMSTUD:6,COMPLIT:6,HISTORY:5,LAW:3
 james baldwin	now	ENGLISH:4,AFRICAAM:2,FEMGEN:2
 james fenimore	now	LAW:2
 james i	now	HISTORY:2
@@ -42,9 +42,9 @@ jane	now	ENGLISH:12,COMPLIT:5,TAPS:2
 jane austen	now	ENGLISH:6
 january	now	LAW:6,CS:1
 january 9	now	LAW:1
-japan	now	HISTORY:31,JAPAN:21,LAW:13,ARTHIST:9,RELIGST:7
+japan	now	HISTORY:31,JAPAN:21,LAW:13,ARTHIST:9,RELIGST:7,ANTHRO:5,STRAMGT:1
 japan 1500	all	ARTHIST:22
-japan and	now	HISTORY:9,JAPANLNG:4,CHINA:3,JAPAN:3,ARTHIST:2
+japan and	now	HISTORY:9,JAPANLNG:4,CHINA:3,JAPAN:3,ARTHIST:2,LAW:2,STRAMGT:1
 japan as	now	HISTORY:4
 japan cide	all	LAW:24
 japan colonial	now	HISTORY:2
@@ -58,7 +58,7 @@ japan modern	now	JAPAN:5,HISTORY:2
 japan see	all	LAW:52
 japan the	now	HISTORY:7,SOC:2
 japan wartime	now	JAPAN:2
-japanese	now	JAPAN:40,JAPANLNG:27,HISTORY:16,MUSIC:6,RELIGST:6
+japanese	now	JAPAN:40,JAPANLNG:27,HISTORY:16,MUSIC:6,RELIGST:6,LAW:4
 japanese american	now	MUSIC:3
 japanese and	now	JAPANLNG:3,JAPAN:1
 japanese anthropology	now	ANTHRO:2
@@ -133,7 +133,7 @@ jbn and	now	ENERGY:2
 jd	now	LAW:20
 jd curriculum	now	LAW:7
 jd students	now	LAW:6
-jean	now	ENGLISH:9,TAPS:4,ARTHIST:3,FEMGEN:3,AMSTUD:2
+jean	now	ENGLISH:9,TAPS:4,ARTHIST:3,FEMGEN:3,AMSTUD:2,LAW:1
 jean lee	now	TAPS:4
 jean luc	all	MUSIC:26,FILMSTUD:20
 jean paul	now	LAW:1
@@ -164,7 +164,7 @@ jetee	all	PHIL:22
 jetee marker	all	PHIL:22
 jets	now	AA:2
 jew	now	JEWISHST:35,HISTORY:27,CSRE:5,SLAVIC:5,FRENCH:3
-jewish	now	JEWISHST:49,HISTORY:29,RELIGST:16,COMPLIT:12,GERMAN:7
+jewish	now	JEWISHST:49,HISTORY:29,RELIGST:16,COMPLIT:12,GERMAN:7,EDUC:3
 jewish and	now	JEWISHST:6,RELIGST:4,HISTORY:2
 jewish christian	all	RELIGST:31
 jewish communities	now	HISTORY:2,JEWISHST:1
@@ -202,7 +202,7 @@ jkugler stanford	now	MED:3
 joan	now	ILAC:2,ENGLISH:1
 joan didion	now	ENGLISH:1
 joao	now	ILAC:1
-job	now	LAW:12,EDUC:11,CEE:5,DLCL:5,POLISCI:4
+job	now	LAW:12,EDUC:11,CEE:5,DLCL:5,POLISCI:4,STRAMGT:4,CS:3,CSRE:3,ECON:3,ENERGY:3,MGTECON:3,PUBLPOL:3,GEOPHYS:2,GSBGEN:2,MS&E:2,INDE:1,ME:1
 job design	now	MS&E:1
 job managing	all	CEE:26
 job market	now	SOC:2
@@ -210,7 +210,7 @@ job search	now	EDUC:6,INDE:1
 job training	now	ENERGY:2
 jobs	now	LAW:6,DLCL:4,CS:2,GSBGEN:1
 jobs or	now	LAW:3
-john	now	ENGLISH:16,COMPLIT:9,ARTHIST:8,LAW:5,POLISCI:5
+john	now	ENGLISH:16,COMPLIT:9,ARTHIST:8,LAW:5,POLISCI:5,ITALIAN:4,MED:4
 john and	now	LAW:3
 john keats	now	ENGLISH:1
 john kugler	now	MED:4
@@ -220,7 +220,7 @@ john rawls	now	POLISCI:4,ETHICSOC:1,PHIL:1
 john singleton	all	ARTHIST:20
 john soane	all	ARTHIST:26
 johnson	now	ENGLISH:3,LAW:2
-join	now	LAW:15,MUSIC:9,CEE:7,AFRICAAM:6,ENERGY:6
+join	now	LAW:15,MUSIC:9,CEE:7,AFRICAAM:6,ENERGY:6,COMPLIT:5,EARTHSYS:4,ENGLISH:3,MED:3,POLISCI:3,STRAMGT:3,GSBGEN:1
 join in	now	CEE:6,ENERGY:6
 join the	now	LAW:5,MUSIC:5,EARTHSYS:3,BIO:2
 join us	now	LAW:7
@@ -232,7 +232,7 @@ joinery	now	CEE:2
 joinery and	now	CEE:2
 joining	now	LAW:4,STRAMGT:1
 joining the	all	ATHLETIC:106
-joint	now	LAW:43,ANTHRO:3,COMM:3,LINGUIST:3,EDUC:2
+joint	now	LAW:43,ANTHRO:3,COMM:3,LINGUIST:3,EDUC:2,HUMBIO:2,ME:2,MS&E:2,SURG:1
 joint appendices	now	LAW:4
 joint appendix	now	LAW:3
 joint degree	now	LAW:34,EDUC:1
@@ -259,7 +259,7 @@ jones rozelle	now	ENERGY:2
 jordan	now	MATH:1
 jorge	now	ILAC:7,COMPLIT:6,ENGLISH:4
 jorge luis	now	COMPLIT:6,ILAC:5,ENGLISH:4
-jose	now	ILAC:6,LAW:6,TAPS:6,FEMGEN:5,MED:4
+jose	now	ILAC:6,LAW:6,TAPS:6,FEMGEN:5,MED:4,ASNAMST:2,COMPLIT:2
 jose carlos	all	ILAC:23
 jose maria	all	ILAC:25
 jose superior	now	LAW:3
@@ -268,13 +268,13 @@ joseph brodsky	now	SLAVIC:4
 joseph schumpeter	now	COMM:2,POLISCI:2
 josephson	now	APPPHYS:3
 josephson effect	now	APPPHYS:2
-journal	now	ENGLISH:12,BIO:7,CHINLANG:6,HISTORY:6,FEMGEN:5
+journal	now	ENGLISH:12,BIO:7,CHINLANG:6,HISTORY:6,FEMGEN:5,LAW:5,MED:5,EDUC:4,INDE:4,CEE:3,EARTHSYS:3,BIOE:2,CS:2,ENGR:2,OSPBER:2,PEDS:2,ME:1,MGTECON:1,MI:1,SURG:1
 journal article	now	BIO:1,INDE:1
 journal articles	now	CHINLANG:6,BIO:3,JAPANLNG:3,HUMBIO:1
 journal club	now	MED:3,BIOE:2,MI:1,PEDS:1
 journal clubs	now	MED:2
 journaling	now	CHPR:3,CSRE:1
-journalism	now	COMM:31,EARTHSYS:11,ENGLISH:9,AMSTUD:6,SOC:5
+journalism	now	COMM:31,EARTHSYS:11,ENGLISH:9,AMSTUD:6,SOC:5,CSRE:4,LAW:4,PWR:4
 journalism and	now	ENGLISH:5,EARTHSYS:4,AMSTUD:2,COMM:2,PWR:1
 journalism education	now	COMM:2
 journalism especially	now	COMM:2
@@ -291,7 +291,7 @@ journalism projects	now	COMM:2
 journalism science	now	COMM:2
 journalism statistics	now	COMM:2
 journalism students	now	COMM:2,EARTHSYS:2
-journalist	now	COMM:7,LAW:5,POLISCI:4,AMSTUD:3,HISTORY:3
+journalist	now	COMM:7,LAW:5,POLISCI:4,AMSTUD:3,HISTORY:3,GSBGEN:2,PWR:2
 journalistic	now	COMM:4,EARTHSYS:1,PWR:1
 journalistic and	now	PWR:1
 journalistic skills	now	COMM:2
@@ -301,7 +301,7 @@ journalists or	now	LAW:1
 journalists topics	now	COMM:2
 journalists with	now	GSBGEN:2
 journals	now	ENGLISH:6,HISTORY:6,FEMGEN:5,AFRICAAM:2,EDUC:2
-journey	now	HISTORY:10,ARTHIST:5,COMPLIT:5,ENGLISH:5,ILAC:5
+journey	now	HISTORY:10,ARTHIST:5,COMPLIT:5,ENGLISH:5,ILAC:5,OSPPARIS:5,CEE:4,STRAMGT:3,EDUC:2,GEOPHYS:2,GSBGEN:2,INDE:1
 journey as	now	ITALIAN:1
 journey from	now	JAPAN:2
 journey through	now	FRENCH:4,HISTORY:4,OSPPARIS:2
@@ -313,7 +313,7 @@ joyce carol	now	ENGLISH:2
 joys	now	LAW:3
 joys and	now	LAW:3
 jpd	all	ARTSTUDI:22
-jr	now	HISTORY:6,AMSTUD:2,EMED:2,PUBLPOL:2,RELIGST:2
+jr	now	HISTORY:6,AMSTUD:2,EMED:2,PUBLPOL:2,RELIGST:2,AFRICAAM:1
 jr dr	now	EMED:2,PUBLPOL:2
 jr research	now	HISTORY:1
 jr the	now	HISTORY:2
@@ -340,7 +340,7 @@ judges in	now	LAW:5
 judges who	now	LAW:2
 judging	now	LAW:4
 judging the	now	LAW:1
-judgment	now	LAW:27,ACCT:4,GSBGEN:4,MS&E:4,PHIL:4
+judgment	now	LAW:27,ACCT:4,GSBGEN:4,MS&E:4,PHIL:4,PSYCH:3,OB:1,SYMSYS:1
 judgment and	now	LAW:6,PSYCH:3
 judgment involved	now	ACCT:2
 judgment of	now	LAW:2,GSBGEN:1
@@ -381,12 +381,12 @@ junger	now	GERMAN:3
 junger heidegger	now	GERMAN:2
 jungle	all	ANTHRO:33
 jungle areas	all	ANTHRO:25
-junior	now	HUMBIO:16,COMM:6,MUSIC:6,PUBLPOL:5,FEMGEN:4
+junior	now	HUMBIO:16,COMM:6,MUSIC:6,PUBLPOL:5,FEMGEN:4,PEDS:4,ENGR:3,ME:3,EARTHSYS:2,EDUC:2,CHEMENG:1
 junior or	now	HUMBIO:2,ANTHRO:1
 junior senior	now	HUMBIO:9
 junior university	now	MUSIC:2
 junior year	now	HUMBIO:4,MUSIC:3,PHYSICS:2
-juniors	now	COMM:5,PSYCH:4,AMSTUD:3,ENGR:3,ME:3
+juniors	now	COMM:5,PSYCH:4,AMSTUD:3,ENGR:3,ME:3,ECON:2,EDUC:2,HISTORY:2
 juniors and	now	PSYCH:3
 juniors seniors	now	COMM:5,ENGR:3
 jurgen	now	GERMAN:2
@@ -417,7 +417,7 @@ jury literature	now	COMM:3,POLISCI:2
 jury selection	now	LAW:3
 jury trial	now	LAW:1
 jury trials	now	LAW:1
-just	now	LAW:43,POLISCI:29,HISTORY:18,ENGLISH:17,PHIL:16
+just	now	LAW:43,POLISCI:29,HISTORY:18,ENGLISH:17,PHIL:16,CSRE:13,EARTHSYS:11,CS:10,GSBGEN:7,OSPFLOR:4,CEE:3,ENGR:3,PSYC:3,STRAMGT:2
 just a	now	LAW:6,PHIL:4,ARTHIST:2
 just as	now	LAW:3,CS:2
 just campaigning	now	COMM:2,POLISCI:2
@@ -430,8 +430,8 @@ just starting	now	GSBGEN:2
 just war	now	HISTORY:2
 just what	all	PHIL:21
 justic	now	LAW:14
-justice	now	LAW:118,CSRE:42,EARTHSYS:34,HISTORY:25,FEMGEN:23
-justice and	now	LAW:20,EARTHSYS:15,CSRE:12,HISTORY:11,AFRICAAM:6
+justice	now	LAW:118,CSRE:42,EARTHSYS:34,HISTORY:25,FEMGEN:23,AFRICAAM:21,PHIL:20,EDUC:13,CEE:8,PWR:7,ESS:4,MED:4,CHPR:3,CS:3,OSPFLOR:3
+justice and	now	LAW:20,EARTHSYS:15,CSRE:12,HISTORY:11,AFRICAAM:6,FEMGEN:5,RELIGST:5,EDUC:2,PWR:1
 justice antiglobalization	now	SOC:2
 justice at	now	LAW:2
 justice center	now	LAW:4
@@ -439,7 +439,7 @@ justice crisis	now	LAW:2
 justice ej	now	EARTHSYS:6
 justice for	now	LAW:1
 justice gap	now	LAW:2
-justice in	now	LAW:12,EARTHSYS:7,EDUC:6,CSRE:4,AFRICAAM:2
+justice in	now	LAW:12,EARTHSYS:7,EDUC:6,CSRE:4,AFRICAAM:2,SOC:2
 justice is	all	PHIL:26,PUBLPOL:20
 justice issues	now	CSRE:4,LAW:3
 justice litigation	all	LAW:23

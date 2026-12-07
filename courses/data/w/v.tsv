@@ -1,4 +1,4 @@
-v	now	LAW:14,MED:7,HISTORY:5,INDE:4,ENGLISH:3
+v	now	LAW:14,MED:7,HISTORY:5,INDE:4,ENGLISH:3,MUSIC:2
 v and	now	MUSIC:2
 v to	now	LAW:1
 v5rojtoyzmyxgvkc7	now	MATH:37
@@ -26,7 +26,7 @@ valid	now	EDUC:2,SOC:2
 valid and	now	SOC:2
 validate	now	MS&E:3,OIT:2,BIOE:1,ME:1,MED:1
 validate it	now	OIT:2,BIOE:1,ME:1,MED:1
-validation	now	STATS:6,CEE:4,EE:3,ESS:3,CME:2
+validation	now	STATS:6,CEE:4,EE:3,ESS:3,CME:2,EARTHSYS:2,ME:2,PSYCH:2,STRAMGT:1
 validation and	now	STATS:5
 validation interpreting	now	EARTHSYS:2,ESS:2
 validity	now	CS:3,EDUC:3
@@ -35,17 +35,17 @@ valle	all	ILAC:22
 valle inclan	all	ILAC:22
 vallejo	now	ILAC:3
 vallejo huidobro	now	ILAC:2
-valley	now	AMSTUD:6,GEOPHYS:6,HISTORY:6,LAW:6,CEE:5
+valley	now	AMSTUD:6,GEOPHYS:6,HISTORY:6,LAW:6,CEE:5,MED:5,EARTHSYS:4,EDUC:4,ENGR:4,GSBGEN:4,CS:3,PUBLPOL:3,PWR:3,AA:2,CLASSICS:2,ECON:2,EE:2,STRAMGT:1
 valley and	now	LAW:4,CLASSICS:2,PUBLPOL:2
 valley companies	now	EE:1
 valley of	now	EARTHSYS:2,GEOPHYS:2
 valley software	now	CS:2
 valley special	all	LAW:26
 valley specialty	now	MED:4
-valu	now	LAW:14,POLISCI:11,GSBGEN:9,EDUC:8,PHIL:8
-valuable	now	LAW:7,PHIL:5,CS:4,CEE:3,ENGR:3
+valu	now	LAW:14,POLISCI:11,GSBGEN:9,EDUC:8,PHIL:8,CEE:6,CSRE:6,ENGLISH:5,HISTORY:5,MED:5,PWR:5,MS&E:3,PEDS:3,EMED:2,OSPOXFRD:2,EARTHSYS:1,OB:1,OIT:1,PSYC:1
+valuable	now	LAW:7,PHIL:5,CS:4,CEE:3,ENGR:3,GSBGEN:3,COMM:2,ME:2,PSYCH:2,STRAMGT:2,ACCT:1
 valuable or	now	PHIL:2
-valuation	now	FINANCE:14,LAW:9,MS&E:4,ACCT:3,ECON:3
+valuation	now	FINANCE:14,LAW:9,MS&E:4,ACCT:3,ECON:3,ENERGY:2
 valuation and	now	FINANCE:4
 valuation contexts	all	ACCT:20
 valuation methods	now	LAW:1
@@ -54,7 +54,7 @@ valuation process	now	ACCT:2
 valuation which	now	FINANCE:2
 valuations	now	FINANCE:1,LAW:1
 valuations and	now	LAW:1
-value	now	LAW:35,PHIL:25,CEE:20,POLISCI:16,GSBGEN:15
+value	now	LAW:35,PHIL:25,CEE:20,POLISCI:16,GSBGEN:15,MS&E:14,HISTORY:13,ARTHIST:11,EDUC:11,STRAMGT:11,CSRE:10,CS:9,MED:9,FINANCE:8,PWR:8,OIT:7,OSPFLOR:7,EARTHSYS:6,CME:5,ENERGY:5,ME:5,OSPOXFRD:5,ACCT:4,PEDS:3,EMED:2,GEOPHYS:1,PSYC:1
 value a	now	EARTHSYS:2
 value accrued	all	ILAC:21
 value added	now	EDUC:1
@@ -69,7 +69,7 @@ value decomposition	now	CME:3,MATH:3
 value for	all	CEE:23
 value in	now	LAW:2
 value irr	now	LAW:1
-value of	now	LAW:7,HISTORY:5,CS:3,ENERGY:3,PHIL:3
+value of	now	LAW:7,HISTORY:5,CS:3,ENERGY:3,PHIL:3,POLISCI:3,EDUC:2,ENGLISH:2,MS&E:2,CEE:1,FINANCE:1,ILAC:1,PWR:1,STRAMGT:1
 value or	now	PHIL:2
 value original	all	ENERGY:24
 value problems	now	ME:3,CEE:2,CME:2,MATH:2
@@ -80,8 +80,8 @@ value to	now	PHIL:2
 valued	now	ANTHRO:2,STRAMGT:1
 valued structured	now	STRAMGT:1
 valued what	all	ANTHRO:22
-values	now	LAW:14,POLISCI:11,GSBGEN:9,EDUC:8,PHIL:8
-values and	now	EDUC:4,GSBGEN:4,LAW:3,ANTHRO:2,MS&E:2
+values	now	LAW:14,POLISCI:11,GSBGEN:9,EDUC:8,PHIL:8,CEE:6,CSRE:6,ENGLISH:5,HISTORY:5,MED:5,PWR:5,MS&E:3,PEDS:3,EMED:2,OSPOXFRD:2,EARTHSYS:1,OB:1,OIT:1,PSYC:1
+values and	now	EDUC:4,GSBGEN:4,LAW:3,ANTHRO:2,MS&E:2,POLISCI:2,CLASSICS:1,EARTHSYS:1,ETHICSOC:1,RELIGST:1
 values are	now	PHIL:2
 values be	now	PHIL:2
 values courses	all	LAW:77
@@ -104,22 +104,22 @@ varga	all	ILAC:20
 vargas	all	ILAC:20
 vargas llosa	all	ILAC:20
 vari	now	LAW:32,MED:4,MS&E:1
-variability	now	CEE:5,EARTHSYS:5,ESS:4,ANTHRO:2,LINGUIST:1
+variability	now	CEE:5,EARTHSYS:5,ESS:4,ANTHRO:2,LINGUIST:1,PSYCH:1,STATS:1
 variability and	now	CEE:1,STATS:1
 variability in	now	LINGUIST:1
 variability is	all	BIOHOPK:24
 variability of	all	BIO:21
 variability prerequisites	all	EARTHSYS:23,CEE:20
 variability probability	now	ANTHRO:2
-variabl	now	STATS:10,ECON:9,MATH:9,MS&E:8,CME:5
-variable	now	MATH:14,STATS:14,ECON:10,CEE:8,MS&E:8
+variabl	now	STATS:10,ECON:9,MATH:9,MS&E:8,CME:5,CEE:4,CS:4,PHYSICS:4,SOC:4,EDUC:3,LAW:3,EE:2,MGTECON:2,OIT:1
+variable	now	MATH:14,STATS:14,ECON:10,CEE:8,MS&E:8,LAW:7,PHYSICS:6,SOC:6,CME:5,CS:5,EDUC:4,EE:4,MGTECON:2,OIT:1
 variable area	now	ME:1
 variable calculus	now	MATH:2
 variable estimation	now	POLISCI:2
 variable models	now	LAW:2
 variable selection	now	LAW:2
 variable ways	now	HISTORY:2
-variables	now	STATS:10,ECON:9,MATH:9,MS&E:8,CME:5
+variables	now	STATS:10,ECON:9,MATH:9,MS&E:8,CME:5,CEE:4,CS:4,PHYSICS:4,SOC:4,EDUC:3,LAW:3,EE:2,MGTECON:2,OIT:1
 variables and	now	MATH:3,ECON:2,MS&E:1,PHYSICS:1
 variables distributions	now	MS&E:1
 variables expectation	now	STATS:1
@@ -133,17 +133,17 @@ variance probability	all	HRP:22
 variance reduction	now	MS&E:3
 variant	now	GENE:3,MS&E:3
 variants	now	MS&E:2
-variation	now	LINGUIST:20,BIO:6,BIOE:4,EE:3,POLISCI:3
+variation	now	LINGUIST:20,BIO:6,BIOE:4,EE:3,POLISCI:3,CEE:2,DANCE:2,ANTHRO:1,EDUC:1,SURG:1
 variation acoustic	now	LINGUIST:2
 variation and	now	LINGUIST:7,BIO:2
 variation in	now	LINGUIST:4,SOC:1
 variation prerequisites	all	BIOE:33
-variational	now	STATS:3,CEE:2,CHEM:2,CS:2,ME:2
+variational	now	STATS:3,CEE:2,CHEM:2,CS:2,ME:2,EE:1,MATH:1
 variational method	now	CHEM:2
 variations	now	DANCE:2,EE:2
 variations and	now	EE:2
 varie	now	LAW:32,MED:4,MS&E:1
-varied	now	HISTORY:14,FEMGEN:9,ARTHIST:5,FILMEDIA:5,RELIGST:5
+varied	now	HISTORY:14,FEMGEN:9,ARTHIST:5,FILMEDIA:5,RELIGST:5,CEE:4,PWR:2,EDUC:1,GSBGEN:1,LAW:1
 varied cultures	now	HISTORY:2
 varied ends	all	ARCHLGY:22
 varied flow	now	CEE:2
@@ -156,10 +156,10 @@ varietie	now	HISTORY:5,POLISCI:4,AMSTUD:3,LINGUIST:3,ENGLISH:2
 varieties	now	HISTORY:5,POLISCI:4,AMSTUD:3,LINGUIST:3,ENGLISH:2
 varieties of	now	HISTORY:3,POLISCI:3,AMSTUD:2,ENGLISH:2,LINGUIST:2
 varieties such	all	LINGUIST:42
-variety	now	LAW:51,ENGLISH:29,EDUC:24,HISTORY:19,CS:16
-variety of	now	LAW:51,ENGLISH:29,EDUC:24,HISTORY:18,CS:16
-variou	now	LAW:70,HISTORY:32,ENGLISH:31,AFRICAAM:28,CSRE:27
-various	now	LAW:70,HISTORY:32,ENGLISH:31,AFRICAAM:28,CSRE:27
+variety	now	LAW:51,ENGLISH:29,EDUC:24,HISTORY:19,CS:16,RELIGST:14,MED:13,CHINLANG:11,LINGUIST:11,GSBGEN:9,CEE:8,BIOS:7,EARTHSYS:6,GEOPHYS:6,MS&E:6,PEDS:6,PSYC:6,ENGR:5,ACCT:4,CME:4,OIT:4,PWR:4,EMED:3,ESS:3,STRAMGT:2,MGTECON:1
+variety of	now	LAW:51,ENGLISH:29,EDUC:24,HISTORY:18,CS:16,RELIGST:14,MED:13,CHINLANG:11,LINGUIST:11,GSBGEN:9,CEE:8,BIOS:7,EARTHSYS:6,GEOPHYS:6,MS&E:6,PEDS:6,PSYC:6,ENGR:5,ACCT:4,CME:4,OIT:4,PWR:4,EMED:3,ESS:3,STRAMGT:2,MGTECON:1
+variou	now	LAW:70,HISTORY:32,ENGLISH:31,AFRICAAM:28,CSRE:27,ANTHRO:26,EDUC:20,CS:19,CEE:15,MED:14,EE:13,PEDS:12,GEOPHYS:10,EARTHSYS:9,AA:8,MS&E:7,OIT:6,ACCT:5,BIOS:5,OSPBER:5,OSPFLOR:5,PWR:5,ENERGY:4,GENE:4,GSBGEN:4,OSPPARIS:4,STRAMGT:4,EMED:3,OB:3
+various	now	LAW:70,HISTORY:32,ENGLISH:31,AFRICAAM:28,CSRE:27,ANTHRO:26,EDUC:20,CS:19,CEE:15,MED:14,EE:13,PEDS:12,GEOPHYS:10,EARTHSYS:9,AA:8,MS&E:7,OIT:6,ACCT:5,BIOS:5,OSPBER:5,OSPFLOR:5,PWR:5,ENERGY:4,GENE:4,GSBGEN:4,OSPPARIS:4,STRAMGT:4,EMED:3,OB:3
 various accounting	now	ACCT:2
 various actors	now	HISTORY:2
 various actual	now	LAW:1
@@ -203,12 +203,12 @@ various theoretical	now	EDUC:2
 various topics	now	CHINLANG:6,MED:2,MGTECON:2,PWR:1
 various types	now	LAW:3,ANTHRO:2,PSYCH:2
 various uncomplicated	now	GEOPHYS:1
-various ways	now	JEWISHST:4,LAW:3,ANTHRO:2,CSRE:2,RELIGST:2
+various ways	now	JEWISHST:4,LAW:3,ANTHRO:2,CSRE:2,RELIGST:2,PHIL:1
 varsity	now	ATHLETIC:2
 varsity athlete	now	ATHLETIC:1
 varsity men	all	ATHLETIC:120
 varsity women	all	ATHLETIC:144
-vary	now	CS:4,FEMGEN:4,LAW:4,OB:4,TAPS:4
+vary	now	CS:4,FEMGEN:4,LAW:4,OB:4,TAPS:4,ECON:3,FILMEDIA:3,INDE:3,LINGUIST:3,ESS:1
 vary annually	now	INDE:3
 vary by	now	FILMEDIA:3,BIO:2
 vary depending	all	JAPANLNG:31
@@ -221,7 +221,7 @@ varying degrees	all	ARTHIST:26
 vascular	now	SURG:8
 vascular surgery	now	SURG:6
 vase	now	CLASSICS:2,ARTHIST:1
-vast	now	HISTORY:5,LAW:5,ANTHRO:4,ARTHIST:4,CEE:3
+vast	now	HISTORY:5,LAW:5,ANTHRO:4,ARTHIST:4,CEE:3,RELIGST:3,AMSTUD:2,GSBGEN:1
 vast bodies	now	CLASSICS:2
 vast challenges	all	LAW:39
 vast perceptual	all	FILMSTUD:22
@@ -243,7 +243,7 @@ vdc scorecard	all	CEE:24
 vdc students	all	CEE:36
 veblen	all	ARTHIST:24,FILMSTUD:20
 veblen roland	all	ARTHIST:24,FILMSTUD:20
-vector	now	MATH:8,PHYSICS:8,CME:7,CEE:6,CS:6
+vector	now	MATH:8,PHYSICS:8,CME:7,CEE:6,CS:6,EE:6,STATS:5,ENGR:3
 vector bundles	now	MATH:2
 vector calculus	now	CEE:2,CME:2
 vector fields	now	MATH:2
@@ -256,13 +256,13 @@ vega	now	ILAC:2
 vegetation	now	EARTHSYS:3,ESS:3
 vegetation health	now	EARTHSYS:2,ESS:2
 vegetation observable	now	EARTHSYS:2,ESS:2
-vehicl	now	AA:6,CEE:4,CS:4,ENERGY:2,GSBGEN:2
-vehicle	now	AA:8,LAW:8,CEE:6,CS:4,GSBGEN:3
+vehicl	now	AA:6,CEE:4,CS:4,ENERGY:2,GSBGEN:2,LAW:2,ME:1
+vehicle	now	AA:8,LAW:8,CEE:6,CS:4,GSBGEN:3,ARTHIST:2,ENERGY:2,GERMAN:2,ME:2,EE:1
 vehicle design	now	AA:1
 vehicle dynamics	now	ME:1
 vehicle extrication	all	EMED:30
 vehicle for	now	LAW:3,CEE:2,GERMAN:2
-vehicles	now	AA:6,CEE:4,CS:4,ENERGY:2,GSBGEN:2
+vehicles	now	AA:6,CEE:4,CS:4,ENERGY:2,GSBGEN:2,LAW:2,ME:1
 vehicles and	now	AA:2
 vein	now	ENGLISH:4
 vein of	now	ENGLISH:4
@@ -290,20 +290,20 @@ venice created	now	HISTORY:2,ITALIAN:2
 venice naples	all	ARTHIST:22
 ventilation	now	CEE:4
 ventilation office	all	CEE:24
-ventur	now	STRAMGT:10,GSBGEN:6,LAW:6,EDUC:5,MED:5
-venture	now	LAW:24,STRAMGT:17,GSBGEN:13,MED:10,ENGR:9
+ventur	now	STRAMGT:10,GSBGEN:6,LAW:6,EDUC:5,MED:5,MS&E:4,ENGR:3,MKTG:1
+venture	now	LAW:24,STRAMGT:17,GSBGEN:13,MED:10,ENGR:9,MS&E:9,CEE:8,BIOE:7,EDUC:7,ECON:5,FINANCE:5,GENE:5,CS:3,HISTORY:3,OIT:3,HRP:2,PUBLPOL:2,ACCT:1
 venture a	now	LAW:1
 venture and	now	GSBGEN:2
 venture at	all	STRAMGT:25
 venture backed	now	OIT:2,BIOE:1,LAW:1,ME:1,MED:1
-venture capital	now	LAW:14,GENE:5,CEE:4,ECON:4,MED:4
+venture capital	now	LAW:14,GENE:5,CEE:4,ECON:4,MED:4,MS&E:4,BIOE:3,FINANCE:3,GSBGEN:3,STRAMGT:3
 venture capitalist	now	STRAMGT:1
-venture capitalists	now	ENGR:4,CEE:3,EE:1,LAW:1,MS&E:1
+venture capitalists	now	ENGR:4,CEE:3,EE:1,LAW:1,MS&E:1,OB:1,STRAMGT:1
 venture creation	all	STRAMGT:42
 venture from	all	STRAMGT:25
 venture philanthropy	now	EDUC:1
 venture used	all	EDUC:22
-ventures	now	STRAMGT:10,GSBGEN:6,LAW:6,EDUC:5,MED:5
+ventures	now	STRAMGT:10,GSBGEN:6,LAW:6,EDUC:5,MED:5,MS&E:4,ENGR:3,MKTG:1
 ventures and	now	STRAMGT:3,GSBGEN:1
 ventures are	now	EDUC:2
 ventures in	now	GSBGEN:2
@@ -319,7 +319,7 @@ venus	now	GEOPHYS:3
 venus earth	now	GEOPHYS:2
 verb	now	LINGUIST:2
 verb conjugation	all	SLAVLANG:29
-verbal	now	JAPAN:4,ARTHIST:2,ME:2,ANTHRO:1,CEE:1
+verbal	now	JAPAN:4,ARTHIST:2,ME:2,ANTHRO:1,CEE:1,CLASSICS:1,EDUC:1
 verbal and	now	ME:2,EDUC:1
 verbal attending	now	EDUC:1
 verbal non	now	ME:2
@@ -353,14 +353,14 @@ versaille	now	OSPPARIS:2
 versailles	now	OSPPARIS:2
 verse	now	ENGLISH:6,CLASSICS:3,COMPLIT:2,SLAVIC:2
 versification	now	SLAVIC:2
-version	now	CS:11,BIOS:7,ENGLISH:7,LAW:7,FEMGEN:5
+version	now	CS:11,BIOS:7,ENGLISH:7,LAW:7,FEMGEN:5,COMPLIT:4,EE:4,GERMAN:4,OB:4,ARTHIST:3,ENGR:3,PWR:3,STRAMGT:3,GSBGEN:2,ME:2,OIT:2
 version control	now	BIOS:6,CS:4
-version of	now	CS:6,LAW:4,OB:4,EE:3,PWR:3
+version of	now	CS:6,LAW:4,OB:4,EE:3,PWR:3,GSBGEN:2,OIT:2,STRAMGT:2
 version requires	now	EE:2
-versions	now	ENGLISH:5,COMPLIT:4,GERMAN:4,PHIL:2,TAPS:2
+versions	now	ENGLISH:5,COMPLIT:4,GERMAN:4,PHIL:2,TAPS:2,LAW:1
 versions of	now	ENGLISH:5,COMPLIT:4,PHIL:2,TAPS:2
-versu	now	LAW:9,CS:6,POLISCI:5,ECON:4,HISTORY:4
-versus	now	LAW:9,CS:6,POLISCI:5,ECON:4,HISTORY:4
+versu	now	LAW:9,CS:6,POLISCI:5,ECON:4,HISTORY:4,EDUC:3,PHIL:3,PSYCH:3,CEE:2,EE:2,OSPPARIS:2,ME:1,STRAMGT:1
+versus	now	LAW:9,CS:6,POLISCI:5,ECON:4,HISTORY:4,EDUC:3,PHIL:3,PSYCH:3,CEE:2,EE:2,OSPPARIS:2,ME:1,STRAMGT:1
 versus cosmopolitanism	now	ILAC:2
 versus np	now	CS:4
 versus precedent	now	LAW:1
@@ -372,7 +372,7 @@ vertebrates	all	BIO:30
 vertical	now	CEE:4,EARTHSYS:2,ENERGY:2,LAW:2
 vertical and	now	CEE:2,EARTHSYS:2
 vertical equilibrium	now	ENERGY:2
-very	now	LAW:23,HISTORY:18,ARTHIST:11,ENGLISH:11,ANTHRO:9
+very	now	LAW:23,HISTORY:18,ARTHIST:11,ENGLISH:11,ANTHRO:9,PHIL:9,CS:5,FINANCE:3,CEE:2,OB:2,STRAMGT:2,CHEMENG:1,GSBGEN:1,MGTECON:1
 very different	now	HISTORY:3
 very diverse	now	CEE:2
 very large	now	PHYSICS:2,CS:1
@@ -392,7 +392,7 @@ vexing	now	LAW:3
 vexing issues	now	LAW:3
 vi	now	LAW:4,ILAC:3,HISTORY:1
 vi to	now	LAW:1
-via	now	LAW:15,CS:11,BIO:8,ENGLISH:8,MED:8
+via	now	LAW:15,CS:11,BIO:8,ENGLISH:8,MED:8,EE:7,CEE:6,STATS:6,CSRE:5,EDUC:5,FEMGEN:5,BIOE:4,BIOS:4,ME:4,EARTHSYS:3,OSPBER:3,PEDS:3,GSBGEN:2,SURG:2,OIT:1
 via application	now	ME:2
 via computer	now	LAW:2
 via e	now	PEDS:3
@@ -428,8 +428,8 @@ vice	now	PHIL:6,MUSIC:5,GSBGEN:2,HISTORY:2,LAW:2
 vice president	now	GSBGEN:1
 vice versa	now	MUSIC:5,HISTORY:2
 vico	now	FRENCH:2,ITALIAN:2
-victim	now	LAW:13,HISTORY:7,JEWISHST:4,FEMGEN:2,INTLPOL:2
-victims	now	LAW:11,HISTORY:7,JEWISHST:4,INTLPOL:2,INTNLREL:2
+victim	now	LAW:13,HISTORY:7,JEWISHST:4,FEMGEN:2,INTLPOL:2,INTNLREL:2
+victims	now	LAW:11,HISTORY:7,JEWISHST:4,INTLPOL:2,INTNLREL:2,CSRE:1
 victims and	now	LAW:5,HISTORY:3
 victims looking	now	HISTORY:2,JEWISHST:2
 victims of	now	LAW:3
@@ -439,7 +439,7 @@ victorian era	now	ARTSTUDI:2
 victorians	now	ENGLISH:4
 victors	now	HISTORY:3
 victors how	now	HISTORY:3
-video	now	PWR:113,MUSIC:57,ARTSTUDI:25,CS:13,LAW:12
+video	now	PWR:113,MUSIC:57,ARTSTUDI:25,CS:13,LAW:12,FILMEDIA:11,ARTHIST:8,COMM:8,EARTHSYS:8,CEE:5,EDUC:4,OB:4,GSBGEN:3,OIT:3,OSPFLOR:3,BIOS:2,MED:2,EE:1,ME:1,MKTG:1,STRAMGT:1
 video and	now	MUSIC:40,PWR:20,ARTSTUDI:8,TAPS:3,BIO:1
 video art	now	ARTSTUDI:5,MUSIC:3
 video can	now	PWR:56
@@ -458,7 +458,7 @@ video streaming	now	EE:1
 video to	all	FILMSTUD:20
 video topics	now	COMM:2
 video works	now	ARTSTUDI:2
-videos	now	PWR:18,CS:6,CEE:4,MUSIC:4,ARTHIST:3
+videos	now	PWR:18,CS:6,CEE:4,MUSIC:4,ARTHIST:3,EDUC:3,LAW:3,OIT:3,STATS:3,PUBLPOL:1,STRAMGT:1
 videos and	now	PWR:11,MUSIC:3,CS:2
 videos discussions	all	TAPS:35
 videos simulations	now	OIT:3
@@ -481,18 +481,18 @@ vietnamese first	all	SPECLANG:45
 vietnamese is	all	SPECLANG:38
 vietnamese second	all	SPECLANG:45
 vietnamese third	all	SPECLANG:45
-view	now	PHIL:32,LAW:21,CLASSICS:12,HISTORY:12,STRAMGT:12
+view	now	PHIL:32,LAW:21,CLASSICS:12,HISTORY:12,STRAMGT:12,COMPLIT:11,ENGLISH:11,CS:9,PSYC:6,BIOS:4,GSBGEN:4,ME:4,ENGR:3,FINANCE:3,OB:3,EARTHSYS:2,EDUC:2,MATSCI:2,MED:2,BIOE:1,OSPFLOR:1,PWR:1
 view about	all	ME:32
 view and	now	ITALIAN:2,MATH:2
 view from	now	HISTORY:4
 view in	now	MUSIC:2
 view narrative	now	FRENCH:2
-view of	now	CLASSICS:6,STRAMGT:5,HISTORY:4,LAW:4,COMPLIT:3
+view of	now	CLASSICS:6,STRAMGT:5,HISTORY:4,LAW:4,COMPLIT:3,PHIL:3,OB:2,FINANCE:1,MATSCI:1,MS&E:1,URBANST:1
 view that	now	PHIL:7
 view the	all	POLISCI:23,LAW:22
 view to	now	ENGLISH:2
 view towards	now	BIOE:1
-viewed	now	COMPLIT:4,ENGLISH:4,JEWISHST:4,CHINA:2,COMM:2
+viewed	now	COMPLIT:4,ENGLISH:4,JEWISHST:4,CHINA:2,COMM:2,LAW:2
 viewed as	now	ENGLISH:4,CHINA:2
 viewed by	now	COMM:2,POLISCI:2
 viewed from	all	STRAMGT:24
@@ -506,13 +506,13 @@ viewing publics	all	ARTHIST:22
 viewings	now	GERMAN:3,MUSIC:2,TAPS:1
 viewings include	all	GERMAN:27
 viewings of	now	TAPS:1
-viewpoint	now	GENE:5,LAW:4,CHEMENG:2,COMM:2,EE:2
+viewpoint	now	GENE:5,LAW:4,CHEMENG:2,COMM:2,EE:2,GSBGEN:2,MATH:2,CEE:1,FINANCE:1,ME:1,RELIGST:1
 viewpoint modalities	now	EE:1
 viewpoint of	all	CEE:28
 viewpoints	now	COMM:2,GSBGEN:2,ME:1
 viewpoints and	now	GSBGEN:2
 viewpoints including	now	COMM:2
-views	now	PHIL:20,LAW:7,FEMGEN:6,POLISCI:6,PUBLPOL:6
+views	now	PHIL:20,LAW:7,FEMGEN:6,POLISCI:6,PUBLPOL:6,RELIGST:5,STRAMGT:4,CS:3
 views about	now	PHIL:6
 views and	now	PUBLPOL:2
 views by	now	STRAMGT:3
@@ -535,25 +535,25 @@ violante do	now	ILAC:3
 violate	now	LAW:2
 violating	now	HISTORY:2
 violating their	now	HISTORY:2
-violation	now	LAW:13,HISTORY:6,INTLPOL:4,INTNLREL:4,CSRE:3
-violations	now	LAW:13,HISTORY:4,INTLPOL:4,INTNLREL:4,CSRE:3
+violation	now	LAW:13,HISTORY:6,INTLPOL:4,INTNLREL:4,CSRE:3,FEMGEN:3
+violations	now	LAW:13,HISTORY:4,INTLPOL:4,INTNLREL:4,CSRE:3,FEMGEN:2
 violations and	now	HISTORY:3,CSRE:2,FEMGEN:2,INTNLREL:2
 violations of	now	LAW:6
-violence	now	HISTORY:38,FEMGEN:23,LAW:22,CSRE:19,POLISCI:17
+violence	now	HISTORY:38,FEMGEN:23,LAW:22,CSRE:19,POLISCI:17,ANTHRO:16,MED:6,EDUC:2,PSYC:1
 violence against	now	POLISCI:3,FEMGEN:2,HISTORY:2
 violence all	all	LAW:30
-violence and	now	HISTORY:12,LAW:7,FEMGEN:5,ANTHRO:4,CSRE:4
+violence and	now	HISTORY:12,LAW:7,FEMGEN:5,ANTHRO:4,CSRE:4,ENGLISH:4,MED:3
 violence civil	all	POLISCI:36
 violence content	all	COMM:20
 violence during	now	HISTORY:4
 violence french	now	FEMGEN:2,FRENCH:2
 violence how	all	ANTHRO:35
-violence in	now	ANTHRO:7,HISTORY:7,FEMGEN:4,CSRE:3,LAW:3
+violence in	now	ANTHRO:7,HISTORY:7,FEMGEN:4,CSRE:3,LAW:3,AMSTUD:1
 violence pornography	now	LAW:2
 violence poverty	now	POLISCI:2
 violence that	now	FEMGEN:2,FRENCH:2
 violence the	now	HISTORY:2
-violent	now	HISTORY:7,POLISCI:7,ENGLISH:5,CSRE:4,ARTHIST:3
+violent	now	HISTORY:7,POLISCI:7,ENGLISH:5,CSRE:4,ARTHIST:3,LAW:3
 violent conflict	all	LAW:38
 violent crime	now	LAW:3
 violently	all	HISTORY:20
@@ -581,7 +581,7 @@ virology including	all	MI:24
 virology integrating	all	MI:39,HUMBIO:20
 virosphere	now	MI:1
 virtu	now	PHIL:10,ANTHRO:2
-virtual	now	CS:15,COMM:11,CEE:7,ARTHIST:4,EE:4
+virtual	now	CS:15,COMM:11,CEE:7,ARTHIST:4,EE:4,SURG:4,ARTSTUDI:3,ME:3,PWR:3,ENGLISH:2,GSBGEN:2,LAW:2,MED:2,SYMSYS:2
 virtual and	now	SURG:3
 virtual design	now	CEE:2
 virtual environments	now	COMM:1
@@ -616,7 +616,7 @@ viruses vaccination	all	MI:22
 vis	now	ILAC:3
 vis a	now	ILAC:3
 vis critical	all	ILAC:21
-visa	now	EDUC:3,ME:3,AA:2,LAW:2,POLISCI:2
+visa	now	EDUC:3,ME:3,AA:2,LAW:2,POLISCI:2,CS:1
 visa to	now	LAW:1
 visas	now	ME:3,AA:2,POLISCI:2,CS:1
 visas should	now	CS:1
@@ -635,7 +635,7 @@ visibility accountability	all	ANTHRO:22
 visibility and	now	ARTHIST:3
 visibility indoor	now	CEE:2
 visible	now	LAW:4,HISTORY:2
-vision	now	CS:18,ENGLISH:17,LAW:11,HISTORY:10,PSYCH:10
+vision	now	CS:18,ENGLISH:17,LAW:11,HISTORY:10,PSYCH:10,COMPLIT:9,CEE:8,EARTHSYS:8,RELIGST:8,EE:6,EDUC:5,ME:3,OSPFLOR:3,OSPPARIS:3,CHEMENG:2,OB:2,STRAMGT:2,GSBGEN:1
 vision and	now	CS:5,EE:3,ARTHIST:1
 vision cameras	now	PHYSICS:1
 vision for	now	EARTHSYS:4,EDUC:2
@@ -645,17 +645,17 @@ vision of	now	ENGLISH:5,LAW:5,MLA:4,HISTORY:1
 vision technologies	now	CS:1
 visionary	now	RELIGST:5
 visionary accounts	now	RELIGST:2
-visions	now	ENGLISH:11,HISTORY:8,RELIGST:8,COMPLIT:5,ARTHIST:4
+visions	now	ENGLISH:11,HISTORY:8,RELIGST:8,COMPLIT:5,ARTHIST:4,CEE:3,LAW:3
 visions and	now	HISTORY:2
-visions of	now	ENGLISH:6,HISTORY:4,RELIGST:4,AMSTUD:2,COMM:2
-visit	now	PWR:115,MUSIC:75,LAW:14,MED:14,OSPPARIS:13
+visions of	now	ENGLISH:6,HISTORY:4,RELIGST:4,AMSTUD:2,COMM:2,LAW:1
+visit	now	PWR:115,MUSIC:75,LAW:14,MED:14,OSPPARIS:13,ARTHIST:11,CEE:10,CSRE:9,EARTHSYS:9,ENGLISH:9,AMSTUD:8,OSPFLOR:8,OSPBER:7,OSPOXFRD:7,PEDS:6,EDUC:3,EE:3,PSYC:3,ME:2,OIT:2,BIOE:1,ENGR:1
 visit a	now	LAW:2,EDUC:1
 visit http	now	MUSIC:15,MED:3,OIT:2,BIOE:1,ME:1
 visit https	now	PWR:109,MUSIC:57,MED:3
 visit the	now	ENGLISH:2
 visit to	all	LAW:25
 visited	now	GSBGEN:1
-visiting	now	MED:42,PEDS:16,SURG:12,PSYC:10,ARTSTUDI:8
+visiting	now	MED:42,PEDS:16,SURG:12,PSYC:10,ARTSTUDI:8,RAD:7,ENGLISH:6,MUSIC:6,CEE:5,CSRE:3,EDUC:3,LAW:3,POLISCI:3,STRAMGT:3,CS:1
 visiting academics	now	CEE:1
 visiting artists	now	ARTSTUDI:4
 visiting closed	now	MED:22,SURG:4,EMED:3,PEDS:3,PSYC:3
@@ -669,19 +669,19 @@ visiting stegner	now	ENGLISH:3
 visiting student	now	PEDS:12
 visiting students	now	PEDS:8,SURG:7,PSYC:5,RAD:5
 visiting undergraduates	all	EFSLANG:68
-visitor	now	MED:41,PEDS:16,SURG:12,PSYC:10,RAD:7
-visitors	now	MED:41,PEDS:16,SURG:12,PSYC:10,RAD:7
+visitor	now	MED:41,PEDS:16,SURG:12,PSYC:10,RAD:7,GSBGEN:2,POLISCI:2,STRAMGT:2,CEE:1,ECON:1,LAW:1
+visitors	now	MED:41,PEDS:16,SURG:12,PSYC:10,RAD:7,POLISCI:2,STRAMGT:2,CEE:1,ECON:1,LAW:1
 visitors type	now	MED:41,SURG:12,PEDS:11,PSYC:10,RAD:7
-visits	now	OSPPARIS:11,ARTHIST:7,CSRE:6,LAW:6,MED:6
+visits	now	OSPPARIS:11,ARTHIST:7,CSRE:6,LAW:6,MED:6,PEDS:6,AMSTUD:5,CEE:5,OSPFLOR:5,OSPOXFRD:5,AFRICAAM:4,ENGLISH:4,OSPBER:4,OSPSANTG:3,EE:1,ME:1
 visits and	now	OSPFLOR:2,OSPPARIS:2
-visits to	now	OSPPARIS:5,AMSTUD:4,ARTHIST:3,ENGLISH:3,LAW:3
-visual	now	ARTHIST:60,COMPLIT:27,HISTORY:24,ARTSTUDI:23,ILAC:21
+visits to	now	OSPPARIS:5,AMSTUD:4,ARTHIST:3,ENGLISH:3,LAW:3,OSPSANTG:3,TAPS:3,OSPFLOR:2,ARTSTUDI:1,CEE:1,ME:1
+visual	now	ARTHIST:60,COMPLIT:27,HISTORY:24,ARTSTUDI:23,ILAC:21,CS:11,CEE:9,LAW:7,OSPFLOR:5,OSPPARIS:5,ENGR:4,PWR:4,EDUC:2,OSPMADRD:2,ME:1
 visual aids	now	ENGR:3
 visual analysis	now	ARTHIST:1
-visual and	now	ARTHIST:11,COMPLIT:11,HISTORY:8,CSRE:5,ENGLISH:5
+visual and	now	ARTHIST:11,COMPLIT:11,HISTORY:8,CSRE:5,ENGLISH:5,CEE:3
 visual approaches	now	MUSIC:2
 visual art	now	ARTHIST:8,AMSTUD:3,ENGLISH:2,ARTSTUDI:1,CSRE:1
-visual arts	now	ARTHIST:11,COMPLIT:7,ITALIAN:6,ILAC:5,ENGLISH:3
+visual arts	now	ARTHIST:11,COMPLIT:7,ITALIAN:6,ILAC:5,ENGLISH:3,OSPFLOR:1
 visual capabilities	all	FILMSTUD:20
 visual communication	now	BIO:1,ME:1
 visual composition	now	TAPS:2
@@ -706,7 +706,7 @@ visual system	now	PSYCH:6
 visual thinking	all	ME:24
 visuality	now	ANTHRO:2
 visuality transformation	all	ARTHIST:22
-visualization	now	CS:8,CEE:6,COMM:6,EDUC:5,ANTHRO:4
+visualization	now	CS:8,CEE:6,COMM:6,EDUC:5,ANTHRO:4,ENGLISH:4,MATSCI:4,BIOE:3,BIOS:3,CME:2,EARTHSYS:2,ESS:2,HISTORY:2,STATS:2
 visualization and	now	BIOS:2,CS:2
 visualization methods	now	CEE:2
 visualization simulation	now	CEE:2
@@ -720,7 +720,7 @@ visualizing	now	ARTHIST:4,CS:4,PSYCH:2
 visualizing the	now	PSYCH:2
 visually	now	ARTHIST:2
 vita	now	ITALIAN:1
-vital	now	ARTHIST:4,COMM:4,EARTHSYS:4,ENGLISH:4,BIO:3
+vital	now	ARTHIST:4,COMM:4,EARTHSYS:4,ENGLISH:4,BIO:3,FINANCE:3,LAW:3,RELIGST:3
 vital for	now	FINANCE:3
 vitally	now	REES:6
 vitally important	now	REES:6
@@ -746,7 +746,7 @@ vocabulari	now	LINGUIST:1,SPANLANG:1
 vocabularie	now	LINGUIST:1,SPANLANG:1
 vocabularies	now	LINGUIST:1,SPANLANG:1
 vocabularies and	now	LINGUIST:1,SPANLANG:1
-vocabulary	now	CHINLANG:12,ENGLISH:12,CLASSICS:9,TAPS:7,CHINA:6
+vocabulary	now	CHINLANG:12,ENGLISH:12,CLASSICS:9,TAPS:7,CHINA:6,OSPBER:5,LAW:1
 vocabulary a	all	CHINLANG:27
 vocabulary and	now	CHINLANG:7,CLASSICS:7,COMPLIT:2
 vocabulary are	all	SPECLANG:101
@@ -783,8 +783,8 @@ vocs	now	CEE:2
 vocs resuspended	now	CEE:2
 vogel	now	TAPS:3
 vogel octavio	now	TAPS:2
-voic	now	HISTORY:17,EARTHSYS:9,AFRICAAM:7,COMPLIT:7,LAW:7
-voice	now	MUSIC:27,ENGLISH:26,HISTORY:19,LAW:17,FEMGEN:14
+voic	now	HISTORY:17,EARTHSYS:9,AFRICAAM:7,COMPLIT:7,LAW:7,AMSTUD:6,CSRE:6,PWR:5
+voice	now	MUSIC:27,ENGLISH:26,HISTORY:19,LAW:17,FEMGEN:14,COMPLIT:13,EARTHSYS:10,PWR:6,GSBGEN:2,ME:1
 voice a	all	MUSIC:27
 voice and	now	ENGLISH:6,LAW:4,FEMGEN:2,TAPS:2
 voice choral	now	MUSIC:6
@@ -795,7 +795,7 @@ voice non	now	MUSIC:1
 voice parallel	all	FILMSTUD:23
 voice quality	now	LINGUIST:2
 voice to	now	GERMAN:2
-voices	now	HISTORY:17,EARTHSYS:9,AFRICAAM:7,COMPLIT:7,LAW:7
+voices	now	HISTORY:17,EARTHSYS:9,AFRICAAM:7,COMPLIT:7,LAW:7,AMSTUD:6,CSRE:6,PWR:5
 voices and	now	HISTORY:6,AMSTUD:3,PWR:3
 voices of	now	HISTORY:3,LINGUIST:1
 volatile	now	EE:2
@@ -823,7 +823,7 @@ voltaire	now	FRENCH:4,HISTORY:2
 voltaire diderot	now	FRENCH:2
 voltaire montesquieu	all	HISTORY:24
 voltammetry	now	MATSCI:2
-volume	now	CEE:3,LAW:3,ME:3,AA:2,OSPPARIS:2
+volume	now	CEE:3,LAW:3,ME:3,AA:2,OSPPARIS:2,CS:1,ENERGY:1,ENGLISH:1
 volume analysis	now	CEE:2
 volume and	now	AA:2
 volumetric	now	ENERGY:3
@@ -847,7 +847,7 @@ voter turnout	now	COMM:2
 voters	now	COMM:3,POLISCI:3,PUBLPOL:3,ECON:1,LAW:1
 voters in	now	COMM:2,POLISCI:1
 voters topics	all	COMM:20
-voting	now	POLISCI:13,LAW:11,SOC:5,COMM:4,PUBLPOL:4
+voting	now	POLISCI:13,LAW:11,SOC:5,COMM:4,PUBLPOL:4,PHIL:3,CS:2
 voting and	now	LAW:2
 voting behavior	now	POLISCI:1
 voting media	now	COMM:2
@@ -869,7 +869,7 @@ voyeuristic	now	FRENCH:2
 voyeuristic gaze	now	FRENCH:2
 vr	now	CS:3,EE:2,ARTSTUDI:1
 vr technology	now	EE:2
-vs	now	CHINLANG:6,ILAC:6,CS:4,ENGLISH:4,LINGUIST:4
+vs	now	CHINLANG:6,ILAC:6,CS:4,ENGLISH:4,LINGUIST:4,CEE:3,ECON:3,MED:3,GEOPHYS:1
 vs culture	all	ANTHRO:22
 vs direct	now	CEE:2
 vs informal	now	CHINLANG:6

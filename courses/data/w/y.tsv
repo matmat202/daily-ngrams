@@ -9,7 +9,7 @@ yang	now	PHYSICS:2
 yang mills	now	PHYSICS:2
 yard	all	PE:31
 ye	now	COMPLIT:6,LAW:2
-year	now	LAW:112,PHIL:68,HISTORY:48,CHINLANG:38,EDUC:36
+year	now	LAW:112,PHIL:68,HISTORY:48,CHINLANG:38,EDUC:36,ENGLISH:35,POLISCI:26,CEE:24,MED:17,CS:16,GEOPHYS:13,INDE:13,OSPFLOR:12,BIOE:10,OSPPARIS:10,SURG:9,EARTHSYS:8,OSPBER:8,GSBGEN:7,OSPSANTG:7,STRAMGT:7,ENGR:6,FINANCE:6,GENE:6,ME:6,OSPOXFRD:6,ESS:5,HRP:5,OB:5,OIT:5,ENERGY:4
 year 16	now	EDUC:3
 year adjustment	now	EDUC:2
 year albanian	all	SPECLANG:30
@@ -71,7 +71,7 @@ year mla	now	MLA:4
 year modern	now	CHINLANG:28
 year nahuatl	all	SPECLANG:76
 year navajo	all	SPECLANG:50
-year of	now	CHINLANG:6,INDE:3,CHEM:2,CLASSICS:2,ENGLISH:2
+year of	now	CHINLANG:6,INDE:3,CHEM:2,CLASSICS:2,ENGLISH:2,GERMAN:2,OSPFLOR:1
 year old	now	RELIGST:3,CLASSICS:2
 year on	now	ENGLISH:2
 year only	now	PHIL:3
@@ -97,7 +97,7 @@ year sign	all	SPECLANG:72
 year sociology	now	SOC:13
 year spanish	now	SPANLANG:18,OSPSANTG:6,OSPMADRD:2
 year spring	now	GEOPHYS:1
-year students	now	LAW:6,ETHICSOC:3,MED:3,MUSIC:2,CHEM:1
+year students	now	LAW:6,ETHICSOC:3,MED:3,MUSIC:2,CHEM:1,EDUC:1,MS&E:1,PHIL:1
 year swahili	all	AMELANG:141
 year tagalog	all	SPECLANG:48
 year thai	all	SPECLANG:26
@@ -122,7 +122,7 @@ year yoruba	all	AMELANG:80
 year zulu	all	AMELANG:41
 yearly	now	MS&E:2
 yearly recommended	now	MS&E:2
-years	now	LAW:47,HISTORY:28,POLISCI:21,ENGLISH:18,CLASSICS:15
+years	now	LAW:47,HISTORY:28,POLISCI:21,ENGLISH:18,CLASSICS:15,ARTHIST:13,EDUC:10,CS:9,CEE:7,STRAMGT:6,OSPFLOR:4,OSPOXFRD:4,GSBGEN:3,INDE:3,ME:3,MED:3,MS&E:3,RAD:3,AA:2,EARTHSYS:2,EMED:2,FINANCE:2,GEOPHYS:2,OB:2,OIT:2,PSYC:2,ESS:1,OSPMADRD:1,OSPSANTG:1
 years after	now	POLISCI:3,RELIGST:2
 years ago	now	HISTORY:6,LAW:5,CLASSICS:3,POLISCI:2
 years and	now	LAW:5,HISTORY:2
@@ -130,7 +130,7 @@ years has	now	ANTHRO:2,CHINA:2
 years have	now	LAW:4,AA:2
 years in	now	JAPAN:2,LAW:1
 years later	now	POLISCI:2
-years of	now	LAW:8,HISTORY:6,ARTHIST:4,AMSTUD:3,ILAC:3
+years of	now	LAW:8,HISTORY:6,ARTHIST:4,AMSTUD:3,ILAC:3,POLISCI:3,STRAMGT:2,OSPMADRD:1,OSPSANTG:1
 years or	now	PUBLPOL:2
 years the	now	LAW:4,FRENCH:3,PSYCH:1
 years this	now	LAW:2
@@ -141,7 +141,7 @@ yellowstone	all	EARTHSYS:20
 yersinia	all	BIO:24
 yersinia diverse	all	BIO:22
 yes	now	LAW:2
-yet	now	HISTORY:29,LAW:28,ARTHIST:12,RELIGST:12,CSRE:10
+yet	now	HISTORY:29,LAW:28,ARTHIST:12,RELIGST:12,CSRE:10,FEMGEN:10,EDUC:5,GENE:5,STRAMGT:5,CS:3,PSYC:3,FINANCE:2,GSBGEN:2,OB:2,EARTHSYS:1,ME:1,MS&E:1,OIT:1
 yet are	all	LAW:33
 yet it	all	POLISCI:20
 yet keep	now	POLISCI:2
@@ -155,7 +155,7 @@ yiddish and	now	JEWISHST:4,SLAVIC:4
 yiddish first	now	JEWISHST:2
 yiddish second	now	JEWISHST:2
 yiddish third	all	AMELANG:28
-yield	now	HISTORY:3,BIO:2,EE:2,LAW:2,MS&E:2
+yield	now	HISTORY:3,BIO:2,EE:2,LAW:2,MS&E:2,STRAMGT:2
 yield duration	now	MS&E:2
 yielding	now	LAW:33
 yielding activities	now	LAW:30
@@ -165,7 +165,7 @@ yjl stanford	now	TAPS:4
 yoga	now	RELIGST:1
 yoga poses	all	PE:21
 yoga will	all	PE:22
-york	now	ENGLISH:3,LAW:3,GSBGEN:2,HISTORY:2,TAPS:2
+york	now	ENGLISH:3,LAW:3,GSBGEN:2,HISTORY:2,TAPS:2,AMSTUD:1,ARTHIST:1,MGTECON:1
 york times	now	GSBGEN:2,MGTECON:1
 yoruba	all	AMELANG:89
 yoruba first	all	AMELANG:29
@@ -174,11 +174,11 @@ yoruba second	all	AMELANG:27
 yoruba third	all	AMELANG:28
 yoshimoto	now	JAPAN:2
 yoshimoto banana	now	JAPAN:2
-you	now	LAW:77,ENGLISH:54,MUSIC:54,MATH:40,HISTORY:35
+you	now	LAW:77,ENGLISH:54,MUSIC:54,MATH:40,HISTORY:35,PHIL:32,CS:30,GSBGEN:26,PWR:23,EDUC:21,OB:20,EARTHSYS:18,MED:17,PSYC:17,EE:14,CEE:13,STRAMGT:13,BIOS:12,GENE:12,MATSCI:12,AA:10,ESS:7,GEOPHYS:7,FINANCE:6,MGTECON:6,OSPOXFRD:4,SURG:4
 you a	now	LAW:2,PUBLPOL:1
-you are	now	MUSIC:43,MATH:37,LAW:13,EDUC:6,OB:5
+you are	now	MUSIC:43,MATH:37,LAW:13,EDUC:6,OB:5,CEE:4,COMPLIT:4,EARTHSYS:4,ENGLISH:4,SYMSYS:4,ENGR:3,GSBGEN:2
 you build	now	ENGR:2
-you can	now	LAW:7,TAPS:6,MED:5,CS:3,EDUC:3
+you can	now	LAW:7,TAPS:6,MED:5,CS:3,EDUC:3,OB:2,PWR:2,GSBGEN:1,OIT:1
 you come	now	OB:2
 you cultivate	now	OB:1
 you develop	now	ACCT:2
@@ -186,7 +186,7 @@ you do	now	LAW:4,PHIL:2
 you enroll	now	GENE:10,LAW:4
 you ever	now	TAPS:2
 you gain	now	BIOS:2
-you have	now	LAW:10,POLISCI:6,CS:4,PHIL:4,CSRE:3
+you have	now	LAW:10,POLISCI:6,CS:4,PHIL:4,CSRE:3,EDUC:3,ETHICSOC:3,GSBGEN:3,SYMSYS:3
 you in	now	LAW:2,PWR:1
 you know	now	HISTORY:3,CSRE:1
 you learn	now	PSYCH:2
@@ -202,26 +202,26 @@ you sign	now	BIO:7
 you the	now	LAW:3,EDUC:2
 you think	now	OB:1
 you through	now	TAPS:2
-you to	now	HISTORY:11,LAW:10,OB:9,SOC:6,ECON:5
+you to	now	HISTORY:11,LAW:10,OB:9,SOC:6,ECON:5,ENGLISH:5,GSBGEN:5,TAPS:5,CS:4,STRAMGT:3,ACCT:2,EE:2,MKTG:2
 you understand	now	STRAMGT:1
 you want	now	LAW:5,TAPS:2
-you will	now	LAW:21,PWR:16,ENGLISH:14,GSBGEN:13,SOC:12
+you will	now	LAW:21,PWR:16,ENGLISH:14,GSBGEN:13,SOC:12,CS:11,BIO:10,OB:10,EDUC:8,LINGUIST:8,AA:7,DLCL:7,MED:7,PSYC:6,CEE:5,EE:5,STRAMGT:5,ME:4,MKTG:4,FINANCE:3,EMED:2,EARTHSYS:1
 you wish	now	LAW:2
 you with	now	LAW:7,MKTG:2
 you would	now	MATSCI:9,LAW:3,MKTG:2
-you'll	now	MATH:30,PWR:8,CS:6,EDUC:4,ENGLISH:4
+you'll	now	MATH:30,PWR:8,CS:6,EDUC:4,ENGLISH:4,TAPS:2
 you'll be	now	MATH:30
 you're	now	LAW:5
 you've	now	MKTG:2
 you've done	now	MKTG:2
-young	now	EDUC:10,TAPS:5,COMPLIT:4,FEMGEN:4,HUMBIO:4
+young	now	EDUC:10,TAPS:5,COMPLIT:4,FEMGEN:4,HUMBIO:4,LAW:4,MED:4,SOC:4,CHPR:3,PEDS:2
 young adults	now	PEDS:2
 young children	now	EDUC:3,PSYCH:3
 young jean	now	TAPS:4
 young people	now	EDUC:3
 young professionals	now	SOC:2
 young stem	all	ME:21,EDUC:20
-your	now	MUSIC:56,LAW:48,MATH:38,ENGLISH:30,CS:24
+your	now	MUSIC:56,LAW:48,MATH:38,ENGLISH:30,CS:24,GSBGEN:19,EDUC:18,TAPS:18,COMPLIT:16,PWR:16,ENGR:14,MED:13,OB:13,PSYC:13,EE:12,BIOS:11,CEE:7,STRAMGT:7,BIOE:6,MKTG:6,EARTHSYS:5,ESS:4,SURG:4,GEOPHYS:3,OSPFLOR:3,OSPPARIS:2,PEDS:2,ACCT:1
 your ability	now	OB:3
 your academic	now	MKTG:2
 your career	now	GSBGEN:2
@@ -244,7 +244,7 @@ your life	now	ENGR:3,FEMGEN:1,PHIL:1,TAPS:1
 your major	now	TAPS:4
 your name	now	GERMAN:4
 your negotiation	now	OB:1
-your own	now	ENGLISH:11,LAW:8,HISTORY:7,PSYCH:6,SOC:6
+your own	now	ENGLISH:11,LAW:8,HISTORY:7,PSYCH:6,SOC:6,COMPLIT:5,EDUC:5,GSBGEN:5,PWR:5,CS:4,EE:3,OB:2
 your personal	now	GSBGEN:2
 your place	now	MUSIC:3
 your process	now	TAPS:2
@@ -259,8 +259,8 @@ your sociological	now	SOC:4
 your stories	now	FEMGEN:1,TAPS:1
 your story	now	PWR:2
 your understanding	now	ENGLISH:4
-yourself	now	PWR:4,DLCL:3,ENGLISH:3,ENGR:3,CHEMENG:2
-youth	now	EDUC:20,LAW:12,CSRE:5,EARTHSYS:5,AFRICAAM:3
+yourself	now	PWR:4,DLCL:3,ENGLISH:3,ENGR:3,CHEMENG:2,LAW:2,PHIL:2,OB:1,TAPS:1
+youth	now	EDUC:20,LAW:12,CSRE:5,EARTHSYS:5,AFRICAAM:3,FRENCH:3,HISTORY:3,HUMBIO:2
 youth a	now	CSRE:2,EDUC:2
 youth and	now	LAW:6,EDUC:5,CSRE:2
 youth correctional	all	LAW:36

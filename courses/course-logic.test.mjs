@@ -115,6 +115,15 @@ eq('shardOf: z and a are letters', [L.shardOf('zoom'), L.shardOf('art')], ['z', 
   eq('whereFor a school: only its own', L.whereFor(e, gs, gs[3]).map((d) => d.id), ['CEE', 'MS&E']);
   eq('whereFor a department: nothing', L.whereFor(e, gs, gs[0]), []);
   eq('whereFor no entry: nothing', L.whereFor(null, gs, null), []);
+  // A line carries each school's top besides Stanford's: the Stanford view stops at five, and
+  // a school view reaches past the fifth to find five of its own.
+  const H = (id) => ({ id, kind: 'dept', school: 'Humanities & Sciences' });
+  const gs2 = [...['A', 'B', 'C', 'D', 'E', 'F'].map(H), ...gs];
+  const e2 = { span: 'now', depts: [...['A', 'B', 'C', 'D', 'E', 'F'].map((id, k) => ({ id, n: 50 - k })),
+    { id: 'POLISCI', n: 12 }, { id: 'CEE', n: 4 }, { id: 'MS&E', n: 3 }] };
+  eq('whereFor all of Stanford: capped at WHERE_TOP', L.whereFor(e2, gs2, null).map((d) => d.id), ['A', 'B', 'C', 'D', 'E']);
+  eq('whereFor a school: its own past the Stanford five', L.whereFor(e2, gs2, gs[3]).map((d) => d.id), ['CEE', 'MS&E']);
+  eq('whereFor a school: its own, capped too', L.whereFor(e2, gs2, { kind: 'school', label: 'Humanities & Sciences' }).map((d) => d.id), ['A', 'B', 'C', 'D', 'E']);
 }
 
 // --- the shipped data, read the way the page reads it ---------------------------------
@@ -227,9 +236,15 @@ if (existsSync(dir + 'terms.tsv')) {
     const lastI = n - 1, depts = groups.filter((g) => g.kind === 'dept');
     const want = new Map();
     for (const g of depts) for (const [k, cs] of T.get(g.id)) (want.get(k) ?? want.set(k, []).get(k)).push([g.id, cs]);
-    const rank = (rows, i) => rows.map(([id, cs]) => [id, i == null ? cs.reduce((a, b) => a + b, 0) : cs[i]])
-      .filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)).slice(0, 5)
-      .map(([id, v]) => `${id}:${v}`).join(',');
+    // Stanford's top 5 plus each school's top 5, merged in one ranking (where.py rank()).
+    const schoolOf = new Map(depts.map((g) => [g.id, g.school]));
+    const rank = (rows, i) => {
+      const all = rows.map(([id, cs]) => [id, i == null ? cs.reduce((a, b) => a + b, 0) : cs[i]])
+        .filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+      const top = new Set(all.slice(0, 5).map(([id]) => id));
+      for (const sc of new Set(schoolOf.values())) all.filter(([id]) => schoolOf.get(id) === sc).slice(0, 5).forEach(([id]) => top.add(id));
+      return all.filter(([id]) => top.has(id)).map(([id, v]) => `${id}:${v}`).join(',');
+    };
     const files = existsSync(dir + 'w') ? readdirSync(dir + 'w') : [];
     let lines = 0, wbad = 0, misplaced = 0, wrong = 0, firstWrong = '';
     const seen = new Set();
@@ -253,6 +268,12 @@ if (existsSync(dir + 'terms.tsv')) {
     ok('where: every line matches a recount of the department tables', lines > 50000 && wrong === 0, `${wrong} of ${lines}: ${firstWrong}`);
     const ml = L.parseWhere(readFileSync(dir + 'w/m.tsv', 'utf8')).map.get('machine learning');
     ok('where: CS teaches "machine learning" most', ml?.span === 'now' && ml.depts[0].id === 'CS', JSON.stringify(ml));
+    // The reason the line carries school tops: Engineering's view of "climate" names more
+    // than CEE, which is all the Stanford-wide five held.
+    const cl = L.parseWhere(readFileSync(dir + 'w/c.tsv', 'utf8')).map.get('climate');
+    const eng = L.whereFor(cl, groups, groups.find((g) => g.kind === 'school' && g.label === 'Engineering')).map((d) => d.id);
+    ok('where: Engineering view of "climate" names 5 departments, CEE first', eng.length === 5 && eng[0] === 'CEE', JSON.stringify(eng));
+    eq('where: Stanford view of "climate" is still the top five', L.whereFor(cl, groups, null).map((d) => d.id), ['CEE', 'EARTHSYS', 'LAW', 'ESS', 'POLISCI']);
   }
   for (const p of meta.presets) {
     ok(`preset "${p.label}" terms are already keys`, p.terms.every((t) => key(t) === t), JSON.stringify(p.terms));

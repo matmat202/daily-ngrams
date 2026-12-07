@@ -178,12 +178,16 @@ export function parseWhere(tsv) {
   return { map, bad };
 }
 
-/* The departments to name for a term under the current group: all of them for all of
- * Stanford, only the school's own for a school, none for a department (it is the chart). */
+/* The departments to name for a term under the current group: the first WHERE_TOP for all
+ * of Stanford, the first WHERE_TOP of the school's own for a school, none for a department
+ * (it is the chart). A line holds the Stanford-wide top AND each school's top (where.py),
+ * ranked as one, so the cap is what keeps the Stanford view to five. */
+export const WHERE_TOP = 5;
 export function whereFor(entry, groups, group) {
   if (!entry || group?.kind === 'dept') return [];
   const byId = new Map((groups || []).filter((g) => g.kind === 'dept').map((g) => [g.id, g]));
   return entry.depts
     .map((d) => ({ ...d, g: byId.get(d.id) }))
-    .filter((d) => d.g && (!group || d.g.school === group.label));
+    .filter((d) => d.g && (!group || d.g.school === group.label))
+    .slice(0, WHERE_TOP);
 }
