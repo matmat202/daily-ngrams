@@ -129,6 +129,51 @@ eq('shortDept keeps other names', L.shortDept('School of Education'), 'School of
   eq('PEAK_TICKS run 0-100', L.PEAK_TICKS, [0, 25, 50, 75, 100]);
 }
 
+// --- where it is used most ----------------------------------------------------------
+{
+  const bs = L.bins(1950, 2009);
+  const R = (year, dept, title) => ({ year, dept, id: `${year}${dept}${title}`, title, f: L.fold(title) });
+  // Five departments, deliberately out of rank order in the rows: 7 x4, 2 x3, 5 x3 (a tie
+  // with 2), 9 x2, 4 x1. Theses with no department (-1) are commonest of all, and one 1940
+  // title falls outside the bins.
+  const rows = [
+    R(1950, 4, 'Neural nets'), R(1951, 5, 'Neural a'), R(1952, 7, 'Neural b'), R(1953, 2, 'Neural c'),
+    R(1960, 9, 'Neural d'), R(1961, 7, 'Neural e'), R(1962, 5, 'Neural f'), R(1970, -1, 'Neural g'),
+    R(1971, -1, 'Neural h'), R(1972, -1, 'Neural i'), R(1973, -1, 'Neural j'), R(1974, -1, 'Neural k'),
+    R(1990, 2, 'Neural l'), R(1991, 7, 'Neural m'), R(1992, 9, 'Neural n'), R(1993, 5, 'Neural o'),
+    R(2000, 2, 'Neural p'), R(2001, 7, 'Neural q'), R(2002, 3, 'Unrelated title'), R(1940, 3, 'Neural r'),
+  ];
+  const w = (rs, i0 = 0, n = 5, min = 1) => L.whereUsed(rs, bs, 'neural', i0, n, min).map((d) => [d.dept, d.n]);
+  eq('where: most first, a tie by department index', w(rows), [[7, 4], [2, 3], [5, 3], [9, 2], [4, 1]]);
+  eq('where: the same rows in reverse give the same ranking', w([...rows].reverse()), [[7, 4], [2, 3], [5, 3], [9, 2], [4, 1]]);
+  eq('where: the tie is ordered both ways round', w(rows.filter((r) => r.dept === 5 || r.dept === 2).reverse()), [[2, 3], [5, 3]]);
+  eq('where: at most n', w(rows, 0, 2), [[7, 4], [2, 3]]);
+  eq('where: min drops the rare ones, keeps the one AT min', w(rows, 0, 5, 3), [[7, 4], [2, 3], [5, 3]]);
+  eq('where: the default min is WHERE_MIN', L.whereUsed(rows, bs, 'neural').map((d) => d.n).every((n) => n >= L.WHERE_MIN), true);
+  eq('where: WHERE_MIN is 3', L.WHERE_MIN, 3);
+  // i0 = 8 is the bin 1990-94: only the 1990s and 2000s rows count.
+  eq('where: the year window starts at bin i0', w(rows, 8), [[2, 2], [7, 2], [5, 1], [9, 1]]);
+  eq('where: the window runs to the last bin', w(rows, 10), [[2, 1], [7, 1]]);
+  eq('where: a word nobody used', w(rows.filter((r) => r.dept === 3)), []);
+  eq('where: no matcher, no ranking', L.whereUsed(rows, bs, '***'), []);
+  eq('where: a bin past the end', L.whereUsed(rows, bs, 'neural', 99), []);
+}
+
+// --- x-axis year labels ---------------------------------------------------------------
+{
+  const yrs = (bs, i0, every) => L.axisBins(bs, i0, every).map((i) => bs[i].y0 - (bs[i].y0 % 5));
+  const th = L.bins(1910, 2026);
+  // The phone chart of every year: 1910 sat 10 years from 1920 under a 40-year step.
+  eq('axis: a window start too close to the next label is dropped', yrs(th, 0, 40), [1920, 1960, 2000]);
+  eq('axis: half a step away is far enough', yrs(th, 0, 20), [1910, 1920, 1940, 1960, 1980, 2000, 2020]);
+  eq('axis: a round window start is labelled once', yrs(th, 10, 20), [1960, 1980, 2000, 2020]);
+  eq('axis: an unround start well clear is kept', yrs(L.bins(1892, 2026), 0, 40), [1890, 1920, 1960, 2000]);
+  eq('axis: a start just under half a step is dropped', yrs(L.bins(1905, 2026), 0, 40), [1920, 1960, 2000]);
+  eq('axis: the gap is measured from the start\'s round year', yrs(L.bins(1903, 2026), 0, 40), [1900, 1920, 1960, 2000]);
+  eq('axis: a start exactly half a step away is kept', yrs(L.bins(1900, 2026), 0, 40), [1900, 1920, 1960, 2000]);
+  eq('axis: the clipped first bin labels by its round year', yrs(L.bins(1903, 1960), 0, 10), [1900, 1910, 1920, 1930, 1940, 1950, 1960]);
+}
+
 // --- the shipped data, read the way the page reads it ---------------------------------
 const dir = fileURLToPath(new URL('./data/', import.meta.url));
 if (existsSync(dir + 'theses.tsv')) {
@@ -162,6 +207,18 @@ if (existsSync(dir + 'theses.tsv')) {
   // every charted bin but the running last one is dense enough that one title is not a trend
   ok(`every full charted bin holds ${meta.minBin}+ theses`, tot.slice(0, -1).every((n) => n >= meta.minBin), JSON.stringify(tot));
   ok('the bin before the chart is too thin to chart', L.totals(rows, L.bins(meta.chartFirst - 5, meta.chartFirst - 1))[0] < meta.minBin);
+  // "Where it is used most" recounts the shipped rows another way: per department by hand.
+  if (meta.depts.length) {
+    const ee = meta.depts.indexOf('Department of Electrical Engineering');
+    const top = L.whereUsed(rows, bs, 'computer*');
+    eq('where: computer* is used most in Electrical Engineering', top[0] && top[0].dept, ee);
+    const re = L.matcher('computer*');
+    eq('where: its count is the hand recount', top[0] && top[0].n,
+      rows.filter((x) => x.dept === ee && x.year >= meta.chartFirst && re.test(x.f)).length);
+    ok('where: never more than five, never under WHERE_MIN', ['war', 'women', 'dna', 'climate'].every((t) => {
+      const d = L.whereUsed(rows, bs, t); return d.length >= 1 && d.length <= 5 && d.every((x) => x.n >= L.WHERE_MIN);
+    }));
+  }
   // Anti-vacuity: words whose history is known must move the way history says, so a
   // matcher that matches nothing (or everything) cannot pass.
   const r = (t) => L.rates(L.counts(rows, bs, t), tot);

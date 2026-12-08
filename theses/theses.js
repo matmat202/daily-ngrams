@@ -1,7 +1,7 @@
 import {
   bins, binLabel, shortDept, parseTerms, parseRows, totals, counts, rates, examples, peak, niceTicks,
   fmtRate, encodeState, decodeState, VIEW, fitLabels, relative, PEAK_TICKS,
-  windowStart, yearStep, windowMax, peakNote,
+  windowStart, yearStep, windowMax, peakNote, whereUsed, axisBins, WHERE_MIN,
 } from './thesis-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -89,11 +89,9 @@ function draw() {
     ax.append(el('text', { x: M.l - 6, y: y(t) + 4, 'text-anchor': 'end' }, peakMode ? `${t}%` : fmtRate(t)));
   }
   const every = yearStep(BINS.at(-1).y1 - BINS[i0].y0, narrow);
-  BINS.forEach((b, i) => {
-    const round = b.y0 - (b.y0 % 5);
-    if (i < i0 || (round % every !== 0 && i !== i0)) return;
-    ax.append(el('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, String(round)));
-  });
+  for (const i of axisBins(BINS, i0, every)) {
+    ax.append(el('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, String(BINS[i].y0 - (BINS[i].y0 % 5))));
+  }
   svg.append(ax);
 
   const labels = [];
@@ -198,7 +196,57 @@ function draw() {
   });
   unpin = () => { pinned = -1; focus(-1); };
 
+  drawWhere(i0);
   drawTable();
+}
+
+// "Where it is used most": the departments whose titles use each word most, in the
+// chart's year window. Tapping one charts that department alone, so in a department
+// view there is nothing to rank and the box is empty.
+function drawWhere(i0) {
+  const box = $('whereBox');
+  if (dept >= 0 || !current.length) { box.replaceChildren(); return; }
+  const rows = [];
+  for (const s of current) {
+    const ds = whereUsed(ROWS, BINS, s.term, i0);
+    if (!ds.length) continue;
+    const p = document.createElement('p');
+    const sw = document.createElement('span');
+    sw.className = 'sw'; sw.style.background = COLORS[s.slot];
+    const b = document.createElement('b');
+    b.textContent = s.term;
+    p.append(sw, b, ': ');
+    for (const d of ds) {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.dataset.d = String(d.dept);
+      btn.title = `Chart ${shortDept(META.depts[d.dept])} only`;
+      btn.textContent = `${shortDept(META.depts[d.dept])} ${d.n.toLocaleString('en-US')}`;
+      btn.addEventListener('click', () => pickDept(d.dept));
+      p.append(btn, ' ');
+    }
+    rows.push(p);
+  }
+  if (!rows.length) { box.replaceChildren(); return; }
+  const h = document.createElement('h3');
+  h.textContent = `Where ${current.length > 1 ? 'they are' : 'it is'} used most${i0 > 0 ? `, since ${BINS[i0].y0}` : ''}`;
+  const note = document.createElement('p');
+  note.className = 'wnote';
+  note.textContent = `Titles using the word in each department, as SearchWorks records it (so a department that was renamed appears under each name); fewer than ${WHERE_MIN} are left out. Tap one to chart it alone.`;
+  box.replaceChildren(h, ...rows, note);
+}
+
+function pickDept(k) {
+  const sel = $('dept');
+  if (![...sel.options].some((o) => o.value === String(k))) {
+    const o = document.createElement('option');
+    o.value = String(k);
+    o.textContent = `${shortDept(META.depts[k])} (${META.deptCounts[k].toLocaleString('en-US')})`;
+    sel.append(o);
+  }
+  dept = k; sel.value = String(k);
+  unpin();
+  show(parseTerms($('q').value));
+  sel.scrollIntoView({ block: 'nearest' });
 }
 
 function drawTable() {

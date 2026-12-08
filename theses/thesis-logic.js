@@ -147,6 +147,35 @@ export function rates(cs, ts) {
   return ts.map((tot, i) => (!tot || cs[i] == null ? null : (cs[i] / tot) * PER));
 }
 
+/* Which departments' titles use a term most: titles matching it per department, over the
+ * bins from i0 on (the year window the chart shows), most first and ties by department
+ * index, at most n, and only departments with at least min of them. Theses with no
+ * department on record (dept -1) are left out: they have nowhere to be tapped to. */
+export const WHERE_MIN = 3;
+export function whereUsed(rows, bs, term, i0 = 0, n = 5, min = WHERE_MIN) {
+  const re = matcher(term);
+  if (!re || !bs[i0]) return [];
+  const y0 = bs[i0].y0, y1 = bs.at(-1).y1;
+  const c = new Map();
+  for (const r of rows) {
+    if (r.dept < 0 || r.year < y0 || r.year > y1 || !re.test(r.f)) continue;
+    c.set(r.dept, (c.get(r.dept) || 0) + 1);
+  }
+  return [...c].filter(([, k]) => k >= min).sort((a, b) => b[1] - a[1] || a[0] - b[0])
+    .slice(0, n).map(([dept, k]) => ({ dept, n: k }));
+}
+
+/* The bins whose round year labels the x axis: every `every` years, and the window's first
+ * bin too unless the next label sits under half a step away, where the two collide on a
+ * phone (1910 against 1920 once read "19101920"). */
+export function axisBins(bs, i0, every) {
+  const round = (b) => b.y0 - (b.y0 % STEP);
+  const out = [];
+  bs.forEach((b, i) => { if (i > i0 && round(b) % every === 0) out.push(i); });
+  if (bs[i0] && (!out.length || round(bs[out[0]]) - round(bs[i0]) >= every / 2)) out.unshift(i0);
+  return out;
+}
+
 /* The matching titles in one bin, newest first, at most n: what the tooltip lists. */
 export function examples(rows, bs, i, term, dept = -1, n = 5) {
   const re = matcher(term);
