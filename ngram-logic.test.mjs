@@ -637,5 +637,59 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   eq('no terms, no note', [L.ocrNote([], NOISE, P), L.ocrNote(null, NOISE, P)], [null, null]);
 }
 
+/* The guards inside the OCR-noise family (2026-12-08). bin/mutwatch had seven survivors here
+ * reading `same`, but the equivalence sweep never called these functions at all, so `same`
+ * meant "never run", not "equivalent" -- all seven change behaviour once the sweep reaches
+ * them. Each case below is an input that ONLY its mutant gets wrong; the realistic fixtures
+ * above reach none of them. NOTE: eq() compares with JSON.stringify, which renders NaN as
+ * `null` -- so the non-finite cases are asserted through String(), or they would pass while
+ * actually returning NaN. */
+{
+  const pb = (y0, y1) => ({ y0, y1, start: `${y0}-01-01`, end: `${y1}-12-31`, src: 'print' });
+  const B04 = pb(1900, 1904);
+  const file = (over) => ({ median_per10k: 100, noisy_at: 3,
+    bins: { '1900-1904': { total: 10, hits: 1, per10k: 400 } }, ...over });
+
+  // noiseAt: typeof-number alone is not enough, because NaN and Infinity are both numbers.
+  // A rate the generator could not produce must read "not known", never flow on as a value.
+  for (const [label, per10k] of [['NaN', NaN], ['Infinity', Infinity], ['-Infinity', -Infinity]])
+    eq(`noiseAt rejects a ${label} rate rather than passing it on`,
+      String(L.noiseAt(file({ bins: { '1900-1904': { total: 1, hits: 1, per10k } } }), B04)), 'null');
+
+  // noiseRatio's first guard. An UNMEASURED bin against a perfectly good median must stay
+  // null: dropping the guard divides null by the median and reports 0, which the page would
+  // draw as "this period's scans are spotless" -- the exact opposite of "we did not measure it".
+  eq('an unmeasured bin is null, not a ratio of 0',
+    L.noiseRatio(file({ bins: {} }), B04), null);
+  eq('an unmeasured bin is not noisy and not clean either',
+    [L.noiseRatio(file({ bins: {} }), B04), L.isNoisyBin(file({ bins: {} }), B04)], [null, false]);
+
+  // noiseRatio's `med > 0` is a positivity test, not a "greater than one" test: a median
+  // below 1 is small, not unusable, and the ratio must still be computed from it.
+  eq('a median between 0 and 1 is still a usable denominator',
+    L.noiseRatio(file({ median_per10k: 0.5 }), B04), 800);
+  eq('a median of exactly 0 is not', L.noiseRatio(file({ median_per10k: 0 }), B04), null);
+
+  // isNoisyBin's `at > 0` likewise: a threshold of 0.5x is permissive, not unusable.
+  eq('a threshold between 0 and 1 is applied, not discarded',
+    [L.isNoisyBin(file({ noisy_at: 0.5 }), B04), L.isNoisyBin(file({ noisy_at: 0 }), B04)], [true, false]);
+
+  // isNoisyBin's typeof check. '3' > 0 is true, so a threshold that arrived as a STRING
+  // slips past a bare positivity test and gets compared against the ratio. The file is
+  // generated, but the function is exported and its contract is the guard, not the caller.
+  eq('a numeric-string threshold is refused, not compared',
+    [L.isNoisyBin(file({ noisy_at: '3' }), B04), L.isNoisyBin(file({ noisy_at: true }), B04)], [false, false]);
+
+  // binKey: a bin missing y0 or y1 has no key, so it must not be looked up at all. Only a
+  // file that CARRIES the key those mutants build can tell the miss from the refusal.
+  const KEYED = file({ bins: { ...file().bins,
+    'null-1904': { total: 10, hits: 1, per10k: 777 },
+    '1900-null': { total: 10, hits: 1, per10k: 888 } } });
+  eq('a bin with no y0 or no y1 is never looked up',
+    [L.noiseAt(KEYED, { y0: null, y1: 1904, src: 'print' }),
+     L.noiseAt(KEYED, { y0: 1900, y1: null, src: 'print' }),
+     L.noiseAt(KEYED, B04)], [null, null, 400]);
+}
+
 console.log(`${fail ? 'FAILED' : 'ok'}: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
