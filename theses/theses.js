@@ -288,7 +288,7 @@ async function main() {
   // Only departments with META.minDept+ theses are offered; a URL may still name a smaller
   // one, which then gets its own option rather than a select that shows something else.
   const menu = [...(META.menu || [])];
-  const st0 = decodeState(location.search, META.depts);
+  const st0 = decodeState(location.search, META.depts, META.aliases);
   if (st0.dept >= 0 && !menu.includes(st0.dept)) menu.unshift(st0.dept);
   for (const k of menu) {
     const o = document.createElement('option');
@@ -310,7 +310,7 @@ async function main() {
   $('form').addEventListener('submit', (e) => { e.preventDefault(); show(terms()); });
   let lastW = innerWidth;
   addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; draw(); } });
-  const st = decodeState(location.search, META.depts);
+  const st = decodeState(location.search, META.depts, META.aliases);
   const setScale = (v) => {
     scale = v;
     for (const b of document.querySelectorAll('#scaleBtns button')) b.setAttribute('aria-pressed', String(b.dataset.scale === scale));

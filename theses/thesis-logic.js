@@ -204,10 +204,13 @@ export function encodeState(terms, deptName, scale = 'rate', from = null) {
   const s = p.toString();
   return s ? `?${s}` : '';
 }
-export function decodeState(search, depts = []) {
+// aliases maps a merged-away spelling of a department to the name it was merged into
+// (build.py spelling()), so a link shared before the merge still opens that department.
+export function decodeState(search, depts = [], aliases = {}) {
   const p = new URLSearchParams(search || '');
   const q = p.get('q');
-  const d = depts.indexOf(p.get('d'));
+  const name = p.get('d');
+  const d = depts.indexOf(Object.hasOwn(aliases, name) ? aliases[name] : name);
   const from = FROMS.find((f) => f != null && String(f) === p.get('from')) ?? null;
   return { terms: q == null ? null : parseTerms(q), dept: d, scale: p.get('scale') === 'peak' ? 'peak' : 'rate', from };
 }

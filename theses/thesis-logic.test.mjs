@@ -118,6 +118,12 @@ eq('shortDept keeps other names', L.shortDept('School of Education'), 'School of
   eq('an unknown department is dropped', L.decodeState('?q=x&d=Nope', depts).dept, -1);
   eq('no q is null terms', L.decodeState('', depts).terms, null);
   eq('a hand-edited q is cleaned', L.decodeState('?q=Neur*,(war)', depts).terms, ['neur*', 'war']);
+  // A link shared before build.py merged a department's spellings names the old string.
+  const al = { 'Education School': 'School of Education', 'Gone Dept': 'Department of Nothing' };
+  eq('a merged-away spelling opens the department it joined', L.decodeState('?q=x&d=Education+School', depts, al).dept, 1);
+  eq('the merged name itself still opens directly', L.decodeState('?q=x&d=School+of+Education', depts, al).dept, 1);
+  eq('an alias to a name not shipped is dropped', L.decodeState('?q=x&d=Gone+Dept', depts, al).dept, -1);
+  eq('an inherited key is not an alias', L.decodeState('?q=x&d=toString', depts, al).dept, -1);
 }
 
 // --- shared helpers really are the Daily page's ---------------------------------------
@@ -199,6 +205,21 @@ if (existsSync(dir + 'theses.tsv')) {
     ok('the menu is sorted by short name', names.every((n, i) => i === 0 || names[i - 1] <= n), names.slice(0, 5).join(' | '));
     ok('Physics is in the menu by its short name', names.includes('physics'));
     eq('department counts match the rows', meta.deptCounts, meta.depts.map((_, k) => rows.filter((r) => r.dept === k).length));
+    // build.py spelling(): names that differ only by the 'Department (of)' affix, '&' for
+    // 'and', case or spacing are one department, and shipping two split its menu entry and
+    // its count ('English' 1,429 beside 'English Department' 123 until 2026-12-10).
+    const spelling = (d) => L.shortDept(d).replace(/\s+Department$/, '').replace(/&/g, ' and ').split(/\s+/).filter(Boolean).join(' ').toLowerCase();
+    const byKey = new Map();
+    for (const d of meta.depts) byKey.set(spelling(d), [...(byKey.get(spelling(d)) || []), d]);
+    const split = [...byKey.values()].filter((v) => v.length > 1);
+    ok('no department is shipped under two spellings', split.length === 0, JSON.stringify(split.slice(0, 3)));
+    const aliases = meta.aliases || {};
+    ok('every alias points at a shipped department', Object.values(aliases).every((d) => meta.depts.includes(d)));
+    ok('no alias is itself still shipped', Object.keys(aliases).every((d) => !meta.depts.includes(d)));
+    ok('every alias is the same spelling as its department', Object.entries(aliases).every(([a, d]) => spelling(a) === spelling(d)));
+    const en = meta.depts.indexOf('Department of English');
+    eq('English holds its English Department theses too', en >= 0 ? meta.deptCounts[en] : -1, 1552);
+    eq('an old English Department link opens English', L.decodeState('?q=x&d=English+Department', meta.depts, aliases).dept, en);
   }
   const bs = L.bins(meta.chartFirst, meta.last);
   const tot = L.totals(rows, bs);
