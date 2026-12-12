@@ -75,6 +75,14 @@ eq('colon cannot inject a field', L.cleanTerm('publish_date:[1900 TO 2000]'), 'p
 eq('curly apostrophe kept as straight', L.cleanTerm('Women’s'), "women's");
 eq('hyphenated word kept', L.cleanTerm('co-ed'), 'co-ed');
 eq('stray hyphens trimmed', L.cleanTerm('- war -'), 'war');
+// Two edges of the same two replaces, neither reachable from the cases above.
+//  (a) the /g on the curly-quote replace: 'Women’s' has ONE, so dropping the flag changes
+//      nothing. A second one is lost to the operator strip and becomes a word break.
+//  (b) the leading-junk '+'. As '*' it matches the EMPTY string at ^ before the leading space,
+//      which consumes the only turn the '(^|\s)' branch had at index 0, so the leading hyphen
+//      survives. '- war -' above has no leading space; a quoted phrase makes one.
+eq('two curly apostrophes, not just the first', L.cleanTerm('rock’n’roll'), "rock'n'roll");
+eq('a quoted phrase loses its hyphens at both ends', L.cleanTerm('"-war-"'), 'war');
 eq('non-latin letters kept', L.cleanTerm('Ñandú'), 'ñandú');
 eq('punctuation only is null', L.cleanTerm('*&^%'), null);
 eq('empty is null', L.cleanTerm(''), null);
@@ -206,6 +214,12 @@ eq('empty state', L.encodeState([]), '');
   const last = L.BINS.at(-1);
   eq('no tail on or before WEB_LAST', [L.tailPlan(L.BINS, L.WEB_LAST), L.tailPlan(L.BINS, '2026-01-01')], [null, null]);
   for (const bad of [null, undefined, '', 'today', '2026-11-1', 20261112]) eq(`no tail for a bad date ${JSON.stringify(bad)}`, L.tailPlan(L.BINS, bad), null);
+  // None of those bad dates CONTAINS a date, so the regex's own anchors were unobserved. Junk
+  // around one is worse than junk instead of one: without the '$' the tail runs to
+  // '2026-11-12 extra' (a bin end that is not a date); without the '^' the string sorts above
+  // the span and the tail silently jumps to the end of 2029.
+  for (const bad of ['2026-11-12 extra', 'x2026-11-12', '12026-11-12'])
+    eq(`no tail for a date with junk around it ${JSON.stringify(bad)}`, L.tailPlan(L.BINS, bad), null);
   const p = L.tailPlan(L.BINS, '2026-11-12');
   eq('tail moves the last bin to today', [p.bin.start, p.bin.end, p.bin.y0, p.bin.y1, p.bin.src], [last.start, '2026-11-12', 2025, 2026, 'web']);
   eq('tail asks only the open year', p.years.map((y) => [y.y0, y.start, y.end]), [[2026, '2026-01-01', '2026-11-12']]);
@@ -336,6 +350,10 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   eq('it never shrinks a long label past one character', L.fitLabels(['sustainability'], m10, { ...box, max: 11 }).texts, ['s…']);
   eq('the default max is 120', L.fitLabels(['sustainability'], (t) => 11 * [...t].filter((c) => c !== '…').length, box).margin, 110);
   eq('no labels and no minimum: the margin is just pad and gap', L.fitLabels([], m10, { min: 0 }).margin, 12);
+  // Every measure above returns a whole number of px, so Math.ceil could not be told from
+  // Math.floor: a real canvas measureText does not. A label 10.4 px wide needs 11 px of margin,
+  // not 10, or its last pixel column is clipped.
+  eq('a fractional width is rounded UP into the margin', L.fitLabels(['a'], (t) => 10.4 * [...t].filter((c) => c !== '\u2026').length, { min: 0, pad: 0, gap: 0 }).margin, 11);
 
   // Every preset term on the three pages, at a desktop margin, is drawn whole.
   const here = fileURLToPath(new URL('.', import.meta.url));
