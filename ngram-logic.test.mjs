@@ -532,6 +532,44 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
   eq('window: no bins', [L.windowStart([], 1990), L.windowStart(undefined, 1990)], [0, 0]);
   // a three-bin run, misordered values, so min/max/first cannot pass by accident
   const s3 = [[90, null, 4, 7], [3, 50, null, 2]];
+  {
+    // suggestFrom: series aligned to B; at(y) is the bin index starting at year y.
+    const z = () => B.map(() => 0);
+    const late = z(); late[at(1990)] = 3; late[B.length - 1] = 100;          // nothing before 1990
+    const mid = z(); mid[at(1950)] = 40; mid[B.length - 1] = 100;            // a real 1950s life
+    const old = z(); old[at(1915)] = 20; old[B.length - 2] = 100;             // 1918: a fifth of its peak
+    const edge = z(); edge[at(1985)] = 5; edge[B.length - 1] = 100;           // exactly 5% before 1990
+    const over = z(); over[at(1985)] = 5.01; over[B.length - 1] = 100;        // just over 5%
+    const nul = late.map((r, i) => (i === at(1900) ? null : r));              // an uncounted bin
+    eq('suggest: a 2020s word on all years gets 1990', L.suggestFrom(B, [late], null), 1990);
+    eq('suggest: a word with a 1950s life gets no window', L.suggestFrom(B, [mid], null), null);
+    const sixties = z(); sixties[at(1970)] = 50; sixties[B.length - 1] = 100;   // quiet before 1960 only
+    eq('suggest: quiet before 1960 is not a squeeze (half the axis): nothing', L.suggestFrom(B, [sixties], null), null);
+    eq('the 1960 window keeps more than a third of the axis (why it is never offered from all)', 3 * (B.length - at(1960)) > B.length, true);
+    eq('the 1990 window keeps at most a third (why it is)', 3 * (B.length - at(1990)) <= B.length, true);
+    // the squeeze bound at its edge, on synthetic runs with the windows at chosen indices
+    const R9 = [1890, 1910, 1930, 1960, 1970, 1980, 1990, 2000, 2010].map((y0) => ({ y0 }));
+    eq('squeeze: 3 of 9 points kept is a third: offered', L.suggestFrom(R9, [[0, 0, 0, 0, 0, 0, 1, 2, 3]], null), 1990);
+    const R8 = [1890, 1910, 1960, 1970, 1980, 1990, 2000, 2010].map((y0) => ({ y0 }));
+    eq('squeeze: 3 of 8 points kept is over a third: not offered', L.suggestFrom(R8, [[0, 0, 0, 0, 0, 1, 2, 3]], null), null);
+    const R9b = [1890, 1900, 1910, 1920, 1930, 1940, 1960, 1990, 2000].map((y0) => ({ y0 }));
+    eq('squeeze: when both windows qualify the LATER one is offered', L.suggestFrom(R9b, [[0, 0, 0, 0, 0, 0, 0.1, 2, 3]], null), 1990);
+    eq('squeeze: never re-offers the current window', L.suggestFrom(R9b, [[0, 0, 0, 0, 0, 0, 0, 2, 3]], 1990), null);
+    eq('suggest: no bins, nothing to window', L.suggestFrom([], [[5]], null), null);
+    eq('squeeze: measured against the CURRENT window, not all years (6 of 9 drawn from 1960)', L.suggestFrom(R9, [[0, 0, 0, 0, 0, 0, 1, 2, 3]], 1960), null);
+    eq('suggest: a 1918 life a fifth of the peak blocks every window', L.suggestFrom(B, [old], null), null);
+    eq('suggest: exactly the share still counts as quiet', L.suggestFrom(B, [edge], null), 1990);
+    eq('suggest: just over the share does not', L.suggestFrom(B, [over], null), null);
+    eq('suggest: every word must be quiet, not just one', L.suggestFrom(B, [late, mid], null), null);
+    eq('suggest: order of words does not matter', L.suggestFrom(B, [mid, late], null), null);
+    eq('suggest: a never-found word does not block', L.suggestFrom(B, [late, z()], null), 1990);
+    eq('suggest: nothing found suggests nothing', [L.suggestFrom(B, [z()], null), L.suggestFrom(B, [], null), L.suggestFrom(B, undefined, null)], [null, null, null]);
+    eq('suggest: an uncounted bin is skipped, not read as 0 or a peak', L.suggestFrom(B, [nul], null), 1990);
+    eq('suggest: a run with no offered window in it suggests nothing', L.suggestFrom(B.slice(0, 4), [[0, 0, 0, 9]], null), null);
+    eq('suggest: already at 1990 suggests nothing', L.suggestFrom(B, [late], 1990), null);
+    eq('suggest: at 1960 a 2020s word is not squeezed enough to nudge', L.suggestFrom(B, [late], 1960), null);
+    eq('suggest: the peak may sit before the window (a 1950 peak, quiet after) is not hidden', L.suggestFrom(B, [(() => { const r = z(); r[at(1950)] = 100; r[B.length - 1] = 4; return r; })()], null), null);
+  }
   eq('windowMax: the whole run', L.windowMax(s3, 0), 90);
   eq('windowMax: a 1940s peak does not hold the axis up', L.windowMax(s3, 1), 50);
   eq('windowMax: from index 2 on', L.windowMax(s3, 2), 7);

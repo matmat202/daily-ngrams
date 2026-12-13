@@ -52,6 +52,8 @@ form input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visi
 .legend li{display:flex;align-items:center;gap:6px;color:var(--ink)}
 .legend .sw{width:14px;height:3px;border-radius:2px}
 .legend .peak{color:var(--ink-2)}
+.hint{font-size:13px;color:var(--ink-2);margin:0 4px 6px}
+.hint button{font:inherit;font-size:12px;padding:3px 9px;margin-left:2px;border:1px solid var(--accent);border-radius:999px;background:transparent;color:var(--accent);font-weight:600;cursor:pointer}
 .status{font-size:13px;color:var(--ink-2);margin:2px 4px 6px;min-height:1.2em}
 .status.err{color:var(--accent)}
 #chart{position:relative}
@@ -118,6 +120,7 @@ input,select,textarea{font-size:16px!important}
       <button type="button" data-from="1960" aria-pressed="false">Since 1960</button>
       <button type="button" data-from="1990" aria-pressed="false">Since 1990</button></div>
     <ul class="legend" id="legend"></ul>
+    <p class="hint" id="hint" hidden></p>
     <p class="status" id="status" role="status" aria-live="polite"></p>
     <div id="chart"></div>
     <p class="note">Articles per 10,000 that contain the word at least once. The archive's search

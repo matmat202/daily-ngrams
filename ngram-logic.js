@@ -345,6 +345,34 @@ export function yearStep(years, narrow) {
 export const windowMax = (series, i0) =>
   Math.max(0, ...series.flatMap((v) => v.slice(i0).filter((r) => r != null)));
 
+/* The window to suggest for what is drawn, or null. A word of the 2020s on the full axis
+ * is a flat line and a spike in the last 20 px of a phone; the "Since" buttons fix that but
+ * sit unpressed above a chart that does not say it needs them. Suggest the LATEST offered
+ * window later than the current one before which every drawn word stays at or under
+ * SUGGEST_SHARE of its own peak, so a word with a real earlier life (a 1918 spike at a
+ * fifth of its peak) is never offered a window that would hide it. A word never found
+ * does not count either way; nothing found at all suggests nothing. And only a squeeze is
+ * worth a nudge: the window must keep at most the last third of the points now drawn, so
+ * "Computers arrive" (quiet before 1960, half the axis) is left alone on the landing page. */
+export const SUGGEST_SHARE = 0.05;
+export function suggestFrom(bins, series, from) {
+  const live = (series || []).filter((rs) => rs.some((r) => r > 0));
+  if (!live.length) return null;
+  const n = bins?.length ?? 0, cur = windowStart(bins, from);
+  // The squeeze bound also rules out the current window and every earlier one, and
+  // null (all years) starts at 0, so it is skipped too.
+  for (const f of [...FROMS].sort((a, b) => b - a)) {
+    const i0 = windowStart(bins, f);
+    if (i0 === 0 || 3 * (n - i0) > n - cur) continue;
+    const quiet = live.every((rs) => {
+      const peak = Math.max(...rs.filter((r) => r != null));
+      return rs.slice(0, i0).every((r) => r <= SUGGEST_SHARE * peak); // null <= x: an uncounted bin is quiet
+    });
+    if (quiet) return f;
+  }
+  return null;
+}
+
 /* Axis ticks: 0 and round steps (1/2/5 x 10^n) to at least max, 3-6 ticks. */
 export function niceTicks(max) {
   if (!(max > 0)) return [0, 1];

@@ -3,7 +3,7 @@ import {
   fmtRate, encodeState, decodeState, decodeDropped, mapLimit, yearBins, yearRates,
   isWeb, scaled, webCounts, ocrNoisy, peakNote, tailPlan, applyTail, dayLabel, droppedTerms, fitLabels, ocrNote, isNoisyBin, noiseRatio,
   ignoredByIndex, plotted, relative, PEAK_TICKS, decodeScale,
-  decodeFrom, windowStart, yearStep, windowMax,
+  decodeFrom, windowStart, yearStep, windowMax, suggestFrom, SUGGEST_SHARE,
 } from './ngram-logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -205,7 +205,31 @@ async function show(terms, { push = true, quiet = false, dropped = [] } = {}) {
   }
 }
 
+function setFrom(v) {
+  from = v;
+  for (const b of document.querySelectorAll('#fromBtns button')) b.setAttribute('aria-pressed', String(b.dataset.from === String(from ?? '')));
+}
+function chooseFrom(v) {
+  setFrom(v);
+  history.replaceState(null, '', location.pathname + encodeState(shown, scale, from));
+  unpin(); draw();
+}
+
+/* A word that lives after `f` gets one tap to start the chart there (suggestFrom says when). */
+function drawHint() {
+  const p = $('hint');
+  const f = suggestFrom(bins, current.map((s) => s.rates), from);
+  p.hidden = f == null;
+  if (f == null) { p.replaceChildren(); return; }
+  const live = current.filter((s) => s.rates.some((r) => r > 0));
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = `Start at ${f}`;
+  b.addEventListener('click', () => chooseFrom(f));
+  p.replaceChildren(`Before ${f} ${live.length > 1 ? 'these words stay' : 'this word stays'} under ${Math.round(SUGGEST_SHARE * 100)}% of ${live.length > 1 ? 'their' : 'its'} peak. `, b);
+}
+
 function draw() {
+  drawHint();
   const box = $('chart');
   box.replaceChildren();
   const legend = $('legend');
@@ -427,18 +451,9 @@ async function main() {
     });
   }
   // The year window, set the same way as the scale.
-  from = decodeFrom(location.search);
-  const setFrom = (v) => {
-    from = v;
-    for (const b of document.querySelectorAll('#fromBtns button')) b.setAttribute('aria-pressed', String(b.dataset.from === String(from ?? '')));
-  };
-  setFrom(from);
+  setFrom(decodeFrom(location.search));
   for (const b of document.querySelectorAll('#fromBtns button')) {
-    b.addEventListener('click', () => {
-      setFrom(b.dataset.from ? +b.dataset.from : null);
-      history.replaceState(null, '', location.pathname + encodeState(shown, scale, from));
-      unpin(); draw();
-    });
+    b.addEventListener('click', () => chooseFrom(b.dataset.from ? +b.dataset.from : null));
   }
   const fromUrl = decodeState(location.search);
   await show(fromUrl && fromUrl.length ? fromUrl : DATA.presets[0].terms, { push: !!fromUrl, dropped: decodeDropped(location.search) });
