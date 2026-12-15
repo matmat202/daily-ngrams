@@ -557,6 +557,18 @@ ok('no preset word that the index stems into another word', !D.presets.some((p) 
     eq('squeeze: never re-offers the current window', L.suggestFrom(R9b, [[0, 0, 0, 0, 0, 0, 0, 2, 3]], 1990), null);
     eq('suggest: no bins, nothing to window', L.suggestFrom([], [[5]], null), null);
     eq('squeeze: measured against the CURRENT window, not all years (6 of 9 drawn from 1960)', L.suggestFrom(R9, [[0, 0, 0, 0, 0, 0, 1, 2, 3]], 1960), null);
+    // Two sites mutwatch reported as surviving once bin/mutate learned the arithmetic
+    // operators (2026-12-11). Both are real gaps: every fixture above happens to peak
+    // well above 1 and to be silent in its first bin, so neither boundary was observed.
+    // `live` keeps a series with any value > 0, and a word whose whole life is fractional
+    // is still a word: with `> 1` it would be filtered out and no window ever offered.
+    eq('suggest: a series peaking at exactly 1 is still live (not > 1)',
+       L.suggestFrom(R9, [[0, 0, 0, 0, 0, 0, 0.1, 0.5, 1]], null), 1990);
+    // The quiet test reads from the FIRST bin, not the second. A loud bin at index 0 is
+    // the only thing in the earlier window here, so slicing from 1 would hide it and
+    // offer 1990 for a word that was loud in 1890.
+    eq('suggest: a loud FIRST bin blocks the window (the slice starts at 0)',
+       L.suggestFrom(R9, [[2, 0, 0, 0, 0, 0, 1, 2, 3]], null), null);
     eq('suggest: a 1918 life a fifth of the peak blocks every window', L.suggestFrom(B, [old], null), null);
     eq('suggest: exactly the share still counts as quiet', L.suggestFrom(B, [edge], null), 1990);
     eq('suggest: just over the share does not', L.suggestFrom(B, [over], null), null);
